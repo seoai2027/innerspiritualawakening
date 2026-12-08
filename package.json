@@ -1,0 +1,19 @@
+{
+  "name": "innerspiritualawakening-com",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/css-split.mjs",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.19",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
+    "linkedom": "^0.18.15",
+    "purgecss": "^9.1.0",
+    "purgecss-from-html": "^9.1.0"
+  }
+}

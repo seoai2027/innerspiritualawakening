@@ -1,0 +1,845 @@
+{
+ "name": "Rajiv Agarwal",
+ "url": "https://innerspiritualawakening.com/",
+ "lang": "en-AU",
+ "ogLocale": "en_AU",
+ "organizationId": "https://innerspiritualawakening.com/#person",
+ "businessType": "Person",
+ "socials": [
+  "https://www.facebook.com/innerspiritualawakening/",
+  "https://www.youtube.com/channel/UCRg7VLTI6ffZUd86CjzYb5g",
+  "https://www.instagram.com/spiritualrajiv/",
+  "https://www.pinterest.com/rajivagarwal7/",
+  "https://open.spotify.com/show/2j3Ykmq0ZR1EdKMQaP0sH8",
+  "https://podcasts.apple.com/au/podcast/inner-spiritual-awakening/id1455825912",
+  "https://www.meetup.com/spiritual-awakening-meditation-group-melbourne/"
+ ],
+ "logo": "/images/2019/03/logo-3.webp",
+ "description": null,
+ "menu": [
+  {
+   "liClass": "menu-item",
+   "home": true,
+   "href": "/",
+   "label": "Home",
+   "aClass": "item",
+   "pageId": "287",
+   "children": []
+  },
+  {
+   "liClass": "menu-item",
+   "home": false,
+   "href": "/rajiv-agarwal/my-journey/",
+   "label": "My Story",
+   "aClass": "item",
+   "pageId": "48",
+   "children": []
+  },
+  {
+   "liClass": "menu-item",
+   "home": false,
+   "href": "/nisargadatta-maharaj/",
+   "label": "Teachers",
+   "aClass": "item",
+   "pageId": "1161",
+   "children": [
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/nisargadatta-maharaj/",
+     "label": "Nisargadatta Maharaj",
+     "aClass": "",
+     "pageId": "1161",
+     "children": [
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/nisargadatta-maharaj/audio-talks-mp3/",
+       "label": "Nisargadatta Audio Talks",
+       "aClass": "",
+       "pageId": "1157",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/nisargadatta-maharaj/mai-interview/",
+       "label": "Nisargadatta Devotees Interview",
+       "aClass": "",
+       "pageId": "1293",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/nisargadatta-maharaj/vanaja-stories-experiences/",
+       "label": "More Stories & Experiences",
+       "aClass": "",
+       "pageId": "1406",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/nisargadatta-maharaj/image-gallery/",
+       "label": "Rare Photos",
+       "aClass": "",
+       "pageId": "1607",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/nisargadatta-maharaj/sri-nisargadatta-maharaj-quotes/",
+       "label": "Nisargadatta Maharaj Quotes",
+       "aClass": "",
+       "pageId": "1846",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/nisargadatta-maharaj/biography-life-story-1/",
+       "label": "Nisargadatta biography",
+       "aClass": "",
+       "pageId": "2678",
+       "children": []
+      }
+     ]
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/teachers/spiritual-awakening-experiences-dineshananad/",
+     "label": "Swami Dineshananda",
+     "aClass": "",
+     "pageId": "1496",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/teachers/sarvanandji-blissful-enlightened-master-guru/",
+     "label": "Swami Sarvananda",
+     "aClass": "",
+     "pageId": "2238",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/teachers/experiences-on-the-path-ajja/",
+     "label": "Ajja",
+     "aClass": "",
+     "pageId": "1395",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/teachers/enlightened-master-bohkar-rimpoche/",
+     "label": "Bokhar Rimpoche",
+     "aClass": "",
+     "pageId": "1835",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/ramana-maharshi/",
+     "label": "Raman Maharshi",
+     "aClass": "",
+     "pageId": "2772",
+     "children": [
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/ramana-maharshi/teachings/",
+       "label": "Teachings of Ramana Maharshi",
+       "aClass": "",
+       "pageId": "2778",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/ramana-maharshi/arunachala/",
+       "label": "Arunachala Mountain",
+       "aClass": "",
+       "pageId": "2784",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/ramana-maharshi/death-last-words/",
+       "label": "Death & Last Words",
+       "aClass": "",
+       "pageId": "2759",
+       "children": []
+      }
+     ]
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/swami-bhagawan-nityananda-baba/",
+     "label": "Baba Nityananda Of Ganeshpuri",
+     "aClass": "",
+     "pageId": "3205",
+     "children": [
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/swami-bhagawan-nityananda-baba/miracles-healing/",
+       "label": "Miracles of Bhagawan Nityananda",
+       "aClass": "",
+       "pageId": "3237",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/swami-bhagawan-nityananda-baba/ganeshpuri/",
+       "label": "Ganeshpuri Ashram",
+       "aClass": "",
+       "pageId": "3219",
+       "children": []
+      }
+     ]
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/j-krishnamurti/",
+     "label": "Jiddu Krishnamurti",
+     "aClass": "",
+     "pageId": "3285",
+     "children": [
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/j-krishnamurti/teachings/",
+       "label": "Teachings of J Krishnamurti",
+       "aClass": "",
+       "pageId": "3323",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/j-krishnamurti/quotes/",
+       "label": "J. Krishnamurti Quotes",
+       "aClass": "",
+       "pageId": "3340",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/j-krishnamurti/death-last-words/",
+       "label": "Death & Last Words",
+       "aClass": "",
+       "pageId": "3313",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/j-krishnamurti/books-teachings/",
+       "label": "J. Krishnamurti Books",
+       "aClass": "",
+       "pageId": "3331",
+       "children": []
+      }
+     ]
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/sri-ramakrishna-paramahams-life-biography/",
+     "label": "Sri Ramakrishna Paramahamsa",
+     "aClass": "",
+     "pageId": "3401",
+     "children": [
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/sri-ramakrishna-paramahams-life-biography/quotes-teachings/",
+       "label": "Quotes & Teachings",
+       "aClass": "",
+       "pageId": "3413",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/sri-ramakrishna-paramahams-life-biography/life-faqs/",
+       "label": "Death & Last Words",
+       "aClass": "",
+       "pageId": "3424",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/sri-ramakrishna-paramahams-life-biography/father-khudiram-chattopadhyay/",
+       "label": "Khudiram Chattopadhyay- Father",
+       "aClass": "",
+       "pageId": "3405",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/sri-ramakrishna-paramahams-life-biography/maa-kali/",
+       "label": "Maa Kali",
+       "aClass": "",
+       "pageId": "3417",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "liClass": "menu-item",
+   "home": false,
+   "href": "/we-bodhi-movement/",
+   "label": "We-Bodhi",
+   "aClass": "item",
+   "pageId": "5750",
+   "children": []
+  },
+  {
+   "liClass": "menu-item",
+   "home": false,
+   "href": "/blog/",
+   "label": "Wisdom",
+   "aClass": "item",
+   "pageId": "273",
+   "children": []
+  },
+  {
+   "liClass": "menu-item",
+   "home": false,
+   "href": "/spiritual-images/",
+   "label": "Resources",
+   "aClass": "item",
+   "pageId": "765",
+   "children": [
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/spiritual-books/",
+     "label": "Spiritual Books",
+     "aClass": "",
+     "pageId": "5480",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/guided-meditations/",
+     "label": "Guided Meditations",
+     "aClass": "",
+     "pageId": "6365",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/meditation-techniques/meditation-process-transformation/",
+     "label": "Meditation Practices",
+     "aClass": "",
+     "pageId": "25",
+     "children": [
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/infinite-consciousnes-expansion/",
+       "label": "Conscious Expansion",
+       "aClass": "",
+       "pageId": "2211",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/meditation-techniques/meditation-process-transformation/",
+       "label": "Meditation Process",
+       "aClass": "",
+       "pageId": "25",
+       "children": []
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/meditation-techniques/guided-mindfulness-beginners/",
+       "label": "Beginners Meditation",
+       "aClass": "",
+       "pageId": "36",
+       "children": [
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/meditation-techniques/guided-mindfulness-beginners/",
+         "label": "Guided Mindfulness Meditation",
+         "aClass": "",
+         "pageId": "36",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/meditation-techniques/deep-breathing-awareness/",
+         "label": "Deep Breathing Meditation",
+         "aClass": "",
+         "pageId": "33",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/meditation-techniques/quick-mind-reset-instant-calm/",
+         "label": "Quick Mind Reset",
+         "aClass": "",
+         "pageId": "31",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/podcast/",
+     "label": "Podcasts",
+     "aClass": "",
+     "pageId": null,
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/weekly-spiritual-challenges/",
+     "label": "Weekly Spiritual Challenges",
+     "aClass": "",
+     "pageId": "3676",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/spiritual-quotes-poems/",
+     "label": "Quotes",
+     "aClass": "",
+     "pageId": "271",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/videos/",
+     "label": "Videos",
+     "aClass": "",
+     "pageId": "1456",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "/spiritual-healing-energy-request/",
+     "label": "Healing Request",
+     "aClass": "",
+     "pageId": "3168",
+     "children": []
+    },
+    {
+     "liClass": "menu-item",
+     "home": false,
+     "href": "#",
+     "label": "Non Duality Library",
+     "aClass": "",
+     "pageId": null,
+     "children": [
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/advaita-texts/",
+       "label": "Advaita Texts",
+       "aClass": "",
+       "pageId": "6216",
+       "children": [
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-texts/yoga-vasistha/",
+         "label": "Yoga Vasistha",
+         "aClass": "",
+         "pageId": "6246",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-texts/vivekachudamani/",
+         "label": "Vivekachudamani",
+         "aClass": "",
+         "pageId": "6241",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-texts/brahma-sutras/",
+         "label": "Brahma Sutras",
+         "aClass": "",
+         "pageId": "6236",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-texts/bhagavad-gita-advaita/",
+         "label": "Bhagavad Gita",
+         "aClass": "",
+         "pageId": "6226",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-texts/ashtavakra-gita/",
+         "label": "Ashtavakra Gita",
+         "aClass": "",
+         "pageId": "6221",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-texts/vivekachudamani/",
+         "label": "Vivekachudamani by Adi Shankaracharya",
+         "aClass": "",
+         "pageId": "6241",
+         "children": []
+        }
+       ]
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/upanishads/",
+       "label": "What Are the Upanishads",
+       "aClass": "",
+       "pageId": "6154",
+       "children": [
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/upanishads/taittiriya-upanishad/",
+         "label": "Taittiriya Upanishad",
+         "aClass": "",
+         "pageId": "6159",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/upanishads/brihadaranyaka-upanishad/",
+         "label": "Brihadaranyaka Upanishad",
+         "aClass": "",
+         "pageId": "6163",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/upanishads/chandogya-upanishad/",
+         "label": "Chandogya Upanishad",
+         "aClass": "",
+         "pageId": "6168",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/upanishads/isha-upanishad/",
+         "label": "Isha Upanishad",
+         "aClass": "",
+         "pageId": "6173",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/upanishads/kena-upanishad/",
+         "label": "Kena Upanishad",
+         "aClass": "",
+         "pageId": "6178",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/upanishads/mandukya-upanishad/",
+         "label": "Mandukya Upanishad",
+         "aClass": "",
+         "pageId": "6188",
+         "children": []
+        }
+       ]
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/non-duality/",
+       "label": "What is Non-Duality?",
+       "aClass": "",
+       "pageId": "6063",
+       "children": [
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-texts/bhakti-yoga-vs-jnana-yoga/",
+         "label": "Bhakti Yoga vs. Jnana Yoga",
+         "aClass": "",
+         "pageId": "6231",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/upanishads/mahavakyas/",
+         "label": "Mahavakyas: The Four Great Sayings",
+         "aClass": "",
+         "pageId": "6183",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/non-duality/atman/",
+         "label": "What Is Atman?",
+         "aClass": "",
+         "pageId": "6068",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/non-duality/brahman/",
+         "label": "What Is Brahman",
+         "aClass": "",
+         "pageId": "6073",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/non-duality/atman-vs-brahman/",
+         "label": "Difference – Atman & Brahman",
+         "aClass": "",
+         "pageId": "6078",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/advaita-vendanta-philosopy/history/",
+         "label": "Origins Of Advaita Vedanta​",
+         "aClass": "",
+         "pageId": "3565",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/non-duality/three-levels-of-reality/",
+         "label": "Three Levels of Reality",
+         "aClass": "",
+         "pageId": "6083",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/non-duality/neti-neti/",
+         "label": "Neti Neti",
+         "aClass": "",
+         "pageId": "6088",
+         "children": []
+        }
+       ]
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/zen-buddhism/",
+       "label": "What Is Zen Buddhism",
+       "aClass": "",
+       "pageId": "6285",
+       "children": [
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/zen-buddhism/zen-vs-advaita/",
+         "label": "Zen vs. Advaita: Where They Agree",
+         "aClass": "",
+         "pageId": "6321",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/zen-buddhism/zen-masters/",
+         "label": "Famous Zen Masters",
+         "aClass": "",
+         "pageId": "6315",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/zen-buddhism/koan/",
+         "label": "What Is a Koan?",
+         "aClass": "",
+         "pageId": "6309",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/zen-buddhism/satori-vs-kensho/",
+         "label": "Satori vs. Kensho",
+         "aClass": "",
+         "pageId": "6303",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/zen-buddhism/huang-po/",
+         "label": "Huang Po: Teachings",
+         "aClass": "",
+         "pageId": "6297",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/zen-buddhism/dogen-zenji/",
+         "label": "Dogen Zenji: Shobogenzo",
+         "aClass": "",
+         "pageId": "6289",
+         "children": []
+        }
+       ]
+      },
+      {
+       "liClass": "menu-item",
+       "home": false,
+       "href": "/buddhism/",
+       "label": "What is Buddhism?",
+       "aClass": "",
+       "pageId": "6392",
+       "children": [
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/buddhism/theravada-mahayana-vajrayana/",
+         "label": "Theravada vs. Mahayana vs. Vajrayana",
+         "aClass": "",
+         "pageId": "6436",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/buddhism/nagarjuna/",
+         "label": "Who Was Nagarjuna?",
+         "aClass": "",
+         "pageId": "6428",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/buddhism/mahamudra/",
+         "label": "Mahamudra: The Great Seal",
+         "aClass": "",
+         "pageId": "6422",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/buddhism/bodhisattva/",
+         "label": "The Bodhisattva Ideal",
+         "aClass": "",
+         "pageId": "6415",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/buddhism/anicca/",
+         "label": "Anicca: Impermanence",
+         "aClass": "",
+         "pageId": "6405",
+         "children": []
+        },
+        {
+         "liClass": "menu-item",
+         "home": false,
+         "href": "/buddhism/anatta/",
+         "label": "Anatta No-Self",
+         "aClass": "",
+         "pageId": "6399",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "liClass": "menu-item",
+   "home": false,
+   "href": "/donations/",
+   "label": "Donations",
+   "aClass": "item",
+   "pageId": "2525",
+   "children": []
+  }
+ ],
+ "menus": [
+  {
+   "id": "menu-1-7ea0876",
+   "cls": "elementor-nav-menu",
+   "dropdown": false
+  },
+  {
+   "id": "menu-2-7ea0876",
+   "cls": "elementor-nav-menu",
+   "dropdown": true
+  },
+  {
+   "id": "menu-1-11acebf",
+   "cls": "elementor-nav-menu",
+   "dropdown": true
+  },
+  {
+   "id": "menu-2-11acebf",
+   "cls": "elementor-nav-menu",
+   "dropdown": true
+  }
+ ],
+ "caret": "<svg aria-hidden=\"true\" class=\"e-font-icon-svg\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg>",
+ "analytics": "G-S9PEBM5B7M",
+ "verification": [],
+ "themeColor": "#ffffff"
+}

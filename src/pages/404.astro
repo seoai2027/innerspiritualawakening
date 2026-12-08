@@ -1,0 +1,12 @@
+---
+// 404 page: content from the old site's 404 template (src/content/pages/404_not_found.html). No canonical: the page is noindex.
+import Base from '../layouts/Base.astro';
+import pages from '../data/pages.json';
+import { fill } from '../lib/parts';
+const html = import.meta.glob('../content/pages/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const p = pages.find((x) => x.kind === '404') || pages.find((x) => x.route === '/404_not_found/')!;
+const body = fill(html[`../content/pages/${p.file}`], '/404/', null);
+---
+<Base {...p} route="/404/" robots="noindex, follow" canonical={null} cssGroup="404">
+	<Fragment set:html={body} />
+</Base>

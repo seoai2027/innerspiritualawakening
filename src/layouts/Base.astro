@@ -1,0 +1,71 @@
+---
+// One layout for every page: head (SEO tags from src/data/pages.json or the template front matter), shared header,
+// page content, shared footer, site script and analytics (loaded after the load event).
+import '../styles/site.css';
+import site from '../data/site.json';
+import { header, footer } from '../lib/parts';
+
+export interface Props {
+  route: string;
+  title: string;
+  description?: string | null;
+  robots?: string | null;
+  canonical?: string | null;
+  og: Record<string, string | null>;
+  twitter?: Record<string, string | null>;
+  article?: Record<string, string | null>;
+  jsonld?: string | null;
+  bodyClass: string;
+  cssGroup: string;
+  preloadImages?: { href: string; media?: string | null; type?: string | null }[];
+  header?: boolean;
+  footer?: boolean;
+}
+const p = Astro.props;
+const og = Object.entries(p.og || {}).filter(([, v]) => v);
+const tw = Object.entries(p.twitter || {}).filter(([, v]) => v);
+const art = Object.entries(p.article || {}).filter(([, v]) => v);
+---
+<!DOCTYPE html>
+<html lang={site.lang}>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{p.title}</title>
+	{p.description && <meta name="description" content={p.description}>}
+	{p.robots && <meta name="robots" content={p.robots}>}
+	{p.canonical && <link rel="canonical" href={p.canonical}>}
+	{og.map(([k, v]) => <meta property={`og:${k}`} content={v}>)}
+	{art.map(([k, v]) => <meta property={`article:${k}`} content={v}>)}
+	{tw.map(([k, v]) => <meta name={`twitter:${k}`} content={v}>)}
+	{site.verification.map(([n, c]) => <meta name={n} content={c}>)}
+	<link rel="icon" href="/favicon.ico" sizes="48x48">
+	<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+	<link rel="icon" href="/favicon-192x192.png" type="image/png" sizes="192x192">
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+	<link rel="alternate" type="application/rss+xml" title={`${site.name} Feed`} href="/rss.xml">
+	{(p.preloadImages || []).map((i) => <link rel="preload" as="image" href={i.href} type={i.type || undefined} fetchpriority="high" media={i.media || undefined}>)}
+	{p.jsonld && <script type="application/ld+json" set:html={p.jsonld} />}
+</head>
+<body class={p.bodyClass} data-css-group={p.cssGroup}>
+
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+{p.header !== false && <Fragment set:html={header(p.route)} />}
+<slot />
+{p.footer !== false && <Fragment set:html={footer(p.route)} />}
+<script src="../scripts/site.ts"></script>
+<script is:inline define:vars={{ ga: site.analytics }}>
+window.addEventListener('load', function () {
+	setTimeout(function () {
+		if (!ga) return;
+		var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga;
+		document.head.appendChild(s);
+		window.dataLayer = window.dataLayer || [];
+		window.gtag = function () { window.dataLayer.push(arguments); };
+		window.gtag('js', new Date()); window.gtag('config', ga);
+	}, 0);
+});
+</script>
+</body>
+</html>

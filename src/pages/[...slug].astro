@@ -1,0 +1,69 @@
+---
+// One route for every page: migrated pages (src/data/pages.json + src/content/pages/*.html, plain or in a template)
+// and new pages from Markdown in the template collections (src/posts, src/teachers, src/meditations, src/podcasts).
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import pages from '../data/pages.json';
+import tdata from '../data/templates.json';
+import site from '../data/site.json';
+import { renderTemplate, newPageSlots, newPageBody, fill, setNewPosts, templateHasComments } from '../lib/parts';
+import { COLLECTIONS, entryRoute, entryGraph, type Coll } from '../lib/templates';
+
+const html = import.meta.glob('../content/pages/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+
+export async function getStaticPaths() {
+  const out: any[] = [];
+  for (const p of pages) {
+    if (p.kind === '404') continue;
+    out.push({ params: { slug: p.route === '/' ? undefined : p.route.replace(/^\/|\/$/g, '') }, props: { page: p } });
+  }
+  for (const coll of Object.keys(COLLECTIONS) as Coll[]) {
+    for (const e of await getCollection(coll, ({ data }: any) => !data.draft)) {
+      out.push({ params: { slug: entryRoute(coll, e.id, (e.data as any).parent).replace(/^\/|\/$/g, '') }, props: { coll, entry: e } });
+    }
+  }
+  return out;
+}
+
+// new blog posts join the post cards (blog page, footer) in date order
+// read once per build (not once per page), so an empty posts folder gives one warning, not one per page
+const g = globalThis as any;
+g.__newPosts ??= getCollection('posts', ({ data }: any) => !data.draft).then((list: any[]) => list.map((e: any) => ({
+  route: entryRoute('posts', e.id), date: e.data.pubDate.toISOString(), title: e.data.title,
+  excerpt: e.data.excerpt || e.data.description, image: e.data.image, imageAlt: e.data.imageAlt,
+})));
+setNewPosts(await g.__newPosts);
+
+const { page, coll, entry } = Astro.props as any;
+let head: any; let body: string;
+if (page) {
+  const content = html[`../content/pages/${page.file}`];
+  body = page.template
+    ? renderTemplate(page.template, { frameClass: page.frameClass, slots: page.slots, body: content, noBody: page.noBody })
+    : content;
+  body = fill(body, page.route, page.wpId);
+  head = page;
+} else {
+  const d = entry.data; const c = COLLECTIONS[coll as Coll]; const t = (tdata as any)[c.template];
+  const route = entryRoute(coll, entry.id, d.parent);
+  const abs = (u: string) => new URL(u, site.url).href;
+  const frameClass = t.frameClass.replace(/\bpost-\d+\b/, `post-${entry.id}`).replace(/ has-post-thumbnail/, d.image ? ' has-post-thumbnail' : '');
+  body = renderTemplate(c.template, { frameClass, slots: newPageSlots(c.template, d), body: newPageBody(entry.id, entry.rendered?.html || '', d.comments && !templateHasComments(c.template)) });
+  body = fill(body, route, null);
+  head = {
+    route, title: d.metaTitle || `${d.title} - ${site.name}`, description: d.description,
+    robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', canonical: abs(route),
+    og: { locale: site.ogLocale, type: 'article', title: d.metaTitle || d.title, description: d.description, url: abs(route), site_name: site.name,
+          image: d.image ? abs(d.image) : null, 'image:type': d.image ? 'image/webp' : null, 'image:alt': d.imageAlt || null },
+    article: { published_time: d.pubDate.toISOString(), modified_time: (d.updated || d.pubDate).toISOString() },
+    twitter: { card: 'summary_large_image' },
+    jsonld: JSON.stringify(entryGraph(coll, d, route)),
+    bodyClass: `${t.bodyClass} elementor-page-${t.elementorId}`,
+    cssGroup: c.template,
+    preloadImages: d.image ? [{ href: d.image }] : [],
+  };
+}
+---
+<Base {...head}>
+	<Fragment set:html={body} />
+</Base>

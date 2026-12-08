@@ -1,0 +1,68 @@
+{
+ "blog": {
+  "elementorId": "4471",
+  "slots": {
+   "0e05902": "body",
+   "1bf5f7b": "image",
+   "e455d05": "title"
+  },
+  "bodyId": "0e05902",
+  "bodyClass": "single kit-2098",
+  "newPageSlots": {
+   "1bf5f7b": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t@@IMG@@\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "e455d05": "\n\t\t\t\t\t<h1 class=\"heading-title\">@@TITLE@@</h1>\t\t\t\t"
+  },
+  "frameClass": "el el-4471 post has-post-thumbnail",
+  "featuredSlot": "1bf5f7b"
+ },
+ "teacher": {
+  "elementorId": "4910",
+  "slots": {
+   "175636d": "image",
+   "3262332": "title",
+   "c0cadf4": "body",
+   "b2dfeb1": "image"
+  },
+  "bodyId": "c0cadf4",
+  "bodyClass": "page kit-2098",
+  "newPageSlots": {
+   "175636d": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/images/2025/10/rajiv-agarwal-1.avif 510w, /images/2025/10/rajiv-agarwal-1-297x300.avif 297w, /images/2025/10/rajiv-agarwal-1-150x150.avif 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\"><img width=\"510\" height=\"515\" src=\"/images/2025/10/rajiv-agarwal-1.webp\" class=\"attachment-large size-large\" alt=\"Rajiv Agarwal sitting in meditation\" srcset=\"/images/2025/10/rajiv-agarwal-1.webp 510w, /images/2025/10/rajiv-agarwal-1-297x300.webp 297w, /images/2025/10/rajiv-agarwal-1-150x150.webp 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\" loading=\"lazy\" decoding=\"async\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "3262332": "\n\t\t\t\t\t<h1 class=\"heading-title\">@@TITLE@@</h1>\t\t\t\t",
+   "b2dfeb1": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t@@IMG@@\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+  },
+  "frameClass": "el el-4910 page has-post-thumbnail",
+  "featuredSlot": "b2dfeb1"
+ },
+ "podcast": {
+  "elementorId": "5001",
+  "slots": {
+   "70deda1": "title",
+   "40fde71": "body"
+  },
+  "bodyId": "40fde71",
+  "bodyClass": "page kit-2098",
+  "newPageSlots": {
+   "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">@@TITLE@@</h1>\t\t\t\t"
+  },
+  "frameClass": "el el-5001 page",
+  "featuredSlot": null
+ },
+ "meditation": {
+  "elementorId": "4910",
+  "slots": {
+   "175636d": "image",
+   "3262332": "title",
+   "c0cadf4": "body",
+   "b2dfeb1": "image"
+  },
+  "bodyId": "c0cadf4",
+  "bodyClass": "page kit-2098",
+  "newPageSlots": {
+   "175636d": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/images/2025/10/rajiv-agarwal-1.avif 510w, /images/2025/10/rajiv-agarwal-1-297x300.avif 297w, /images/2025/10/rajiv-agarwal-1-150x150.avif 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\"><img width=\"510\" height=\"515\" src=\"/images/2025/10/rajiv-agarwal-1.webp\" class=\"attachment-large size-large\" alt=\"Rajiv Agarwal sitting in meditation\" srcset=\"/images/2025/10/rajiv-agarwal-1.webp 510w, /images/2025/10/rajiv-agarwal-1-297x300.webp 297w, /images/2025/10/rajiv-agarwal-1-150x150.webp 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\" loading=\"lazy\" decoding=\"async\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
+   "3262332": "\n\t\t\t\t\t<h1 class=\"heading-title\">@@TITLE@@</h1>\t\t\t\t",
+   "b2dfeb1": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t@@IMG@@\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+  },
+  "frameClass": "el el-4910 page has-post-thumbnail",
+  "featuredSlot": "b2dfeb1"
+ }
+}
