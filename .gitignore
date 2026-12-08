@@ -3,3 +3,6 @@ dist/
 .astro/
 _to_delete/
 .DS_Store
+assets/*.zip
+assets/*.xml
+assets/*.csv
