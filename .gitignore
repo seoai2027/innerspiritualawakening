@@ -6,3 +6,4 @@ _to_delete/
 assets/*.zip
 assets/*.xml
 assets/*.csv
+/.wrangler/
