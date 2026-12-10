@@ -1,7 +1,7 @@
-// /api/moderate?id=12&sig=...  (the link in the alert email)
+// /api/moderate?id=12&exp=1797000000&sig=...  (the link in the alert email; expires after LINK_DAYS)
 // GET shows the comment with Approve and Delete buttons. Only the POST from a button changes data,
 // because mail scanners open links in emails automatically.
-import { verify, esc } from '../../comments/shared.js';
+import { verify, esc, LINK_DAYS } from '../../comments/shared.js';
 
 const page = (title, inner, status = 200) =>
   new Response(
@@ -12,11 +12,12 @@ const page = (title, inner, status = 200) =>
     { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' } }
   );
 
-const notFound = () => page('Not found', '<p>This link is not valid, or the comment was deleted.</p>', 404);
+const notFound = () => page('Not found', `<p>This link is not valid, has expired (links work for ${LINK_DAYS} days), or the comment was deleted. Moderate older comments in the D1 console.</p>`, 404);
 
 async function load(env, url) {
   const id = Number(url.searchParams.get('id'));
-  if (!Number.isInteger(id) || !(await verify(env.MOD_SECRET, id, url.searchParams.get('sig') || ''))) return null;
+  const exp = Number(url.searchParams.get('exp'));
+  if (!Number.isInteger(id) || !(await verify(env.MOD_SECRET, id, exp, url.searchParams.get('sig') || ''))) return null;
   return env.DB.prepare('SELECT * FROM comments WHERE id = ?').bind(id).first();
 }
 

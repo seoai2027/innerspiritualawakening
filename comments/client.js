@@ -87,15 +87,23 @@
     .catch(() => {});
 
   // Turnstile loads only when a visitor starts to use the form, so it costs nothing on page load.
+  // Same loader as subscribe.js: api.js loads once even when both forms are on the page.
+  function whenTurnstile(cb) {
+    if (window.turnstile) { cb(); return; }
+    (window.insaTsQueue = window.insaTsQueue || []).push(cb);
+    if (window.insaTsLoading) return;
+    window.insaTsLoading = true;
+    window.insaTsReady = () => (window.insaTsQueue || []).splice(0).forEach((f) => f());
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=insaTsReady';
+    s.async = true;
+    document.head.append(s);
+  }
   let tsLoading = false;
   function loadTurnstile() {
     if (tsLoading) return;
     tsLoading = true;
-    window.insaTurnstile = () => window.turnstile.render('#cf-turnstile', { sitekey: form.dataset.sitekey, action: 'comment' });
-    const s = document.createElement('script');
-    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=insaTurnstile';
-    s.async = true;
-    document.head.append(s);
+    whenTurnstile(() => window.turnstile.render('#cf-turnstile', { sitekey: form.dataset.sitekey, action: 'comment' }));
   }
   form.addEventListener('focusin', loadTurnstile);
 
