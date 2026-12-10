@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/css-split.mjs && node scripts/agent-md.mjs && node comments/inject.mjs",
+    "build": "astro build && node scripts/css-split.mjs && node scripts/agent-md.mjs && node comments/inject.mjs && node subscribe/inject.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
