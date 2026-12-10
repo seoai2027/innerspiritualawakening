@@ -3,10 +3,13 @@
 import Base from '../layouts/Base.astro';
 import pages from '../data/pages.json';
 import { fill } from '../lib/parts';
+import { buildGraph, fixHead } from '../lib/schema';
 const html = import.meta.glob('../content/pages/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const p = pages.find((x) => x.kind === '404') || pages.find((x) => x.route === '/404_not_found/')!;
 const body = fill(html[`../content/pages/${p.file}`], '/404/', null);
+const h = fixHead('/404/', p);
+const jsonld = buildGraph('/404/', p.jsonld, { ...p, title: p.title }, body);
 ---
-<Base {...p} route="/404/" robots="noindex, follow" canonical={null} cssGroup="404">
+<Base {...h} jsonld={jsonld} route="/404/" robots="noindex, follow" canonical={null} cssGroup="404">
 	<Fragment set:html={body} />
 </Base>

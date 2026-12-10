@@ -79,3 +79,7 @@ data-yt, data-share, data-src, data-lightbox, data-css-group and the comment-rep
 Builder class names are short: "elementor" became "el", and "elementor-xxx" became "xxx"
 (for example elementor-heading-title -> heading-title, elementor-element-3262332 -> element-3262332,
 elementor-4910 -> el-4910). The full old -> new list is in simplify-map.json.
+
+## Schema layer (10 December 2026)
+
+The JSON-LD of every page is built at build time by `src/lib/schema.ts` from the migrated graph in `src/data/pages.json` plus `src/data/schema.json` (Person, WebSite, ProfilePage, Books, Chapters, PodcastSeries and episodes, `about` for teacher and scripture pages, image licence). The same layer adds the "By Rajiv Agarwal" line under the H1 of blog posts, the copyright section on /terms-conditions/, two chapter heading fixes and Apple links without a country. The migration pipeline does not write these two files, so a pipeline rebuild keeps them. To change the schema, edit `src/data/schema.json` and run `npm run build`.

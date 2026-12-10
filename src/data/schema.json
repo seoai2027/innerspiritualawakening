@@ -1,0 +1,1226 @@
+{
+ "_note": "Schema layer for innerspiritualawakening.com. Read by src/lib/schema.ts at build time. The migration pipeline does not write this file. Source: INSA schema plan: final (10 Dec 2026).",
+ "site": {
+  "name": "Rajiv Agarwal",
+  "alternateName": "Inner Spiritual Awakening",
+  "url": "https://innerspiritualawakening.com/",
+  "description": "Teachings of Enlightened Master Rajiv Agarwal on Advaita Vedanta, non-duality and Zen: articles, books, a podcast and guided meditations.",
+  "inLanguage": "en",
+  "ogLocale": "en_US"
+ },
+ "person": {
+  "@type": "Person",
+  "@id": "https://innerspiritualawakening.com/#person",
+  "name": "Rajiv Agarwal",
+  "url": "https://innerspiritualawakening.com/rajiv-agarwal/my-journey/",
+  "image": {
+   "@type": "ImageObject",
+   "url": "https://innerspiritualawakening.com/images/2025/10/rajiv-agarwal-1.webp",
+   "width": 510,
+   "height": 515
+  },
+  "jobTitle": "Spiritual & Meditation teacher and author",
+  "description": "Enlightened Spiritual teacher and author who writes and teaches on Advaita Vedanta, non-duality and Zen from his own direct experience of awakening.",
+  "hasOccupation": [
+   {
+    "@type": "Occupation",
+    "name": "Spiritual teacher"
+   },
+   {
+    "@type": "Occupation",
+    "name": "Author"
+   },
+   {
+    "@type": "Occupation",
+    "name": "Meditation teacher"
+   }
+  ],
+  "birthDate": "1976",
+  "birthPlace": {
+   "@type": "Place",
+   "name": "Siliguri, West Bengal, India"
+  },
+  "knowsAbout": [
+   {
+    "@type": "Thing",
+    "name": "Advaita Vedanta",
+    "sameAs": "https://www.wikidata.org/wiki/Q2348383"
+   },
+   {
+    "@type": "Thing",
+    "name": "Nondualism",
+    "sameAs": "https://www.wikidata.org/wiki/Q2505322"
+   },
+   {
+    "@type": "Thing",
+    "name": "Zen",
+    "sameAs": "https://www.wikidata.org/wiki/Q7953"
+   },
+   {
+    "@type": "Thing",
+    "name": "Buddhism",
+    "sameAs": "https://www.wikidata.org/wiki/Q748"
+   },
+   {
+    "@type": "Thing",
+    "name": "Meditation",
+    "sameAs": "https://www.wikidata.org/wiki/Q108458"
+   },
+   {
+    "@type": "Thing",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": "https://www.wikidata.org/wiki/Q175532"
+   },
+   {
+    "@type": "Thing",
+    "name": "Ramana Maharshi",
+    "sameAs": "https://www.wikidata.org/wiki/Q288441"
+   },
+   {
+    "@type": "Thing",
+    "name": "Jiddu Krishnamurti",
+    "sameAs": "https://www.wikidata.org/wiki/Q179266"
+   }
+  ],
+  "sameAs": [
+   "https://www.facebook.com/innerspiritualawakening/",
+   "https://www.youtube.com/channel/UCRg7VLTI6ffZUd86CjzYb5g",
+   "https://www.instagram.com/spiritualrajiv/",
+   "https://www.pinterest.com/rajivagarwal7/",
+   "https://open.spotify.com/show/2j3Ykmq0ZR1EdKMQaP0sH8",
+   "https://podcasts.apple.com/podcast/id1455825912",
+   "https://www.amazon.com/stores/Rajiv-Agarwal/author/B00GSP3ZEY"
+  ]
+ },
+ "profilePage": "/rajiv-agarwal/my-journey/",
+ "licence": {
+  "creditText": "Rajiv Agarwal",
+  "copyrightNotice": "© Rajiv Agarwal. All rights reserved.",
+  "license": "https://innerspiritualawakening.com/terms-conditions/#copyright",
+  "acquireLicensePage": "https://innerspiritualawakening.com/contact-us/",
+  "images": [
+   "/images/2017/04/rajiv-agarwal-dineshanadji.webp",
+   "/images/2019/04/mai-and-rajiv.webp",
+   "/images/2019/04/rajiv-manpreet.webp",
+   "/images/2020/01/the-seeker-rajiv-agarwal-fiction-188x300.webp",
+   "/images/2021/01/rajiv-agarwal-meditating-ramana-maharishi.webp",
+   "/images/2024/05/mistakes-on-the-path-to-enlightenmnet-rajiv-agarwal-1024x585.webp",
+   "/images/2024/05/mistakes-on-the-path-to-enlightenmnet-rajiv-agarwal-768x439.webp",
+   "/images/2024/12/monk-in-the-mainson-rajiv-agarwal-188x300.webp",
+   "/images/2025/10/10-you-need-to-cultivate-stillness-when-the-mind-is-completely-still-clarity-arises.webp",
+   "/images/2025/10/100-to-sit-with-discomfort-without-trying-to-change-it-is-a-revolution-it-breaks-a-lifetime-of-habit-in-one-act-of-courage.webp",
+   "/images/2025/10/101-escaping-from-difficult-emotions-promises-relief-but-delivers-slavery.webp",
+   "/images/2025/10/102-when-you-stop-demanding-comfort-discomfort-stops-being-a-threat.webp",
+   "/images/2025/10/103-emotional-pain-demands-to-be-felt-you-can-postpone-it-but-eventually-you-must-feel-it.webp",
+   "/images/2025/10/104-the-turning-point-comes-when-you-stop-asking-how-do-i-get-rid-of-this-and-begin-asking-how-can-i-sit-with-this.webp",
+   "/images/2025/10/105-what-you-resist-becomes-your-master-what-you-welcome-becomes-your-teacher.webp",
+   "/images/2025/10/106-anxiety-is-not-a-curse-it-is-a-doorway-but-only-if-you-dare-to-walk-through-it-instead-of-running-away.webp",
+   "/images/2025/10/108-escape-feels-safe-in-the-moment-but-it-is-a-slow-poison-you-numb-the-pain-today-only-to-find-it-multiplied-tomorrow.webp",
+   "/images/2025/10/109-avoidance-never-heals-anxiety-it-only-delays-the-inevitable-confrontation.webp",
+   "/images/2025/10/11-finding-reality-is-a-huge-undertaking-it-is-a-marathon-not-a-sprint.webp",
+   "/images/2025/10/110-to-sit-with-fear-is-terrifying-but-it-is-also-the-beginning-of-truth-the-mind-screams-that-you-will-collapse-and-not-survive-but-if-you-stay-you-discover-that-nothing-breaks.webp",
+   "/images/2025/10/111-anxiety-persisted-because-i-kept-rejecting-it-the-moment-i-stopped-saying-go-away-i-discovered-that-its-grip-weakened.webp",
+   "/images/2025/10/112-replacing-pain-with-positive-emotions-is-not-healing-it-is-cosmetic-surgery-the-wound-remains-under-the-surface-demanding-to-be-felt.webp",
+   "/images/2025/10/114-the-ego-thrives-by-convincing-you-that-you-are-your-fears-but-once-you-see-them-as-passing-content-within-consciousness-you-break-its-spell.webp",
+   "/images/2025/10/115-for-years-i-was-enslaved-by-the-belief-that-fear-and-anxiety-defined-me-but-when-i-began-to-observe-them-as-temporary-appearances-i-saw-that-they-were-only-visitors.webp",
+   "/images/2025/10/116-stop-asking-how-do-i-eliminate-this-emotion-and-begin-asking-how-can-i-allow-this.webp",
+   "/images/2025/10/117-when-you-no-longer-fear-discomfort-discomfort-becomes-a-teacher-it-points-toward-what-is-unresolved-and-invites-you-to-meet-it-directly.webp",
+   "/images/2025/10/118-every-attempt-to-numb-your-suffering-adds-another-brick-to-the-prison-you-become-both-the-prisoner-and-the-jailer.webp",
+   "/images/2025/10/119-fear-is-not-the-enemy-but-a-compass-it-points-to-the-edge-of-your-comfort-zone-and-beyond-that-edge-lies-freedom.webp",
+   "/images/2025/10/12-like-a-child-learning-to-walk-you-will-fall-many-times-on-the-spiritual-path-but-falling-is-an-essential-part-of-learning-to-walk.webp",
+   "/images/2025/10/120-you-cannot-outthink-anxiety-because-thought-is-its-home-step-outside-thought-and-it-has-no-ground-to-stand-on.webp",
+   "/images/2025/10/121-the-mind-sees-anxiety-as-a-threat-to-be-eliminated-wisdom-sees-it-as-a-guest-to-be-welcomed.webp",
+   "/images/2025/10/122-anxiety-is-not-here-to-punish-you-it-is-here-to-invite-you-into-deeper-intimacy-with-yourself-one-you-have-long-avoided.webp",
+   "/images/2025/10/123-suffering-will-follow-you-until-you-stop-asking-why-me-and-start-asking-what-are-you-teaching-me.webp",
+   "/images/2025/10/124-the-cure-for-anxiety-is-not-resistance-but-intimacy-sit-so-close-to-it-that-the-boundary-between-you-and-the-anxiety-disappears-leaving-only-awareness.webp",
+   "/images/2025/10/125-anxiety-keeps-returning-because-it-has-not-been-heard-it-knocks-louder-and-louder-until-you-open-the-door-and-allow-it-to-speak.webp",
+   "/images/2025/10/126-escape-is-always-easier-in-the-short-term-but-each-escape-plants-another-seed-of-fear-over-time-the-garden-of-your-mind-becomes-full-of-weeds.webp",
+   "/images/2025/10/127-anxiety-is-nothing-more-than-energy-mislabeled-remove-the-label-and-it-becomes-a-sensation-like-hunger-or-fatigue-passing-through-your-body.webp",
+   "/images/2025/10/129-real-love-cannot-be-narrowed-down-to-me-and-mine.webp",
+   "/images/2025/10/13-from-the-moment-you-wake-up-you-start-pleasing-this-i-after-years-of-pleasing-the-i-you-still-feel-empty-there-is-something-fundamentally-wrong-with-this-approach-1.webp",
+   "/images/2025/10/13-from-the-moment-you-wake-up-you-start-pleasing-this-i-after-years-of-pleasing-the-i-you-still-feel-empty-there-is-something-fundamentally-wrong-with-this-approach.webp",
+   "/images/2025/10/130-nations-and-relationships-have-collapsed-into-conflict-because-the-me-has-replaced-the-we.webp",
+   "/images/2025/10/131-true-love-is-not-a-reaction-it-does-not-arise-because-of-what-you-do-or-do-not-do-for-me-it-arises-from-seeing-you-as-myself.webp",
+   "/images/2025/10/132-what-we-call-love-is-often-nothing-more-than-self-interest-dressed-in-respectable-language.webp",
+   "/images/2025/10/133-a-society-without-love-breeds-division-and-violence-because-something-deeper-has-died.webp",
+   "/images/2025/10/134-what-we-celebrate-as-love-is-often-dependency-we-cling-not-because-we-care-but-because-we-fear-being-alone.webp",
+   "/images/2025/10/135-love-has-become-a-seasonal-crop-it-is-intense-for-a-while-then-harvested-and-discarded.webp",
+   "/images/2025/10/136-the-impatience-of-our-age-has-killed-the-depth-of-love-what-cannot-gratify-instantly-is-discarded.webp",
+   "/images/2025/10/137-the-love-of-sages-frightens-society-because-it-demands-nothing.webp",
+   "/images/2025/10/138-we-are-so-addicted-to-bargaining-that-unconditional-love-feels-threatening.webp",
+   "/images/2025/10/138.webp",
+   "/images/2025/10/139-until-you-can-love-without-demand-you-have-not-loved-at-all.webp",
+   "/images/2025/10/140-to-speak-of-falling-in-love-already-reveals-its-fragility-anything-you-can-fall-into-you-can-also-fall-out-of.webp",
+   "/images/2025/10/141-a-psychopath-does-not-lack-intelligence-what-they-lack-is-love-without-love-the-most-brilliant-mind-becomes-a-machinery-of-destruction.webp",
+   "/images/2025/10/142-we-glorify-romantic-love-but-it-is-the-most-unstable-of-all-intoxicating-one-day-toxic-the-next.webp",
+   "/images/2025/10/143-we-say-love-heals-but-the-love-we-practise-hurts-our-love-suffocates-with-demands-and-abandons-when-no-longer-convenient.webp",
+   "/images/2025/10/144-to-divide-the-world-into-those-you-love-and-those-you-dont-is-the-seed-of-war.webp",
+   "/images/2025/10/145-we-chase-love-through-sex-money-and-power-then-wonder-why-it-collapses.webp",
+   "/images/2025/10/146-we-do-not-know-love-we-only-know-addiction.webp",
+   "/images/2025/10/147-love-without-motive-is-dangerous-because-it-cannot-be-bought-or-controlled-it-threatens-the-social-system-built-on-fear-and-possession.webp",
+   "/images/2025/10/148-true-love-does-not-divide-it-burns-through-the-walls-of-me-and-mine-until-only-oneness-remains.webp",
+   "/images/2025/10/149-love-is-not-personal-it-does-not-belong-to-you-nor-to-the-one-you-think-you-love-it-is-universal-impersonal-and-limitless.webp",
+   "/images/2025/10/15-even-if-you-binge-on-twenty-tv-episodes-the-anxiety-doesnt-go-away-the-binge-just-leaves-you-restless-searching-for-the-next-escape.webp",
+   "/images/2025/10/150-the-ego-cannot-love-it-can-only-bargain-cling-seduce-and-possess.webp",
+   "/images/2025/10/151-true-love-is-not-seasonal-it-does-not-bloom-in-spring-and-die-in-winter-it-is-timeless-beyond-all-seasons.webp",
+   "/images/2025/10/153-the-present-can-never-fulfil-the-endless-demands-of-the-mind-no-wonder-humans-are-always-dissatisfied.webp",
+   "/images/2025/10/154-the-mind-is-obsessed-with-becoming-yesterday-i-was-this-tomorrow-i-must-be-that-the-present-is-only-a-tool-for-this-endless-becoming.webp",
+   "/images/2025/10/155-becoming-whispers-you-are-not-enough-now-wisdom-whispers-what-you-seek-is-already-here.webp",
+   "/images/2025/10/156-the-mind-comments-on-everything-it-encounters-the-colour-of-the-walls-the-size-of-a-painting-the-way-strangers-walk-none-of-it-changes-yet-the-commentary-never-stops.webp",
+   "/images/2025/10/157-the-chaos-in-society-is-nothing-but-the-reflection-of-millions-of-restless-minds.webp",
+   "/images/2025/10/158-becoming-is-a-trap-it-tells-you-you-are-not-enough-now-and-keeps-you-running-in-circles.webp",
+   "/images/2025/10/159-the-past-is-always-whispering-you-did-this-you-said-that-let-it-speak-you-are-no-longer-its-story.webp",
+   "/images/2025/10/16-we-pour-trillions-of-dollars-into-weapons-that-can-erase-humanity-and-call-it-security-this-is-madness-dressed-as-progress.webp",
+   "/images/2025/10/160-the-universe-will-never-rearrange-itself-to-fit-your-preferences-you-must-accept-it-as-it-is.webp",
+   "/images/2025/10/161-meeting-the-moment-fresh-means-dropping-the-story-without-story-even-the-ordinary-becomes-sacred.webp",
+   "/images/2025/10/162-you-complain-that-the-world-is-divided-but-dont-realise-that-your-love-is-divided-into-mine-and-not-mine.webp",
+   "/images/2025/10/163-acceptance-is-born-when-you-stop-taking-sides-within-yourself.webp",
+   "/images/2025/10/164-the-present-moment-carries-no-story-it-is-memory-and-expectation-that-stitch-a-story-around-it-turning-it-into-a-prison.webp",
+   "/images/2025/10/165-trust-the-intelligence-that-grows-your-body-in-the-womb-and-holds-the-stars-in-orbit-life-has-always-carried-you-even-before-you-had-a-name.webp",
+   "/images/2025/10/167-we-have-built-machines-that-are-smarter-than-us-yet-we-are-unable-to-sit-quietly-with-ourselves-for-five-minutes.webp",
+   "/images/2025/10/168-artificial-intelligence-may-outthink-you-but-it-cannot-out-see-you-only-awareness-can-do-that.webp",
+   "/images/2025/10/169-you-scroll-endlessly-for-connection-but-the-more-you-swipe-the-lonelier-you-become-technology-gives-you-reach-but-not-depth.webp",
+   "/images/2025/10/17-our-grandparents-lived-with-little-yet-knew-contentment-we-live-with-abundance-yet-drown-in-depression-and-anxiety.webp",
+   "/images/2025/10/170-algorithms-know-your-desires-better-than-you-do-yet-they-cannot-tell-you-why-it-is-you-desire-in-the-first-place.webp",
+   "/images/2025/10/171-we-think-ai-will-enslave-humanity-the-truth-is-we-are-already-enslaved-by-desires-hatred-and-division.webp",
+   "/images/2025/10/172-we-spend-billions-teaching-machines-to-learn-while-refusing-to-learn-the-simplest-truth-that-we-are-not-our-thoughts.webp",
+   "/images/2025/10/173-the-metaverse-promises-infinite-realities-yet-you-are-terrified-to-face-the-only-reality-that-matters-this-one.webp",
+   "/images/2025/10/174-ai-can-generate-a-thousand-versions-of-your-face-but-none-will-show-you-the-consciousness-behind-the-face.webp",
+   "/images/2025/10/175-technology-amplifies-your-distractions-making-you-faster-at-running-away-from-yourself.webp",
+   "/images/2025/10/176-you-are-terrified-of-ai-becoming-conscious-but-not-terrified-of-living-your-whole-life-unconsciously.webp",
+   "/images/2025/10/177-we-have-trained-ai-to-talk-like-humans-while-humans-have-forgotten-how-to-sit-in-silence.webp",
+   "/images/2025/10/178-we-fear-ai-creating-monsters-forgetting-that-humanity-has-already-created-war-famine-and-destruction-without-its-help.webp",
+   "/images/2025/10/18-impatience-has-become-our-new-religion-we-cant-even-wait-an-extra-second-once-a-traffic-light-turns-green-without-honking.webp",
+   "/images/2025/10/19-even-the-longing-for-enlightenment-is-a-desire.webp",
+   "/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
+   "/images/2025/10/20-the-real-discovery-is-simple-and-unsettling-you-are-already-whole-no-object-no-experience-no-person-can-complete-you.webp",
+   "/images/2025/10/21-peace-is-never-sold-in-a-mall.webp",
+   "/images/2025/10/22-we-are-surrounded-by-unlimited-entertainment-yet-restless-surrounded-by-people-yet-lonely-surrounded-by-abundance-yet-empty-inside-1.webp",
+   "/images/2025/10/22-we-are-surrounded-by-unlimited-entertainment-yet-restless-surrounded-by-people-yet-lonely-surrounded-by-abundance-yet-empty-inside.webp",
+   "/images/2025/10/23-the-emptiness-within-cannot-be-filled-by-netflix-sex-food-or-money-1.webp",
+   "/images/2025/10/23-the-emptiness-within-cannot-be-filled-by-netflix-sex-food-or-money.webp",
+   "/images/2025/10/24-the-greatest-wealth-is-not-accumulation-but-the-realisation-that-you-are-complete-and-need-nothing-1.webp",
+   "/images/2025/10/24-the-greatest-wealth-is-not-accumulation-but-the-realisation-that-you-are-complete-and-need-nothing.webp",
+   "/images/2025/10/25-we-have-more-possessions-than-any-generation-before-us-yet-we-sit-in-rooms-filled-with-everything-and-feel-nothing-but-emptiness.webp",
+   "/images/2025/10/26-the-addiction-to-instant-gratification-has-made-us-strangers-to-patience-we-cannot-wait-not-even-for-ourselves.webp",
+   "/images/2025/10/27-the-search-ends-not-in-the-temple-not-in-another-persons-arms-it-ends-here-in-the-recognition-that-you-are-already-whole.webp",
+   "/images/2025/10/28-technology-has-not-liberated-us-it-has-numbed-us-we-are-drowning-in-options-yet-starving-for-wisdom.webp",
+   "/images/2025/10/29-we-have-spent-lifetimes-perfecting-the-art-of-distraction-terrified-of-facing-ourselves-for-even-a-moment.webp",
+   "/images/2025/10/3-our-minds-have-been-conditioned-to-seek-the-happy-and-the-pleasurable-it-takes-tremendous-effort-to-truly-live-in-the-present.webp",
+   "/images/2025/10/30-we-have-forgotten-how-to-sit-with-our-discomfort.webp",
+   "/images/2025/10/31-technological-progress-is-measured-in-speed-but-speed-without-direction-is-only-a-faster-way-to-lose-yourself.webp",
+   "/images/2025/10/33-right-action-comes-from-the-space-of-awareness-that-sees-the-whole-movement-without-resistance.webp",
+   "/images/2025/10/34-superficial-acceptance-always-fails-because-while-you-accept-the-outer-event-you-deny-the-emotions-that-arise-within-you.webp",
+   "/images/2025/10/35-the-more-you-repress-emotions-in-the-name-of-acceptance-the-stronger-they-return-as-resentment.webp",
+   "/images/2025/10/36-every-time-you-repress-anger-in-the-name-of-spirituality-you-plant-seeds-of-future-violence.webp",
+   "/images/2025/10/37-right-action-is-never-born-out-of-control-it-is-born-out-of-clarity.webp",
+   "/images/2025/10/38-you-dont-need-more-choices-you-need-clarity-without-it-every-choice-is-just-another-form-of-confusion.webp",
+   "/images/2025/10/39-when-you-act-from-fear-your-action-carries-fear-into-the-world-when-you-act-from-awareness-it-carries-freedom.webp",
+   "/images/2025/10/4-the-place-to-start-investigating-is-this-consciousness-itself-from-which-the-mind-and-the-i-arise.webp",
+   "/images/2025/10/40-the-world-tells-you-to-manage-your-anger-truth-tells-you-to-face-it-and-uncover-its-roots.webp",
+   "/images/2025/10/41-action-taken-to-escape-discomfort-will-only-create-more-discomfort.webp",
+   "/images/2025/10/42-you-cannot-polish-anger-into-compassion-you-must-see-it-as-it-is-without-repression-or-the-demand-to-transform-it.webp",
+   "/images/2025/10/44-true-silence-is-not-the-absence-of-sound-it-is-the-background-on-which-all-sound-appears-and-disappears.webp",
+   "/images/2025/10/45-words-circle-around-the-truth-silence-alone-enters-it.webp",
+   "/images/2025/10/46-sitting-in-silence-is-not-inactivity-it-is-a-radical-act-of-facing-yourself-without-escape.webp",
+   "/images/2025/10/47-stillness-is-not-created-it-is-uncovered-it-has-always-been-there-hidden-beneath-the-clutter-of-thought.webp",
+   "/images/2025/10/48-even-the-loudest-noise-arises-in-silence-lives-for-a-moment-and-falls-back-into-the-same-silence.webp",
+   "/images/2025/10/49-to-seek-silence-in-caves-or-mountains-is-to-miss-the-point-the-silence-you-long-for-is-already-here-within-you.webp",
+   "/images/2025/10/5-you-are-not-what-happens-you-are-the-consciousness-which-makes-it-happen.webp",
+   "/images/2025/10/50-sitting-in-silence-is-not-withdrawal-from-life-it-is-the-courage-to-face-yourself-without-escape.webp",
+   "/images/2025/10/51-silence-is-the-ground-on-which-thought-arises-for-a-while-and-then-dissolves-the-ground-always-remains.webp",
+   "/images/2025/10/52-silence-seeks-nothing-and-reveals-everything.webp",
+   "/images/2025/10/53-the-sages-sat-in-silence-not-because-they-had-nothing-to-say-but-because-they-saw-that-silence-itself-was-the-teaching.webp",
+   "/images/2025/10/54-the-silence-of-a-sage-is-not-emptiness-but-overflowing-presence-sit-near-such-a-one-and-you-will-feel-it-seeping-into-your-bones-without-a-single-word-spoken.webp",
+   "/images/2025/10/56-if-drugs-could-give-enlightenment-the-buddha-would-have-said-so.webp",
+   "/images/2025/10/57-psychedelic-chemicals-can-alter-the-brain-and-the-mind-but-they-cannot-touch-the-consciousness-which-is-the-source-of-both.webp",
+   "/images/2025/10/58-to-confuse-drug-induced-visions-with-awakening-is-to-mistake-fireworks-for-the-sun-bright-for-a-moment-but-gone-by-morning.webp",
+   "/images/2025/10/59-the-danger-of-psychedelics-is-the-delusion-of-thinking-you-have-arrived-when-you-have-only-wandered-further.webp",
+   "/images/2025/10/6-the-greatest-undertaking-is-to-understand-this-consciousness-which-makes-us-who-we-are-everything-else-is-just-entertainment.webp",
+   "/images/2025/10/60-an-lsd-trip-may-show-you-a-universe-opening-up-but-the-reality-you-seek-is-beyond-openings-and-closings.webp",
+   "/images/2025/10/61-psychedelics-can-flood-you-with-visions-but-visions-are-still-within-the-realm-of-the-mind.webp",
+   "/images/2025/10/62-the-timeless-reality-you-seek-is-not-an-experience-it-is-what-remains-when-all-experiences-fall-away.webp",
+   "/images/2025/10/63-to-depend-on-substances-for-glimpses-of-truth-is-to-hand-over-your-freedom-to-chemistry-what-is-born-of-a-pill-dies-with-a-pill.webp",
+   "/images/2025/10/64-a-drug-may-shift-your-perception-but-it-cannot-dissolve-the-perceiver.webp",
+   "/images/2025/10/65-psychedelics-feed-the-minds-hunger-for-novelty-but-novelty-is-not-awakening-it-is-just-more-content-the-same-as-netflix.webp",
+   "/images/2025/10/66-spiritual-awakening-is-not-found-in-the-extraordinary-but-in-the-ordinary-when-seen-without-distortion.webp",
+   "/images/2025/10/67-psychedelic-drugs-promise-transcendence-but-what-they-really-sell-is-escape.webp",
+   "/images/2025/10/68-spiritual-highs-are-still-highs-they-rise-peak-and-collapse-truth-does-not-rise-or-fall-it-simply-is.webp",
+   "/images/2025/10/69-we-run-from-boredom-but-boredom-itself-is-a-doorway-if-you-can-face-it-without-escape-the-timeless-opens-up.webp",
+   "/images/2025/10/7-timelessness-is-not-more-time-it-is-not-eternity-timelessness-is-beyond-time-itself.webp",
+   "/images/2025/10/70-you-dont-have-to-add-more-spiritual-experiences-to-your-basket-you-need-to-drop-the-basket-itself.webp",
+   "/images/2025/10/72-the-mind-wants-tomorrow-to-be-predictable-but-life-has-never-obeyed-that-demand-the-sooner-you-accept-this-the-sooner-you-will-find-peace.webp",
+   "/images/2025/10/73-security-is-a-myth-we-keep-worshipping-though-it-has-never-once-delivered-everything-is-vulnerable-to-collapse.webp",
+   "/images/2025/10/74-courage-is-not-the-absence-of-fear-but-the-willingness-to-step-into-the-unknown.webp",
+   "/images/2025/10/75-you-have-spent-decades-trying-to-control-tomorrow-what-has-all-this-effort-given-you-except-anxiety-and-endless-fear.webp",
+   "/images/2025/10/76-every-moment-of-your-life-is-uncertain-you-can-resist-it-and-suffer-or-you-can-face-it-and-be-alive.webp",
+   "/images/2025/10/77-we-imagine-continuity-where-none-exists-each-moment-is-new-unrepeatable-a-fresh-creation-from-nothing.webp",
+   "/images/2025/10/78-the-moment-you-stop-demanding-certainty-life-reveals-itself-as-an-adventure-the-unknown-becomes-your-companion-instead-of-your-enemy.webp",
+   "/images/2025/10/79-uncertainty-is-not-a-problem-to-be-solved-it-is-the-very-nature-of-existence-when-you-stop-trying-to-solve-it-you-begin-to-live-it.webp",
+   "/images/2025/10/8-when-we-compare-the-what-is-to-what-was-we-feel-frustrated-the-mind-says-it-was-so-beautiful-then-i-want-those-feelings-back-but-why-are-you-living-in-the-past.webp",
+   "/images/2025/10/80-you-cannot-predict-your-next-thought-yet-you-keep-demanding-that-the-whole-of-tomorrow-bow-down-to-your-control.webp",
+   "/images/2025/10/81-every-moment-is-uncertain-the-mind-resists-this-because-it-exposes-the-illusion-of-control-on-which-the-ego-thrives.webp",
+   "/images/2025/10/82-each-day-we-fight-uncertainty-but-uncertainty-is-the-fabric-of-life-to-resist-it-is-to-resist-existence-itself.webp",
+   "/images/2025/10/83-security-is-nothing-but-the-egos-dream-of-permanence-life-itself-has-never-promised-permanence-it-only-offers-this-moment.webp",
+   "/images/2025/10/84-uncertainty-is-not-your-enemy-it-is-your-teacher-showing-you-that-life-cannot-be-boxed-or-contained.webp",
+   "/images/2025/10/85-when-you-truly-embrace-uncertainty-the-future-is-no-longer-a-burden-it-becomes-a-mystery-to-be-lived.webp",
+   "/images/2025/10/87-escape-is-the-default-habit-of-the-mind-what-you-run-from-today-will-still-be-waiting-for-you-tomorrow.webp",
+   "/images/2025/10/88-to-sit-with-anxiety-without-escape-is-terrifying-but-liberating-when-you-stop-running-the-energy-becomes-available-to-go-inwards.webp",
+   "/images/2025/10/89-anxiety-is-a-sensation-in-the-body-not-a-death-sentence-it-is-simply-discomfort-magnified-by-fear.webp",
+   "/images/2025/10/9-there-is-time-for-seeking-and-a-time-to-drop-all-seeking-in-the-later-stages-seeking-itself-can-become-an-obstacle.webp",
+   "/images/2025/10/90-the-greatest-shift-comes-when-you-realize-that-you-are-not-your-anxiety-you-are-the-one-who-perceives-it.webp",
+   "/images/2025/10/91-depression-and-fear-are-not-enemies-to-be-destroyed-they-are-teachers-pointing-towards-what-remains-unresolved-within-you.webp",
+   "/images/2025/10/92-anxiety-persists-not-because-it-is-stronger-than-you-but-because-you-keep-rejecting-it.webp",
+   "/images/2025/10/93-you-can-either-build-a-story-around-your-emotions-and-become-their-prisoner-or-you-can-watch-them-rise-and-fall-like-clouds-knowing-they-are-not-you.webp",
+   "/images/2025/10/94-escape-says-i-cannot-face-this-wisdom-says-this-too-is-a-part-of-me.webp",
+   "/images/2025/10/95-anxiety-thrives-on-your-resistance-when-resistance-ends-anxiety-loses-its-power-and-is-revealed-as-nothing-more-than-passing-energy.webp",
+   "/images/2025/10/96-the-moment-you-stop-identifying-with-mental-states-they-lose-their-grip-you-see-them-for-what-they-are-temporary-visitors-who-never-owned-the-house.webp",
+   "/images/2025/10/97-the-habit-of-postponing-discomfort-is-slow-suicide-you-die-bit-by-bit-every-day.webp",
+   "/images/2025/10/98-fear-expands-in-the-dark-corners-you-refuse-to-enter-the-moment-you-shine-awareness-into-those-corners-it-shrinks.webp",
+   "/images/2025/10/99-the-ego-tells-you-that-if-you-face-your-fear-you-will-be-destroyed-the-truth-is-the-opposite-if-you-do-not-face-fear-it-will-destroy-you.webp",
+   "/images/2025/10/rajiv-agarwal-1.webp",
+   "/images/2026/02/monk-in-the-mainson-rajiv-agarwal.webp",
+   "/images/2026/02/rajiv-agarwal.webp",
+   "/images/2026/03/rajiv-agarwal3.webp"
+  ]
+ },
+ "books": {
+  "/a-thousand-doors-to-the-infinite/": {
+   "@type": "Book",
+   "@id": "https://innerspiritualawakening.com/a-thousand-doors-to-the-infinite/#book",
+   "name": "A Thousand Doors to the Infinite",
+   "url": "https://innerspiritualawakening.com/a-thousand-doors-to-the-infinite/",
+   "author": {
+    "@id": "https://innerspiritualawakening.com/#person"
+   },
+   "image": "https://innerspiritualawakening.com/images/2026/02/a-thousand-doors-13.webp",
+   "description": "What happens when the mind’s deepest doubts become doorways to awakening? This is not another self-help book. It is a living dialogue between seeker and teacher.",
+   "inLanguage": "en",
+   "bookFormat": "https://schema.org/EBook",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ASIN",
+    "value": "B0FV59763Y"
+   },
+   "sameAs": [
+    "https://www.amazon.com/dp/B0FV59763Y"
+   ]
+  },
+  "/monk-in-the-mansion/": {
+   "@type": "Book",
+   "@id": "https://innerspiritualawakening.com/monk-in-the-mansion/#book",
+   "name": "The Monk in the Mansion",
+   "url": "https://innerspiritualawakening.com/monk-in-the-mansion/",
+   "author": {
+    "@id": "https://innerspiritualawakening.com/#person"
+   },
+   "image": "https://innerspiritualawakening.com/images/2026/02/monk-in-the-mainson-rajiv-agarwal.webp",
+   "description": "There is no material life or spiritual life. There is just life, unfolding in all its beauty.",
+   "inLanguage": "en",
+   "bookFormat": "https://schema.org/EBook",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ASIN",
+    "value": "B0DR7GWZ98"
+   },
+   "sameAs": [
+    "https://www.amazon.com/dp/B0DR7GWZ98",
+    "https://books.apple.com/book/id6739765036"
+   ]
+  }
+ },
+ "chapters": {
+  "/a-thousand-doors-to-the-infinite/the-sacred-fire-of-relationships-chapter-1/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 1,
+   "name": "The Sacred Fire of Relationships"
+  },
+  "/a-thousand-doors-to-the-infinite/anxiety-the-teacher-you-keep-avoiding-chapter-2/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 2,
+   "name": "Anxiety: The Teacher You Keep Avoiding"
+  },
+  "/a-thousand-doors-to-the-infinite/the-illusion-of-becoming-the-simplicity-of-being-chapter-3/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 3,
+   "name": "The Illusion of Becoming, the Simplicity of Being"
+  },
+  "/a-thousand-doors-to-the-infinite/acceptance-without-an-agenda-chapter-4/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 4,
+   "name": "Acceptance Without an Agenda"
+  },
+  "/a-thousand-doors-to-the-infinite/the-bliss-trap-chapter-5/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 5,
+   "name": "The Bliss Trap"
+  },
+  "/a-thousand-doors-to-the-infinite/practice-the-art-of-showing-up-chapter-6/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 6,
+   "name": "Practice: The Art of Showing Up"
+  },
+  "/a-thousand-doors-to-the-infinite/let-the-silence-hold-you-chapter-7/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 7,
+   "name": "Let the Silence Hold You"
+  },
+  "/a-thousand-doors-to-the-infinite/every-experience-is-a-doorway-chapter-8/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 8,
+   "name": "Every Experience Is a Doorway"
+  },
+  "/a-thousand-doors-to-the-infinite/what-is-nothing-more-nothing-less-chapter-9/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 9,
+   "name": "What Is: Nothing More, Nothing Less"
+  },
+  "/a-thousand-doors-to-the-infinite/addiction-to-spiritual-experience-chapter-10/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 10,
+   "name": "Addiction to Spiritual Experience"
+  },
+  "/a-thousand-doors-to-the-infinite/the-radiance-of-the-i-am-chapter-11/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 11,
+   "name": "The Radiance of the I AM"
+  },
+  "/a-thousand-doors-to-the-infinite/perception-memory-chapter-12/": {
+   "book": "/a-thousand-doors-to-the-infinite/",
+   "position": 12,
+   "name": "Perception & Memory"
+  },
+  "/monk-in-the-mansion/chapter-1/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 1,
+   "name": "You Can Renounce the World, But Not Your Mind"
+  },
+  "/monk-in-the-mansion/chapter-2/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 2,
+   "name": "Honoring Everyday Reality"
+  },
+  "/monk-in-the-mansion/chapter-3/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 3,
+   "name": "Honoring Everyday Reality"
+  },
+  "/monk-in-the-mansion/chapter-4/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 4,
+   "name": "Pitfalls of Materialism"
+  },
+  "/monk-in-the-mansion/chapter-5/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 5,
+   "name": "Ego and its Traps"
+  },
+  "/monk-in-the-mansion/chapter-6/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 6,
+   "name": "Status Symbolism"
+  },
+  "/monk-in-the-mansion/chapter-7/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 7,
+   "name": "Your Self Worth"
+  },
+  "/monk-in-the-mansion/chapter-8/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 8,
+   "name": "Societal Pressure"
+  },
+  "/monk-in-the-mansion/chapter-9/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 9,
+   "name": "Compulsive Buying"
+  },
+  "/monk-in-the-mansion/chapter-10/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 10,
+   "name": "Ecological impact"
+  },
+  "/monk-in-the-mansion/chapter-11/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 11,
+   "name": "Neglecting Non-Material Values"
+  },
+  "/monk-in-the-mansion/chapter-12/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 12,
+   "name": "Mindful Materialistic Pursuits"
+  },
+  "/monk-in-the-mansion/chapter-13/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 13,
+   "name": "Ethical Livelihood"
+  },
+  "/monk-in-the-mansion/chapter-14/": {
+   "book": "/monk-in-the-mansion/",
+   "position": 14,
+   "name": "Integrating Material and Spiritual Dimensions"
+  }
+ },
+ "h1Fixes": {
+  "/monk-in-the-mansion/chapter-12/": [
+   "Chapter 11 - Mindful Materialistic Pursuits",
+   "Chapter 12 - Mindful Materialistic Pursuits"
+  ],
+  "/monk-in-the-mansion/chapter-4/": [
+   "Chater 4 - Pitfalls of Materialism",
+   "Chapter 4 - Pitfalls of Materialism"
+  ]
+ },
+ "podcastSeries": {
+  "route": "/podcast/",
+  "@type": "PodcastSeries",
+  "@id": "https://innerspiritualawakening.com/podcast/#series",
+  "name": "Inner Spiritual Awakening",
+  "url": "https://innerspiritualawakening.com/podcast/",
+  "author": {
+   "@id": "https://innerspiritualawakening.com/#person"
+  },
+  "inLanguage": "en",
+  "sameAs": [
+   "https://open.spotify.com/show/2j3Ykmq0ZR1EdKMQaP0sH8",
+   "https://podcasts.apple.com/podcast/id1455825912"
+  ],
+  "webFeed": null
+ },
+ "episodes": {
+  "/podcast/the-desire-to-be-desireless/": {
+   "name": "The Desire to Be Desireless – Podcast 37",
+   "datePublished": "2026-10-01",
+   "spotify": "https://open.spotify.com/episode/6EzVNtig1alCytUeXcOnvO"
+  },
+  "/podcast/my-obsession-with-enlightenment-journey-through-bliss-god-gurus/": {
+   "name": "My Obsession with Enlightenment: Journey through Bliss, God & Gurus – Podcast 36",
+   "datePublished": "2026-09-26",
+   "spotify": "https://open.spotify.com/episode/096pVgqlePqK4iKkETfNkL"
+  },
+  "/podcast/your-relationship-is-your-zen-teacher-podcast-35/": {
+   "name": "Your Relationship Is Your Zen Teacher – Podcast 35",
+   "datePublished": "2026-09-17",
+   "spotify": "https://open.spotify.com/episode/62dqe0t0aitmuDovLXtZK1"
+  },
+  "/podcast/arjuna-wanted-peace-krishna-gave-him-war-philosophy-of-the-gita/": {
+   "name": "Arjuna wanted peace but Krishna gave him a war: Understanding the Philosophy of the Gita – Podcast 34",
+   "datePublished": "2026-09-09",
+   "spotify": "https://open.spotify.com/episode/0lXvtrEv5nzZHMDfJhHcEI"
+  },
+  "/podcast/the-5-most-unsettling-doubts-on-the-spiritual-path/": {
+   "name": "The 5 Most Unsettling Doubts on the Spiritual Path – Podcast 33",
+   "datePublished": "2026-08-31",
+   "spotify": "https://open.spotify.com/episode/3ZfTjvQX5wEwV1WLP8cBbe"
+  },
+  "/podcast/from-curiosity-to-obsession-my-nisargadatta-years/": {
+   "name": "From Curiosity to Obsession: My Nisargadatta Years – Podcast 32",
+   "datePublished": "2026-08-31",
+   "spotify": "https://open.spotify.com/episode/2FL0YWlsLjV7fNtwHJPIII"
+  },
+  "/podcast/guru-hopping-why-the-next-teacher-will-not-enlighten-you/": {
+   "name": "Guru Hopping: Why the Next Teacher Will Not Enlighten You – Podcast 31",
+   "datePublished": "2026-08-29",
+   "spotify": "https://open.spotify.com/episode/7zlIJiYpt7oPIlinYB2cFy"
+  },
+  "/podcast/pre-verbal-awareness-part-2-catching-the-mind-before-it-speaks/": {
+   "name": "Pre-Verbal Awareness Part 2: Catching the Mind Before It Speaks – Podcast 30",
+   "datePublished": "2026-08-15",
+   "spotify": "https://open.spotify.com/episode/5iiJ944QI3t3897YWSSbJp"
+  },
+  "/podcast/pre-verbal-awareness-catching-the-mind-before-it-speaks-podcast-29/": {
+   "name": "Pre-Verbal Awareness: Catching the Mind Before It Speaks – Podcast 29",
+   "datePublished": "2026-08-04",
+   "spotify": "https://open.spotify.com/episode/0BCJLQdawgRD69cwHfNve8"
+  },
+  "/podcast/learning-to-seeing-past-spiritual-words/": {
+   "name": "Learning to Seeing Past Spiritual Words – Podcast 28",
+   "datePublished": "2026-08-04",
+   "spotify": "https://open.spotify.com/episode/7DRodBYwVYk0tRfUYbWoHQ"
+  },
+  "/podcast/spiritual-bypassing-awakening-cant-fix-what-you-refuse-to-see/": {
+   "name": "Spiritual Bypassing-Awakening Can’t Fix What You Refuse to See – Podcast 27",
+   "datePublished": "2026-07-14",
+   "spotify": "https://open.spotify.com/episode/7zDl7R3FvOf0f0dECAzcRx"
+  },
+  "/podcast/three-times-the-buddha-walked-away-hardest-lessons-in-compassion/": {
+   "name": "Three Times the Buddha Walked Away – Hardest Lessons in Compassion – Podcast 26",
+   "datePublished": "2026-07-08",
+   "spotify": "https://open.spotify.com/episode/6tkeaZdD0wz7t2LKQLVRk4"
+  },
+  "/podcast/the-trap-of-spiritual-experiences/": {
+   "name": "The Trap of Spiritual Experiences – Podcast 25",
+   "datePublished": "2026-06-19",
+   "spotify": "https://open.spotify.com/episode/6puJdJTk5glu5R5u8txasQ"
+  },
+  "/podcast/which-one-will-you-choose-filing-your-tax-returns-or-a-calm-spiritual-retreat/": {
+   "name": "Which one will you choose – Filing your tax returns or a Calm Spiritual Retreat? – Podcast 24",
+   "datePublished": "2026-06-19",
+   "spotify": "https://open.spotify.com/episode/4fwz38ANLOw1xgXSt1pWBX"
+  },
+  "/podcast/the-spiritual-gift-of-being-misunderstood/": {
+   "name": "The Spiritual Gift of Being Misunderstood – Podcast 23",
+   "datePublished": "2026-06-08",
+   "spotify": "https://open.spotify.com/episode/2ewQjCZvbAAorlbfNERadW"
+  },
+  "/podcast/the-courage-of-being-aware-in-a-broken-world/": {
+   "name": "The Courage of Being Aware in a Broken World – Podcast 22",
+   "datePublished": "2026-06-08",
+   "spotify": "https://open.spotify.com/episode/19vlhIug1xCDVHRLULJvwn"
+  },
+  "/podcast/is-everything-destined-or-do-we-have-free-will/": {
+   "name": "Is Everything Destined or do we have Free Will – Podcast 21",
+   "datePublished": "2026-05-25",
+   "spotify": "https://open.spotify.com/episode/2XHJmrO5STQ9XRUbMQM4Kw"
+  },
+  "/podcast/beyond-quantum-physics/": {
+   "name": "Beyond Quantum Physics – Podcast 20",
+   "datePublished": "2026-05-25",
+   "spotify": "https://open.spotify.com/episode/4jP1jYHuxhr4cuJnM9fNwg"
+  },
+  "/podcast/4-dangerous-traps-on-the-spiritual-path/": {
+   "name": "4 Dangerous Traps On The Spiritual Path – Podcast 19",
+   "datePublished": "2026-05-20",
+   "spotify": "https://open.spotify.com/episode/7j3jVkHTt30pQ9Nm6k0Oai"
+  },
+  "/podcast/advaita-and-the-collapse-of-all-concepts/": {
+   "name": "Advaita and the Collapse of All Concepts – Podcast 18",
+   "datePublished": "2026-05-04",
+   "spotify": "https://open.spotify.com/episode/5LIUrmJS05kuTv6sHRdT7V"
+  },
+  "/podcast/form-is-emptiness-emptiness-is-form/": {
+   "name": "Form is Emptiness. Emptiness is Form – Podcast 17",
+   "datePublished": "2026-04-14",
+   "spotify": "https://open.spotify.com/episode/2DahHiSLTzNaUEnvqaYrtU"
+  },
+  "/podcast/ai-induced-fear-anxiety-uncertainty-how-spirituality-can-help/": {
+   "name": "AI-induced fear, anxiety & uncertainty – How Spirituality can help – Podcast 16",
+   "datePublished": "2026-03-18",
+   "spotify": "https://open.spotify.com/episode/3AQJz8WwOXeH8WKmcRXEbz"
+  },
+  "/podcast/the-me-prison-how-society-creates-a-false-identity-how-to-break-free/": {
+   "name": "The ‘Me’ Prison, How Society creates a False Identity & How to Break Free – Podcast 15",
+   "datePublished": "2026-03-12",
+   "spotify": "https://open.spotify.com/episode/6bcnbiUMjs7IAVcGWSMjDh"
+  },
+  "/podcast/the-hidden-wound-of-shame-and-guilt-on-the-spiritual-path/": {
+   "name": "The Hidden Wound of Shame and Guilt on the Spiritual Path – Podcast 14",
+   "datePublished": "2026-03-11",
+   "spotify": "https://open.spotify.com/episode/6pC94BoPP88t92YawVYw7o"
+  },
+  "/podcast/ten-thousand-sorrows-one-heart-spiritual-response-to-a-world-on-fire/": {
+   "name": "Ten Thousand Sorrows, One Heart: Spiritual Response to a World on Fire – Podcast 13",
+   "datePublished": "2026-03-02",
+   "spotify": "https://open.spotify.com/episode/2mX2MBc6UiWTPa1AqlqSEO"
+  },
+  "/podcast/your-past-is-not-your-identity/": {
+   "name": "Your Past Is Not Your Identity – Podcast 12",
+   "datePublished": "2026-02-25",
+   "spotify": "https://open.spotify.com/episode/3vKAc0bIGldTgKCRNimqSj"
+  },
+  "/podcast/reading-about-water-while-dying-of-thirst/": {
+   "name": "Reading About Water While Dying of Thirst – Podcast 11",
+   "datePublished": "2026-02-25",
+   "spotify": "https://open.spotify.com/episode/1tuTMOL2N6YfMqZH59TO0s"
+  },
+  "/podcast/what-the-himalayan-sages-finally-taught-me/": {
+   "name": "What The Himalayan Sages Finally Taught Me – Podcast 10",
+   "datePublished": "2026-02-25",
+   "spotify": "https://open.spotify.com/episode/1oCroNWC9XoJ4BQnDf0ben"
+  },
+  "/podcast/courage-to-let-go/": {
+   "name": "Courage To Let Go – Podcast 9",
+   "datePublished": "2026-02-25",
+   "spotify": "https://open.spotify.com/episode/19dos32nkz1dAcTC18jKYI"
+  },
+  "/podcast/beyond-anxiety-depression/": {
+   "name": "Beyond Anxiety & Depression – Podcast 5",
+   "datePublished": "2025-09-17",
+   "spotify": "https://open.spotify.com/episode/6I2MAG4rx2rEoiZkgU25t8"
+  },
+  "/podcast/give-this-moment-a-chance/": {
+   "name": "Give This Moment a Chance – Podcast 3",
+   "datePublished": "2025-09-17",
+   "spotify": "https://open.spotify.com/episode/4Gw0VeC3X1IGpfIQ3QoHWT"
+  },
+  "/podcast/love-without-motive/": {
+   "name": "Love Without Motive – Podcast 4",
+   "datePublished": "2025-09-16",
+   "spotify": "https://open.spotify.com/episode/6C3tD95d6um0k92qYqqQLH"
+  },
+  "/podcast/psychedelics-mistaking-the-trip-for-truth/": {
+   "name": "Psychedelics- Mistaking the Trip for Truth – Podcast 8",
+   "datePublished": "2025-09-16",
+   "spotify": "https://open.spotify.com/episode/64EHyaCVN6aSolmxOZ0yGZ"
+  },
+  "/podcast/living-with-uncertainty-spiritual/": {
+   "name": "Living With Uncertainty- A Spiritual Perspective – Podcast 6",
+   "datePublished": "2025-09-16",
+   "spotify": "https://open.spotify.com/episode/3PPkTG2Bh3TdXs4n7Vim5t"
+  },
+  "/podcast/power-of-silence/": {
+   "name": "The Power Of Silence – Podcast 7",
+   "datePublished": "2025-09-16",
+   "spotify": "https://open.spotify.com/episode/1YjnwEFEld8ajgIikfkXLg"
+  },
+  "/podcast/the-age-of-excess/": {
+   "name": "The Age Of Excess -Podcast 2",
+   "datePublished": "2025-09-10",
+   "spotify": "https://open.spotify.com/episode/37TKgH7xveYVsC0Wj7ii3i"
+  },
+  "/podcast/what-is-right-action/": {
+   "name": "What is Right Action – Podcast 1",
+   "datePublished": "2025-09-03",
+   "spotify": "https://open.spotify.com/episode/17zIqWRYMe7oux25OIdzUL"
+  }
+ },
+ "about": {
+  "/j-krishnamurti/": {
+   "about": {
+    "@type": "Person",
+    "name": "Jiddu Krishnamurti",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q179266",
+     "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+    ]
+   }
+  },
+  "/j-krishnamurti/books-teachings/": {
+   "about": {
+    "@type": "Person",
+    "name": "Jiddu Krishnamurti",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q179266",
+     "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+    ]
+   }
+  },
+  "/j-krishnamurti/death-last-words/": {
+   "about": {
+    "@type": "Person",
+    "name": "Jiddu Krishnamurti",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q179266",
+     "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+    ]
+   }
+  },
+  "/j-krishnamurti/quotes/": {
+   "about": {
+    "@type": "Person",
+    "name": "Jiddu Krishnamurti",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q179266",
+     "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+    ]
+   }
+  },
+  "/j-krishnamurti/teachings/": {
+   "about": {
+    "@type": "Person",
+    "name": "Jiddu Krishnamurti",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q179266",
+     "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/audio-talks-mp3/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/biography-life-story-1/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/biography-life-story-2/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/biography-life-story-3/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/biography-life-story-4/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery-2/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery-3/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery-4/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery-5/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery-6/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery-7/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery-8/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/image-gallery/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/mai-interview-transcript/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/mai-interview/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/sri-nisargadatta-maharaj-quotes/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/nisargadatta-maharaj/vanaja-stories-experiences/": {
+   "about": {
+    "@type": "Person",
+    "name": "Nisargadatta Maharaj",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q175532",
+     "https://en.wikipedia.org/wiki/Nisargadatta_Maharaj"
+    ]
+   }
+  },
+  "/ramana-maharshi/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramana Maharshi",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q288441",
+     "https://en.wikipedia.org/wiki/Ramana_Maharshi"
+    ]
+   }
+  },
+  "/ramana-maharshi/arunachala/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramana Maharshi",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q288441",
+     "https://en.wikipedia.org/wiki/Ramana_Maharshi"
+    ]
+   },
+   "mentions": {
+    "@type": "Thing",
+    "name": "Arunachala",
+    "sameAs": "https://www.wikidata.org/wiki/Q2008024"
+   }
+  },
+  "/ramana-maharshi/death-last-words/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramana Maharshi",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q288441",
+     "https://en.wikipedia.org/wiki/Ramana_Maharshi"
+    ]
+   }
+  },
+  "/ramana-maharshi/quotes/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramana Maharshi",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q288441",
+     "https://en.wikipedia.org/wiki/Ramana_Maharshi"
+    ]
+   }
+  },
+  "/ramana-maharshi/ramanasramam-ashram-tiruvannamalai/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramana Maharshi",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q288441",
+     "https://en.wikipedia.org/wiki/Ramana_Maharshi"
+    ]
+   }
+  },
+  "/ramana-maharshi/teachings/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramana Maharshi",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q288441",
+     "https://en.wikipedia.org/wiki/Ramana_Maharshi"
+    ]
+   }
+  },
+  "/sri-ramakrishna-paramahams-life-biography/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramakrishna",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q183126",
+     "https://en.wikipedia.org/wiki/Ramakrishna"
+    ]
+   }
+  },
+  "/sri-ramakrishna-paramahams-life-biography/father-khudiram-chattopadhyay/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramakrishna",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q183126",
+     "https://en.wikipedia.org/wiki/Ramakrishna"
+    ]
+   }
+  },
+  "/sri-ramakrishna-paramahams-life-biography/life-faqs/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramakrishna",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q183126",
+     "https://en.wikipedia.org/wiki/Ramakrishna"
+    ]
+   }
+  },
+  "/sri-ramakrishna-paramahams-life-biography/maa-kali/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramakrishna",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q183126",
+     "https://en.wikipedia.org/wiki/Ramakrishna"
+    ]
+   }
+  },
+  "/sri-ramakrishna-paramahams-life-biography/quotes-teachings/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramakrishna",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q183126",
+     "https://en.wikipedia.org/wiki/Ramakrishna"
+    ]
+   }
+  },
+  "/sri-ramakrishna-paramahams-life-biography/totapuri-maharaj-guru/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ramakrishna",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q183126",
+     "https://en.wikipedia.org/wiki/Ramakrishna"
+    ]
+   }
+  },
+  "/swami-bhagawan-nityananda-baba/": {
+   "about": {
+    "@type": "Person",
+    "name": "Bhagawan Nityananda",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q2900626",
+     "https://en.wikipedia.org/wiki/Bhagawan_Nityananda"
+    ]
+   }
+  },
+  "/swami-bhagawan-nityananda-baba/chidakash-gita-teachings-quotes/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Chidakash Gita"
+   }
+  },
+  "/swami-bhagawan-nityananda-baba/ganeshpuri/": {
+   "about": {
+    "@type": "Person",
+    "name": "Bhagawan Nityananda",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q2900626",
+     "https://en.wikipedia.org/wiki/Bhagawan_Nityananda"
+    ]
+   },
+   "mentions": {
+    "@type": "Thing",
+    "name": "Ganeshpuri",
+    "sameAs": "https://www.wikidata.org/wiki/Q109623294"
+   }
+  },
+  "/swami-bhagawan-nityananda-baba/miracles-healing/": {
+   "about": {
+    "@type": "Person",
+    "name": "Bhagawan Nityananda",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q2900626",
+     "https://en.wikipedia.org/wiki/Bhagawan_Nityananda"
+    ]
+   }
+  },
+  "/teachers/enlightened-master-bohkar-rimpoche/": {
+   "about": {
+    "@type": "Person",
+    "name": "Bokar Tulku Rinpoche",
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q3200875"
+    ]
+   }
+  },
+  "/teachers/experiences-on-the-path-ajja/": {
+   "about": {
+    "@type": "Person",
+    "name": "Ajja"
+   },
+   "mentions": {
+    "@type": "Thing",
+    "name": "U. G. Krishnamurti",
+    "sameAs": "https://www.wikidata.org/wiki/Q423541"
+   }
+  },
+  "/teachers/sarvanandji-blissful-enlightened-master-guru/": {
+   "about": {
+    "@type": "Person",
+    "name": "Sarvanandji"
+   }
+  },
+  "/advaita-texts/ashtavakra-gita/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Ashtavakra Gita",
+    "sameAs": "https://www.wikidata.org/wiki/Q780145"
+   }
+  },
+  "/advaita-texts/bhagavad-gita-advaita/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Bhagavad Gita",
+    "sameAs": "https://www.wikidata.org/wiki/Q46802"
+   }
+  },
+  "/advaita-vendanta-philosopy/gita/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Bhagavad Gita",
+    "sameAs": "https://www.wikidata.org/wiki/Q46802"
+   }
+  },
+  "/advaita-texts/vivekachudamani/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Vivekachudamani"
+   }
+  },
+  "/upanishads/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Upanishads",
+    "sameAs": "https://www.wikidata.org/wiki/Q6113985"
+   }
+  },
+  "/advaita-vendanta-philosopy/upanishads-nonduality/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Upanishads",
+    "sameAs": "https://www.wikidata.org/wiki/Q6113985"
+   }
+  },
+  "/upanishads/mahavakyas/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Mahāvākyas",
+    "sameAs": "https://www.wikidata.org/wiki/Q2068037"
+   }
+  },
+  "/upanishads/chandogya-upanishad/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Chandogya Upanishad",
+    "sameAs": "https://www.wikidata.org/wiki/Q773328"
+   }
+  },
+  "/upanishads/mandukya-upanishad/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Mandukya Upanishad",
+    "sameAs": "https://www.wikidata.org/wiki/Q1108830"
+   }
+  },
+  "/upanishads/brihadaranyaka-upanishad/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Brihadaranyaka Upanishad"
+   }
+  },
+  "/upanishads/isha-upanishad/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Isha Upanishad"
+   }
+  },
+  "/upanishads/kena-upanishad/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Kena Upanishad"
+   }
+  },
+  "/upanishads/taittiriya-upanishad/": {
+   "about": {
+    "@type": "CreativeWork",
+    "name": "Taittiriya Upanishad"
+   }
+  }
+ },
+ "posts": [
+  "/9-mistakes-on-the-path-to-enlightenment/",
+  "/compassion-right-choice/",
+  "/finding-inner-of-peace-mind/",
+  "/how-i-am-not-the-body-became-the-new-spiritual-denial/",
+  "/how-to-be-happy-in-life/",
+  "/memory-identity-past/",
+  "/my-desire-to-become-desireless/",
+  "/reflections-the-ordinary-as-a-gateway/",
+  "/right-action/",
+  "/rise-of-spiritual-atheist/",
+  "/spiritual-awakening-loneliness/",
+  "/spiritual-ups-downs/",
+  "/stages-of-spiritual-awakening/",
+  "/the-advaita-and-buddhist-traps-of-binary-thinking/",
+  "/the-cereal-aisle-searching-for-enough-in-a-world-of-plenty/",
+  "/the-dark-night-of-the-soul-and-the-path-to-awakening/",
+  "/the-screen-the-silence-confronting-the-egos-escape/",
+  "/what-is-satsang/",
+  "/zen-quotes-spiritual-awakening/"
+ ],
+ "byline": {
+  "template": "blog",
+  "html": "<p class=\"post-byline\" style=\"margin:10px 0 0\">By <a href=\"/rajiv-agarwal/my-journey/\">Rajiv Agarwal</a></p>"
+ },
+ "copyrightSection": {
+  "route": "/terms-conditions/",
+  "html": "<h2 id=\"copyright\">Copyright</h2><p>All text, audio, images and quote graphics on this site are © Rajiv Agarwal. All rights reserved. Do not copy, reproduce or republish them without written permission. To ask for permission, use the <a href=\"/contact-us/\">contact page</a>.</p>"
+ },
+ "replace": [
+  [
+   "https://podcasts.apple.com/au/podcast/inner-spiritual-awakening/id1455825912",
+   "https://podcasts.apple.com/podcast/id1455825912"
+  ],
+  [
+   "https://books.apple.com/ca/book/the-monk-in-the-mansion/id6739765036",
+   "https://books.apple.com/book/id6739765036"
+  ]
+ ]
+}

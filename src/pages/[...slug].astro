@@ -8,6 +8,7 @@ import tdata from '../data/templates.json';
 import site from '../data/site.json';
 import { renderTemplate, newPageSlots, newPageBody, fill, setNewPosts, templateHasComments } from '../lib/parts';
 import { COLLECTIONS, entryRoute, entryGraph, type Coll } from '../lib/templates';
+import { buildGraph, fixHead, fixBody } from '../lib/schema';
 
 const html = import.meta.glob('../content/pages/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
@@ -63,6 +64,11 @@ if (page) {
     preloadImages: d.image ? [{ href: d.image }] : [],
   };
 }
+// schema layer (src/lib/schema.ts): JSON-LD, worldwide locale, post byline and small content fixes
+const tpl = page ? page.template : COLLECTIONS[coll as Coll].template;
+body = fixBody(head.route, tpl, body);
+head = fixHead(head.route, head);
+head = { ...head, jsonld: buildGraph(head.route, head.jsonld, head, body) };
 ---
 <Base {...head}>
 	<Fragment set:html={body} />

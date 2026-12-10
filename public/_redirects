@@ -275,4 +275,3 @@
 /:p0/:p1/:p2/feed/ /:p0/:p1/:p2/ 301
 /:p0/:p1/:p2/feed /:p0/:p1/:p2/ 301
 /wp-sitemap-* /sitemap-index.xml 301
-/wp-content/uploads/* /images/2019/03/logo-3.webp 301

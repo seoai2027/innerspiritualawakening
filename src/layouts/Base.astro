@@ -4,6 +4,7 @@
 import '../styles/site.css';
 import site from '../data/site.json';
 import { header, footer } from '../lib/parts';
+import { fixLinks } from '../lib/schema';
 
 export interface Props {
   route: string;
@@ -51,9 +52,9 @@ const art = Object.entries(p.article || {}).filter(([, v]) => v);
 
 <a class="skip-link screen-reader-text" href="#content">Skip to content</a>
 
-{p.header !== false && <Fragment set:html={header(p.route)} />}
+{p.header !== false && <Fragment set:html={fixLinks(header(p.route), p.route)} />}
 <slot />
-{p.footer !== false && <Fragment set:html={footer(p.route)} />}
+{p.footer !== false && <Fragment set:html={fixLinks(footer(p.route), p.route)} />}
 <script src="../scripts/site.ts"></script>
 <script is:inline define:vars={{ ga: site.analytics }}>
 window.addEventListener('load', function () {
