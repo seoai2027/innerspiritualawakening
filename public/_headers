@@ -14,3 +14,10 @@ https://:project.pages.dev/*
 
 /images/*
   Cache-Control: public, max-age=2592000
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

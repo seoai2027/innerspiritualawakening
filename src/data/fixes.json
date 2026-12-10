@@ -1,0 +1,1849 @@
+{
+ "_note": "Audit fixes (10 Dec 2026), read by src/lib/fixes.ts. Not written by the migration pipeline. Home page excluded (PageSpeed 100). Headings (10 Dec 2026, SEO check): headings = bold-only paragraphs turned into h2/h3; insertHeadings = new h2 before the paragraph that starts with the given text; dropHeadings = body headings that repeat the page H1; renameHeadings = [text, nth occurrence, new text]. replaceHtml = exact HTML swaps for inline headings that the other rules cannot reach.",
+ "rename": [
+  [
+   "/images/thumbs/jiddu-krishnamurtis-quotes-8-rke4sqxqk6eertq2b152p8od8j79zr26ndxxt3z8nc-768w.webp",
+   "/images/thumbs/jiddu-krishnamurti-quotes-thumb-768w.webp"
+  ],
+  [
+   "/images/thumbs/jiddu-krishnamurtis-quotes-8-rke4sqxqk6eertq2b152p8od8j79zr26ndxxt3z8nc-960w.avif",
+   "/images/thumbs/jiddu-krishnamurti-quotes-thumb-960w.avif"
+  ],
+  [
+   "/images/thumbs/jiddu-krishnamurtis-quotes-8-rke4sqxqk6eertq2b152p8od8j79zr26ndxxt3z8nc-480w.avif",
+   "/images/thumbs/jiddu-krishnamurti-quotes-thumb-480w.avif"
+  ],
+  [
+   "/images/thumbs/jiddu-krishnamurtis-quotes-8-rke4sqxqk6eertq2b152p8od8j79zr26ndxxt3z8nc-768w.avif",
+   "/images/thumbs/jiddu-krishnamurti-quotes-thumb-768w.avif"
+  ],
+  [
+   "/images/thumbs/jiddu-krishnamurtis-quotes-8-rke4sqxqk6eertq2b152p8od8j79zr26ndxxt3z8nc-480w.webp",
+   "/images/thumbs/jiddu-krishnamurti-quotes-thumb-480w.webp"
+  ],
+  [
+   "/images/thumbs/jiddu-krishnamurtis-quotes-8-rke4sqxqk6eertq2b152p8od8j79zr26ndxxt3z8nc.webp",
+   "/images/thumbs/jiddu-krishnamurti-quotes-thumb.webp"
+  ],
+  [
+   "/images/thumbs/jiddu-krishnamurtis-quotes-8-rke4sqxqk6eertq2b152p8od8j79zr26ndxxt3z8nc.avif",
+   "/images/thumbs/jiddu-krishnamurti-quotes-thumb.avif"
+  ],
+  [
+   "/images/thumbs/dark-night-of-the-soul-rkfq9qei46g1jbu88xi3ajgawpzoyrykozog5v2xn4.avif",
+   "/images/thumbs/dark-night-of-the-soul-thumb.avif"
+  ],
+  [
+   "/images/thumbs/dark-night-of-the-soul-rkfq9qei46g1jbu88xi3ajgawpzoyrykozog5v2xn4.webp",
+   "/images/thumbs/dark-night-of-the-soul-thumb.webp"
+  ],
+  [
+   "/images/thumbs/meditation-techniques-rjdcdnkyuh2rhxp631svualuwjxqz3jcyv4n651wwg.avif",
+   "/images/thumbs/meditation-techniques-thumb.avif"
+  ],
+  [
+   "/images/thumbs/meditation-techniques-rjdcdnkyuh2rhxp631svualuwjxqz3jcyv4n651wwg.webp",
+   "/images/thumbs/meditation-techniques-thumb.webp"
+  ],
+  [
+   "/images/thumbs/lonlinenss-spiritual-rkfq9nkzjoc6khybpea7l25x4kdlbondolpzq1745s.webp",
+   "/images/thumbs/spiritual-loneliness-thumb.webp"
+  ],
+  [
+   "/images/thumbs/lonlinenss-spiritual-rkfq9nkzjoc6khybpea7l25x4kdlbondolpzq1745s.avif",
+   "/images/thumbs/spiritual-loneliness-thumb.avif"
+  ],
+  [
+   "/images/thumbs/nisargadatta-maharaj-rke4rzo5b54gu29839ttxtz5mvhlvx84spsntnwqmo.avif",
+   "/images/thumbs/nisargadatta-maharaj-thumb.avif"
+  ],
+  [
+   "/images/thumbs/nisargadatta-maharaj-rke4rzo5b54gu29839ttxtz5mvhlvx84spsntnwqmo.webp",
+   "/images/thumbs/nisargadatta-maharaj-thumb.webp"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc-1024x796.avif",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light-1024x796.avif"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc-1024x796.webp",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light-1024x796.webp"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc-768x597.webp",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light-768x597.webp"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc-768x597.avif",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light-768x597.avif"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc-300x233.webp",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light-300x233.webp"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc-300x233.avif",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light-300x233.avif"
+  ],
+  [
+   "/images/thumbs/small-rm4dosnhws41roi7kjbqmbxeh1i1tuo4a11gbpjc9c.webp",
+   "/images/thumbs/young-people-looking-at-their-phones-thumb.webp"
+  ],
+  [
+   "/images/thumbs/small-rm4dosnhws41roi7kjbqmbxeh1i1tuo4a11gbpjc9c.avif",
+   "/images/thumbs/young-people-looking-at-their-phones-thumb.avif"
+  ],
+  [
+   "/images/thumbs/mai-rjdcdnl4xr0d3d5jtjg9vkznpejozzmrscknw6x20g.avif",
+   "/images/thumbs/mai-nisargadatta-devotee-thumb.avif"
+  ],
+  [
+   "/images/thumbs/mai-rjdcdnl4xr0d3d5jtjg9vkznpejozzmrscknw6x20g.webp",
+   "/images/thumbs/mai-nisargadatta-devotee-thumb.webp"
+  ],
+  [
+   "/images/thumbs/2-rkfq9jtmsc71a23sbcnpb342r0w4gw8gc341sxcouo.webp",
+   "/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
+  ],
+  [
+   "/images/thumbs/2-rkfq9jtmsc71a23sbcnpb342r0w4gw8gc341sxcouo.avif",
+   "/images/thumbs/awaken-to-the-infinite-podcast-cover.avif"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc.webp",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light.webp"
+  ],
+  [
+   "/images/2026/03/hero-main-10131f5e5e1645cfb3034fb0e28626fc.avif",
+   "/images/2026/03/silhouettes-of-people-facing-a-bright-light.avif"
+  ],
+  [
+   "/images/thumbs/gemini-generated-image-4rhy9d4rhy9d4rhy.avif",
+   "/images/thumbs/supermarket-cereal-aisle.avif"
+  ],
+  [
+   "/images/thumbs/gemini-generated-image-4rhy9d4rhy9d4rhy.webp",
+   "/images/thumbs/supermarket-cereal-aisle.webp"
+  ],
+  [
+   "/images/2019/04/mai-768x827.webp",
+   "/images/2019/04/mai-nisargadatta-devotee-768x827.webp"
+  ],
+  [
+   "/images/2019/04/mai-279x300.webp",
+   "/images/2019/04/mai-nisargadatta-devotee-279x300.webp"
+  ],
+  [
+   "/images/2019/04/mai-279x300.avif",
+   "/images/2019/04/mai-nisargadatta-devotee-279x300.avif"
+  ],
+  [
+   "/images/2019/04/mai-768x827.avif",
+   "/images/2019/04/mai-nisargadatta-devotee-768x827.avif"
+  ],
+  [
+   "/images/thumbs/img-7175-2.webp",
+   "/images/thumbs/white-blossom-dark-background.webp"
+  ],
+  [
+   "/images/thumbs/img-7175-2.avif",
+   "/images/thumbs/white-blossom-dark-background.avif"
+  ],
+  [
+   "/images/2019/04/mai.avif",
+   "/images/2019/04/mai-nisargadatta-devotee.avif"
+  ],
+  [
+   "/images/2019/04/mai.webp",
+   "/images/2019/04/mai-nisargadatta-devotee.webp"
+  ],
+  [
+   "/images/2025/10/138.webp",
+   "/images/2025/10/138-we-are-so-addicted-to-bargaining-that-unconditional-love-feels-threatening.webp"
+  ],
+  [
+   "/images/2025/10/138.avif",
+   "/images/2025/10/138-we-are-so-addicted-to-bargaining-that-unconditional-love-feels-threatening.avif"
+  ]
+ ],
+ "srcset": {
+  "/images/2019/03/nisargadatta-maharaj.webp": {
+   "width": 1199,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/thumbs/jiddu-krishnamurti-quotes-thumb.webp": {
+   "width": 1000,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/23-the-emptiness-within-cannot-be-filled-by-netflix-sex-food-or-money-1.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/22-we-are-surrounded-by-unlimited-entertainment-yet-restless-surrounded-by-people-yet-lonely-surrounded-by-abundance-yet-empty-inside-1.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/21-peace-is-never-sold-in-a-mall.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/20-the-real-discovery-is-simple-and-unsettling-you-are-already-whole-no-object-no-experience-no-person-can-complete-you.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/19-even-the-longing-for-enlightenment-is-a-desire.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/18-impatience-has-become-our-new-religion-we-cant-even-wait-an-extra-second-once-a-traffic-light-turns-green-without-honking.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/17-our-grandparents-lived-with-little-yet-knew-contentment-we-live-with-abundance-yet-drown-in-depression-and-anxiety.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/33-right-action-comes-from-the-space-of-awareness-that-sees-the-whole-movement-without-resistance.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/31-technological-progress-is-measured-in-speed-but-speed-without-direction-is-only-a-faster-way-to-lose-yourself.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/13-from-the-moment-you-wake-up-you-start-pleasing-this-i-after-years-of-pleasing-the-i-you-still-feel-empty-there-is-something-fundamentally-wrong-with-this-approach.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/12-like-a-child-learning-to-walk-you-will-fall-many-times-on-the-spiritual-path-but-falling-is-an-essential-part-of-learning-to-walk.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/11-finding-reality-is-a-huge-undertaking-it-is-a-marathon-not-a-sprint.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/10-you-need-to-cultivate-stillness-when-the-mind-is-completely-still-clarity-arises.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/9-there-is-time-for-seeking-and-a-time-to-drop-all-seeking-in-the-later-stages-seeking-itself-can-become-an-obstacle.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/8-when-we-compare-the-what-is-to-what-was-we-feel-frustrated-the-mind-says-it-was-so-beautiful-then-i-want-those-feelings-back-but-why-are-you-living-in-the-past.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/7-timelessness-is-not-more-time-it-is-not-eternity-timelessness-is-beyond-time-itself.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/6-the-greatest-undertaking-is-to-understand-this-consciousness-which-makes-us-who-we-are-everything-else-is-just-entertainment.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/5-you-are-not-what-happens-you-are-the-consciousness-which-makes-it-happen.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/4-the-place-to-start-investigating-is-this-consciousness-itself-from-which-the-mind-and-the-i-arise.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/63-to-depend-on-substances-for-glimpses-of-truth-is-to-hand-over-your-freedom-to-chemistry-what-is-born-of-a-pill-dies-with-a-pill.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/62-the-timeless-reality-you-seek-is-not-an-experience-it-is-what-remains-when-all-experiences-fall-away.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/61-psychedelics-can-flood-you-with-visions-but-visions-are-still-within-the-realm-of-the-mind.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/60-an-lsd-trip-may-show-you-a-universe-opening-up-but-the-reality-you-seek-is-beyond-openings-and-closings.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/59-the-danger-of-psychedelics-is-the-delusion-of-thinking-you-have-arrived-when-you-have-only-wandered-further.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/58-to-confuse-drug-induced-visions-with-awakening-is-to-mistake-fireworks-for-the-sun-bright-for-a-moment-but-gone-by-morning.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/57-psychedelic-chemicals-can-alter-the-brain-and-the-mind-but-they-cannot-touch-the-consciousness-which-is-the-source-of-both.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/56-if-drugs-could-give-enlightenment-the-buddha-would-have-said-so.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/54-the-silence-of-a-sage-is-not-emptiness-but-overflowing-presence-sit-near-such-a-one-and-you-will-feel-it-seeping-into-your-bones-without-a-single-word-spoken.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/53-the-sages-sat-in-silence-not-because-they-had-nothing-to-say-but-because-they-saw-that-silence-itself-was-the-teaching.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/138-we-are-so-addicted-to-bargaining-that-unconditional-love-feels-threatening.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/137-the-love-of-sages-frightens-society-because-it-demands-nothing.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/136-the-impatience-of-our-age-has-killed-the-depth-of-love-what-cannot-gratify-instantly-is-discarded.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/135-love-has-become-a-seasonal-crop-it-is-intense-for-a-while-then-harvested-and-discarded.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/134-what-we-celebrate-as-love-is-often-dependency-we-cling-not-because-we-care-but-because-we-fear-being-alone.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/133-a-society-without-love-breeds-division-and-violence-because-something-deeper-has-died.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/132-what-we-call-love-is-often-nothing-more-than-self-interest-dressed-in-respectable-language.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/131-true-love-is-not-a-reaction-it-does-not-arise-because-of-what-you-do-or-do-not-do-for-me-it-arises-from-seeing-you-as-myself.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/130-nations-and-relationships-have-collapsed-into-conflict-because-the-me-has-replaced-the-we.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/129-real-love-cannot-be-narrowed-down-to-me-and-mine.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/147-love-without-motive-is-dangerous-because-it-cannot-be-bought-or-controlled-it-threatens-the-social-system-built-on-fear-and-possession.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/146-we-do-not-know-love-we-only-know-addiction.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/145-we-chase-love-through-sex-money-and-power-then-wonder-why-it-collapses.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/144-to-divide-the-world-into-those-you-love-and-those-you-dont-is-the-seed-of-war.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/143-we-say-love-heals-but-the-love-we-practise-hurts-our-love-suffocates-with-demands-and-abandons-when-no-longer-convenient.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/142-we-glorify-romantic-love-but-it-is-the-most-unstable-of-all-intoxicating-one-day-toxic-the-next.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/141-a-psychopath-does-not-lack-intelligence-what-they-lack-is-love-without-love-the-most-brilliant-mind-becomes-a-machinery-of-destruction.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/140-to-speak-of-falling-in-love-already-reveals-its-fragility-anything-you-can-fall-into-you-can-also-fall-out-of.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/139-until-you-can-love-without-demand-you-have-not-loved-at-all.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/84-uncertainty-is-not-your-enemy-it-is-your-teacher-showing-you-that-life-cannot-be-boxed-or-contained.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/83-security-is-nothing-but-the-egos-dream-of-permanence-life-itself-has-never-promised-permanence-it-only-offers-this-moment.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/82-each-day-we-fight-uncertainty-but-uncertainty-is-the-fabric-of-life-to-resist-it-is-to-resist-existence-itself.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/81-every-moment-is-uncertain-the-mind-resists-this-because-it-exposes-the-illusion-of-control-on-which-the-ego-thrives.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/80-you-cannot-predict-your-next-thought-yet-you-keep-demanding-that-the-whole-of-tomorrow-bow-down-to-your-control.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/79-uncertainty-is-not-a-problem-to-be-solved-it-is-the-very-nature-of-existence-when-you-stop-trying-to-solve-it-you-begin-to-live-it.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/78-the-moment-you-stop-demanding-certainty-life-reveals-itself-as-an-adventure-the-unknown-becomes-your-companion-instead-of-your-enemy.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/77-we-imagine-continuity-where-none-exists-each-moment-is-new-unrepeatable-a-fresh-creation-from-nothing.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/76-every-moment-of-your-life-is-uncertain-you-can-resist-it-and-suffer-or-you-can-face-it-and-be-alive.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/75-you-have-spent-decades-trying-to-control-tomorrow-what-has-all-this-effort-given-you-except-anxiety-and-endless-fear.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/74-courage-is-not-the-absence-of-fear-but-the-willingness-to-step-into-the-unknown.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/73-security-is-a-myth-we-keep-worshipping-though-it-has-never-once-delivered-everything-is-vulnerable-to-collapse.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/72-the-mind-wants-tomorrow-to-be-predictable-but-life-has-never-obeyed-that-demand-the-sooner-you-accept-this-the-sooner-you-will-find-peace.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/70-you-dont-have-to-add-more-spiritual-experiences-to-your-basket-you-need-to-drop-the-basket-itself.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/69-we-run-from-boredom-but-boredom-itself-is-a-doorway-if-you-can-face-it-without-escape-the-timeless-opens-up.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/68-spiritual-highs-are-still-highs-they-rise-peak-and-collapse-truth-does-not-rise-or-fall-it-simply-is.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/67-psychedelic-drugs-promise-transcendence-but-what-they-really-sell-is-escape.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/66-spiritual-awakening-is-not-found-in-the-extraordinary-but-in-the-ordinary-when-seen-without-distortion.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/65-psychedelics-feed-the-minds-hunger-for-novelty-but-novelty-is-not-awakening-it-is-just-more-content-the-same-as-netflix.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/64-a-drug-may-shift-your-perception-but-it-cannot-dissolve-the-perceiver.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/117-when-you-no-longer-fear-discomfort-discomfort-becomes-a-teacher-it-points-toward-what-is-unresolved-and-invites-you-to-meet-it-directly.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/116-stop-asking-how-do-i-eliminate-this-emotion-and-begin-asking-how-can-i-allow-this.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/115-for-years-i-was-enslaved-by-the-belief-that-fear-and-anxiety-defined-me-but-when-i-began-to-observe-them-as-temporary-appearances-i-saw-that-they-were-only-visitors.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/114-the-ego-thrives-by-convincing-you-that-you-are-your-fears-but-once-you-see-them-as-passing-content-within-consciousness-you-break-its-spell.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/112-replacing-pain-with-positive-emotions-is-not-healing-it-is-cosmetic-surgery-the-wound-remains-under-the-surface-demanding-to-be-felt.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/111-anxiety-persisted-because-i-kept-rejecting-it-the-moment-i-stopped-saying-go-away-i-discovered-that-its-grip-weakened.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/110-to-sit-with-fear-is-terrifying-but-it-is-also-the-beginning-of-truth-the-mind-screams-that-you-will-collapse-and-not-survive-but-if-you-stay-you-discover-that-nothing-breaks.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/109-avoidance-never-heals-anxiety-it-only-delays-the-inevitable-confrontation.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/108-escape-feels-safe-in-the-moment-but-it-is-a-slow-poison-you-numb-the-pain-today-only-to-find-it-multiplied-tomorrow.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/106-anxiety-is-not-a-curse-it-is-a-doorway-but-only-if-you-dare-to-walk-through-it-instead-of-running-away.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/127-anxiety-is-nothing-more-than-energy-mislabeled-remove-the-label-and-it-becomes-a-sensation-like-hunger-or-fatigue-passing-through-your-body.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/126-escape-is-always-easier-in-the-short-term-but-each-escape-plants-another-seed-of-fear-over-time-the-garden-of-your-mind-becomes-full-of-weeds.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/125-anxiety-keeps-returning-because-it-has-not-been-heard-it-knocks-louder-and-louder-until-you-open-the-door-and-allow-it-to-speak.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/124-the-cure-for-anxiety-is-not-resistance-but-intimacy-sit-so-close-to-it-that-the-boundary-between-you-and-the-anxiety-disappears-leaving-only-awareness.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/123-suffering-will-follow-you-until-you-stop-asking-why-me-and-start-asking-what-are-you-teaching-me.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/122-anxiety-is-not-here-to-punish-you-it-is-here-to-invite-you-into-deeper-intimacy-with-yourself-one-you-have-long-avoided.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/121-the-mind-sees-anxiety-as-a-threat-to-be-eliminated-wisdom-sees-it-as-a-guest-to-be-welcomed.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/120-you-cannot-outthink-anxiety-because-thought-is-its-home-step-outside-thought-and-it-has-no-ground-to-stand-on.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/119-fear-is-not-the-enemy-but-a-compass-it-points-to-the-edge-of-your-comfort-zone-and-beyond-that-edge-lies-freedom.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/118-every-attempt-to-numb-your-suffering-adds-another-brick-to-the-prison-you-become-both-the-prisoner-and-the-jailer.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/158-becoming-is-a-trap-it-tells-you-you-are-not-enough-now-and-keeps-you-running-in-circles.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/157-the-chaos-in-society-is-nothing-but-the-reflection-of-millions-of-restless-minds.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/156-the-mind-comments-on-everything-it-encounters-the-colour-of-the-walls-the-size-of-a-painting-the-way-strangers-walk-none-of-it-changes-yet-the-commentary-never-stops.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/155-becoming-whispers-you-are-not-enough-now-wisdom-whispers-what-you-seek-is-already-here.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/154-the-mind-is-obsessed-with-becoming-yesterday-i-was-this-tomorrow-i-must-be-that-the-present-is-only-a-tool-for-this-endless-becoming.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/153-the-present-can-never-fulfil-the-endless-demands-of-the-mind-no-wonder-humans-are-always-dissatisfied.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/151-true-love-is-not-seasonal-it-does-not-bloom-in-spring-and-die-in-winter-it-is-timeless-beyond-all-seasons.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/150-the-ego-cannot-love-it-can-only-bargain-cling-seduce-and-possess.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/149-love-is-not-personal-it-does-not-belong-to-you-nor-to-the-one-you-think-you-love-it-is-universal-impersonal-and-limitless.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/148-true-love-does-not-divide-it-burns-through-the-walls-of-me-and-mine-until-only-oneness-remains.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/95-anxiety-thrives-on-your-resistance-when-resistance-ends-anxiety-loses-its-power-and-is-revealed-as-nothing-more-than-passing-energy.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/94-escape-says-i-cannot-face-this-wisdom-says-this-too-is-a-part-of-me.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/93-you-can-either-build-a-story-around-your-emotions-and-become-their-prisoner-or-you-can-watch-them-rise-and-fall-like-clouds-knowing-they-are-not-you.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/92-anxiety-persists-not-because-it-is-stronger-than-you-but-because-you-keep-rejecting-it.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/91-depression-and-fear-are-not-enemies-to-be-destroyed-they-are-teachers-pointing-towards-what-remains-unresolved-within-you.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/90-the-greatest-shift-comes-when-you-realize-that-you-are-not-your-anxiety-you-are-the-one-who-perceives-it.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/89-anxiety-is-a-sensation-in-the-body-not-a-death-sentence-it-is-simply-discomfort-magnified-by-fear.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/88-to-sit-with-anxiety-without-escape-is-terrifying-but-liberating-when-you-stop-running-the-energy-becomes-available-to-go-inwards.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/87-escape-is-the-default-habit-of-the-mind-what-you-run-from-today-will-still-be-waiting-for-you-tomorrow.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/85-when-you-truly-embrace-uncertainty-the-future-is-no-longer-a-burden-it-becomes-a-mystery-to-be-lived.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/3-our-minds-have-been-conditioned-to-seek-the-happy-and-the-pleasurable-it-takes-tremendous-effort-to-truly-live-in-the-present.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/16-we-pour-trillions-of-dollars-into-weapons-that-can-erase-humanity-and-call-it-security-this-is-madness-dressed-as-progress.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/15-even-if-you-binge-on-twenty-tv-episodes-the-anxiety-doesnt-go-away-the-binge-just-leaves-you-restless-searching-for-the-next-escape.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/13-from-the-moment-you-wake-up-you-start-pleasing-this-i-after-years-of-pleasing-the-i-you-still-feel-empty-there-is-something-fundamentally-wrong-with-this-approach-1.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/178-we-fear-ai-creating-monsters-forgetting-that-humanity-has-already-created-war-famine-and-destruction-without-its-help.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/177-we-have-trained-ai-to-talk-like-humans-while-humans-have-forgotten-how-to-sit-in-silence.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/176-you-are-terrified-of-ai-becoming-conscious-but-not-terrified-of-living-your-whole-life-unconsciously.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/175-technology-amplifies-your-distractions-making-you-faster-at-running-away-from-yourself.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/174-ai-can-generate-a-thousand-versions-of-your-face-but-none-will-show-you-the-consciousness-behind-the-face.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/173-the-metaverse-promises-infinite-realities-yet-you-are-terrified-to-face-the-only-reality-that-matters-this-one.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/172-we-spend-billions-teaching-machines-to-learn-while-refusing-to-learn-the-simplest-truth-that-we-are-not-our-thoughts.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/171-we-think-ai-will-enslave-humanity-the-truth-is-we-are-already-enslaved-by-desires-hatred-and-division.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/170-algorithms-know-your-desires-better-than-you-do-yet-they-cannot-tell-you-why-it-is-you-desire-in-the-first-place.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/30-we-have-forgotten-how-to-sit-with-our-discomfort.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/29-we-have-spent-lifetimes-perfecting-the-art-of-distraction-terrified-of-facing-ourselves-for-even-a-moment.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/28-technology-has-not-liberated-us-it-has-numbed-us-we-are-drowning-in-options-yet-starving-for-wisdom.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/27-the-search-ends-not-in-the-temple-not-in-another-persons-arms-it-ends-here-in-the-recognition-that-you-are-already-whole.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/26-the-addiction-to-instant-gratification-has-made-us-strangers-to-patience-we-cannot-wait-not-even-for-ourselves.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/25-we-have-more-possessions-than-any-generation-before-us-yet-we-sit-in-rooms-filled-with-everything-and-feel-nothing-but-emptiness.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/24-the-greatest-wealth-is-not-accumulation-but-the-realisation-that-you-are-complete-and-need-nothing-1.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/24-the-greatest-wealth-is-not-accumulation-but-the-realisation-that-you-are-complete-and-need-nothing.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/23-the-emptiness-within-cannot-be-filled-by-netflix-sex-food-or-money.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/22-we-are-surrounded-by-unlimited-entertainment-yet-restless-surrounded-by-people-yet-lonely-surrounded-by-abundance-yet-empty-inside.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/105-what-you-resist-becomes-your-master-what-you-welcome-becomes-your-teacher.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/104-the-turning-point-comes-when-you-stop-asking-how-do-i-get-rid-of-this-and-begin-asking-how-can-i-sit-with-this.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/103-emotional-pain-demands-to-be-felt-you-can-postpone-it-but-eventually-you-must-feel-it.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/102-when-you-stop-demanding-comfort-discomfort-stops-being-a-threat.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/101-escaping-from-difficult-emotions-promises-relief-but-delivers-slavery.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/100-to-sit-with-discomfort-without-trying-to-change-it-is-a-revolution-it-breaks-a-lifetime-of-habit-in-one-act-of-courage.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/99-the-ego-tells-you-that-if-you-face-your-fear-you-will-be-destroyed-the-truth-is-the-opposite-if-you-do-not-face-fear-it-will-destroy-you.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/98-fear-expands-in-the-dark-corners-you-refuse-to-enter-the-moment-you-shine-awareness-into-those-corners-it-shrinks.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/97-the-habit-of-postponing-discomfort-is-slow-suicide-you-die-bit-by-bit-every-day.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/96-the-moment-you-stop-identifying-with-mental-states-they-lose-their-grip-you-see-them-for-what-they-are-temporary-visitors-who-never-owned-the-house.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/52-silence-seeks-nothing-and-reveals-everything.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/51-silence-is-the-ground-on-which-thought-arises-for-a-while-and-then-dissolves-the-ground-always-remains.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/50-sitting-in-silence-is-not-withdrawal-from-life-it-is-the-courage-to-face-yourself-without-escape.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/49-to-seek-silence-in-caves-or-mountains-is-to-miss-the-point-the-silence-you-long-for-is-already-here-within-you.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/48-even-the-loudest-noise-arises-in-silence-lives-for-a-moment-and-falls-back-into-the-same-silence.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/47-stillness-is-not-created-it-is-uncovered-it-has-always-been-there-hidden-beneath-the-clutter-of-thought.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/46-sitting-in-silence-is-not-inactivity-it-is-a-radical-act-of-facing-yourself-without-escape.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/45-words-circle-around-the-truth-silence-alone-enters-it.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/44-true-silence-is-not-the-absence-of-sound-it-is-the-background-on-which-all-sound-appears-and-disappears.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/42-you-cannot-polish-anger-into-compassion-you-must-see-it-as-it-is-without-repression-or-the-demand-to-transform-it.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/169-you-scroll-endlessly-for-connection-but-the-more-you-swipe-the-lonelier-you-become-technology-gives-you-reach-but-not-depth.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/168-artificial-intelligence-may-outthink-you-but-it-cannot-out-see-you-only-awareness-can-do-that.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/167-we-have-built-machines-that-are-smarter-than-us-yet-we-are-unable-to-sit-quietly-with-ourselves-for-five-minutes.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/165-trust-the-intelligence-that-grows-your-body-in-the-womb-and-holds-the-stars-in-orbit-life-has-always-carried-you-even-before-you-had-a-name.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/164-the-present-moment-carries-no-story-it-is-memory-and-expectation-that-stitch-a-story-around-it-turning-it-into-a-prison.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/163-acceptance-is-born-when-you-stop-taking-sides-within-yourself.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/162-you-complain-that-the-world-is-divided-but-dont-realise-that-your-love-is-divided-into-mine-and-not-mine.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/161-meeting-the-moment-fresh-means-dropping-the-story-without-story-even-the-ordinary-becomes-sacred.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/160-the-universe-will-never-rearrange-itself-to-fit-your-preferences-you-must-accept-it-as-it-is.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/159-the-past-is-always-whispering-you-did-this-you-said-that-let-it-speak-you-are-no-longer-its-story.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/41-action-taken-to-escape-discomfort-will-only-create-more-discomfort.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/40-the-world-tells-you-to-manage-your-anger-truth-tells-you-to-face-it-and-uncover-its-roots.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/39-when-you-act-from-fear-your-action-carries-fear-into-the-world-when-you-act-from-awareness-it-carries-freedom.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/38-you-dont-need-more-choices-you-need-clarity-without-it-every-choice-is-just-another-form-of-confusion.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/37-right-action-is-never-born-out-of-control-it-is-born-out-of-clarity.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/36-every-time-you-repress-anger-in-the-name-of-spirituality-you-plant-seeds-of-future-violence.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/35-the-more-you-repress-emotions-in-the-name-of-acceptance-the-stronger-they-return-as-resentment.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  },
+  "/images/2025/10/34-superficial-acceptance-always-fails-because-while-you-accept-the-outer-event-you-deny-the-emotions-that-arise-within-you.webp": {
+   "width": 1080,
+   "vars": [
+    480,
+    768
+   ]
+  }
+ },
+ "alt": {
+  "/images/thumbs/awaken-to-the-infinite-podcast-cover.webp": "Awaken to the Infinite podcast cover with Rajiv Agarwal meditating in a green valley",
+  "/images/2025/10/138-we-are-so-addicted-to-bargaining-that-unconditional-love-feels-threatening.webp": "138 We are so addicted to bargaining that unconditional love feels threatening",
+  "/images/thumbs/white-blossom-dark-background.webp": "White blossom on a branch against a dark green background",
+  "/images/thumbs/supermarket-cereal-aisle.webp": "Supermarket cereal aisle with full shelves on both sides",
+  "/images/thumbs/young-people-looking-at-their-phones-thumb.webp": "Young people standing together, looking at their phones",
+  "/images/2025/02/adi-shankaracharya.webp": "Painting of Adi Shankaracharya meditating under a banyan tree",
+  "/images/2017/05/spiritual-atheist.webp": "Woman standing alone in an autumn forest",
+  "/images/2024/12/arunachala.webp": "Ramana Maharshi seated cross-legged, black and white photo",
+  "/images/2024/12/ramana-maharshi-quotes-768x865.webp": "Ramana Maharshi seated on a tiger skin, colour photo",
+  "/images/2024/12/ramana-maharshiashram.webp": "Peacocks in the courtyard of Sri Ramanasramam, Tiruvannamalai",
+  "/images/2025/01/nityanand.webp": "Bhagawan Nityananda of Ganeshpuri seated, wearing a flower garland",
+  "/images/2026/03/upanisha-1-1024x683.webp": "Stack of smooth white pebbles balanced on a beach"
+ },
+ "eager": {
+  "/the-advaita-and-buddhist-traps-of-binary-thinking/": "/images/2024/06/people-seated-in-a-circle-around-a-spiritual-teacher.webp",
+  "/what-is-satsang/": "/images/2024/06/a-small-group-sitting-on-the-grass-in-a-circle-around-a.webp"
+ },
+ "deadLinks": [
+  "https://none"
+ ],
+ "descriptions": {
+  "/events/meditation-am-i-doing-it-right-melbourne/": "When I was a spiritual seeker, I experimented with a huge range of meditation techniques- mindfulness, chanting, breathing, zen, kundalini, awareness, witnessing etc. Subsequently, I followed deeper contemplative meditation techniques to find the source of thoughts, the source of the \"I\" itself. Each process of meditation was different and gave different results.",
+  "/how-i-am-not-the-body-became-the-new-spiritual-denial/": "Many use the phrase ‘I am not the body’ to rise above pain—but what if it’s become a quiet form of escape? Explore the subtle trap of spiritual bypassing and why true wholeness includes the body, not rejection of it.",
+  "/podcast/form-is-emptiness-emptiness-is-form/": "Explore \"Form is Emptiness, Emptiness is Form\", a deep dive into non-duality, dissolving divisions to reveal unity, balance, and true freedom within you!",
+  "/zen-quotes-spiritual-awakening/": "\"Sitting quietly, doing nothing, Spring comes, and the grass grows by itself.” Zenrin Kushû. Read more deep quotes on Zen"
+ },
+ "headings": {
+  "/how-to-be-happy-in-life/": {
+   "4 steps to finding happiness within yourself": "h2",
+   "Going deeper – Higher level inquiry": "h2"
+  },
+  "/meditation-techniques/guided-mindfulness-beginners/": {
+   "What is mindfulness meditation?": "h2",
+   "Different types of Mindfulness meditations": "h2",
+   "Mindfulness Meditation Exercise for beginners – Being mindful of thoughts and feelings": "h2",
+   "Mindfulness guided meditation": "h2"
+  },
+  "/meditation-techniques/meditation-process-transformation/": {
+   "5 levels of meditation and awareness": "h2"
+  },
+  "/meditation-techniques/quick-mind-reset-instant-calm/": {
+   "Guided meditation – Quick Mind Reset in 2 minutes": "h2"
+  },
+  "/memory-identity-past/": {
+   "Why can’t we celebrate the “what is”?": "h2"
+  },
+  "/nisargadatta-maharaj/vanaja-stories-experiences/": {
+   "About Vanaja Narayanaswami": "h2",
+   "1. Oxygen & Consciousness": "h2",
+   "2.Tigers and deers": "h2",
+   "3. Building an ashram": "h2",
+   "4.Leaving my job": "h2",
+   "5.The illusion of time": "h2",
+   "6.Don’t let it go waste": "h2",
+   "7. Everything is a blessing": "h2",
+   "8. Steam inhaler": "h2",
+   "9. Take care of your Mother": "h2",
+   "9. Offering Prasad": "h2",
+   "10. Accepting the gift given with kindness": "h2",
+   "11. Taking care of worldly responsibilities": "h2",
+   "12. Accepting gifts with humility": "h2",
+   "13. Mantra Diksha": "h2",
+   "14. Garlands for Maharaj": "h2"
+  },
+  "/podcast/4-dangerous-traps-on-the-spiritual-path/": {
+   "Awakening in the Midst of Life": "h2",
+   "Trap 1: Endless Consumption of Spiritual Knowledge": "h2",
+   "Trap 2: Criminalizing Your Emotions": "h2",
+   "Trap 3: Dividing Life into Spiritual and Material": "h2",
+   "Trap 4: The Endless Search for Enlightenment": "h2"
+  },
+  "/podcast/advaita-and-the-collapse-of-all-concepts/": {
+   "Philosophical Traditions vs Non-Duality": "h2",
+   "The Journey of Intellectual Understanding": "h2",
+   "The Purpose of Advaita": "h2",
+   "The Process of Elimination (Neti Neti)": "h2",
+   "Collapse of Language and Mind": "h2",
+   "Limits of Language": "h2",
+   "Why Teachings Sound Paradoxical": "h2",
+   "The Intention of the Sages": "h2",
+   "The Paradox of “I Am That”": "h2",
+   "Nirguna Brahman and the Limits of Description": "h2",
+   "The Method of Negation": "h2",
+   "The Final Confusion and Turning Within": "h2",
+   "The Final Pointing": "h2"
+  },
+  "/podcast/arjuna-wanted-peace-krishna-gave-him-war-philosophy-of-the-gita/": {
+   "The Ideal of the Peaceful Seeker": "h2",
+   "The Setting of the Bhagavad Gita": "h2",
+   "Krishna’s Unsettling Advice": "h2",
+   "The Paradoxical Setting of Wisdom": "h2",
+   "The Two Faces of Compassion": "h2",
+   "The Monk with the Sword": "h2",
+   "Weapons as Symbols of Protection": "h2",
+   "The Zen Master and Collective Suffering": "h2",
+   "Interconnectedness and the Duty to Act": "h2",
+   "Setting Boundaries and Overcoming Spiritual “Doormat” Syndrome": "h2",
+   "Key Takeaways and Practical Application": "h2"
+  },
+  "/podcast/form-is-emptiness-emptiness-is-form/": {
+   "The Dividing Habit of the Mind": "h2",
+   "Two Paradoxical Sayings": "h2",
+   "Cutting Through the Illusion of Separation": "h2",
+   "The Cup Analogy": "h2",
+   "Misuse of Form and Emptiness": "h2",
+   "The Trap of Spiritual Attachment": "h2",
+   "Beyond Metaphysics": "h2",
+   "Darkness as Ignorance": "h2",
+   "The Final Step Beyond": "h2",
+   "The End of Conceptual Conflict": "h2",
+   "True Freedom": "h2"
+  },
+  "/podcast/from-curiosity-to-obsession-my-nisargadatta-years/": {
+   "First Encounters in Rishikesh": "h2",
+   "Confronting Concepts of God": "h2",
+   "Deepening Connection and Ashram Work in Mumbai": "h2",
+   "Digitizing the Tapes with Vaneja": "h2",
+   "The Unexplained Headache on Guru Purnima": "h2",
+   "Reading I Am That and The Ultimate Medicine": "h2",
+   "Understanding Maharaj’s Uncompromising Teaching": "h2",
+   "Insights from His Interpreter, Mullarpattan": "h2",
+   "Rare Personal Stories of Maharaj": "h2",
+   "The Impact of Dismantling Concepts": "h2"
+  },
+  "/podcast/guru-hopping-why-the-next-teacher-will-not-enlighten-you/": {
+   "Understanding Guru Hopping": "h2",
+   "The Parallel of Falling in Love": "h2",
+   "Applying the Pattern to Spiritual Teachers": "h2",
+   "The Silent Plea and the Search for Freedom": "h2",
+   "The Guru Connoisseur": "h2",
+   "Spiritual Escape and Unconscious Bargains": "h2",
+   "Examining the Bargain": "h2",
+   "Chasing the Rush vs. Real Inner Work": "h2",
+   "The “Next One” Illusion": "h2",
+   "Dismantling the Cycle: Stopping at Disillusionment": "h2",
+   "Implementing One Teaching and Taking 90 Days": "h2",
+   "Examining Desire: Truth vs. Comfort": "h2",
+   "The Trap of Seeking the Flawless Teacher": "h2",
+   "The True Role of a Guru": "h2",
+   "Sitting with “What Is”": "h2"
+  },
+  "/podcast/is-everything-destined-or-do-we-have-free-will/": {
+   "Introduction": "h2",
+   "What Is Free Will?": "h2",
+   "Determinism and the Big Bang": "h2",
+   "Quantum Physics Challenges Determinism": "h2",
+   "The Libet Experiments": "h2",
+   "What Ramana Maharshi and Nisargadatta Said": "h2",
+   "Is the Truth Somewhere in Between?": "h2",
+   "Beyond Free Will and Destiny": "h2"
+  },
+  "/podcast/learning-to-seeing-past-spiritual-words/": {
+   "How Words Derive Meaning: Ostensive vs. Conceptual": "h2",
+   "Networks of Words and Philosophical Disagreements": "h2",
+   "Words as Pointers and Personal Conditioning": "h2",
+   "Stepping Beyond the Mind into Consciousness": "h2"
+  },
+  "/podcast/my-obsession-with-enlightenment-journey-through-bliss-god-gurus/": {
+   "Early Religious Background": "h2",
+   "Early Fascination with Shiva": "h2",
+   "Introduction to Spirituality & The Awakening of Longing": "h2",
+   "The Obsessive Search & Devotional Saints": "h2",
+   "Questioning Belief & Moving to New Zealand": "h2",
+   "Experiences of Bliss and Letting Go of God": "h2",
+   "Chasing Enlightenment and Realizing Transference": "h2",
+   "Learning to Simply Be": "h2",
+   "Teachings from Krishnamurti and Nisargadatta": "h2",
+   "The Final Dissolution": "h2"
+  },
+  "/podcast/pre-verbal-awareness-catching-the-mind-before-it-speaks-podcast-29/": {
+   "Introduction to Pre-Verbal Awareness": "h2",
+   "My Journey with Anxiety and Meditation": "h2",
+   "Separating Sensation from Words": "h2",
+   "The Breakthrough and Interoception": "h2",
+   "The Four Dimensions of Sensation": "h2",
+   "How Language Triggers Suffering": "h2",
+   "Guided Exercise: Identifying the Words": "h2",
+   "Guided Exercise: Stripping Away Language": "h2",
+   "The Revelation of Pure Sensation": "h2"
+  },
+  "/podcast/pre-verbal-awareness-part-2-catching-the-mind-before-it-speaks/": {
+   "Post-Satsang Feedback and Introduction": "h2",
+   "Three Quotes on Going Beyond Words": "h2",
+   "Accessing the Pre-Verbal State": "h2",
+   "The Pre-Verbal Awareness Exercise": "h2",
+   "How Language magnifies Triggers": "h2",
+   "Differentiating Words and Images": "h2",
+   "Guided Pre-Verbal Awareness Exercise": "h2",
+   "Applying Pre-Verbal Awareness to Daily Life": "h2",
+   "Combining Modalities to Resolve Triggers": "h2"
+  },
+  "/podcast/spiritual-bypassing-awakening-cant-fix-what-you-refuse-to-see/": {
+   "The Power of Gaps and Silence": "h2",
+   "Why Triggers and Pain Persist": "h2",
+   "An Exercise in Radical Honesty": "h2",
+   "The Three Inner Processes": "h2",
+   "Investigating Envy and Judgment": "h2",
+   "Moving Into the Chaos": "h2",
+   "The Retreat vs. The Supermarket": "h2",
+   "The Spiritual Armor of Avoidance": "h2",
+   "Layering the Current Reality": "h2",
+   "Digging to the Bottom of Trauma": "h2",
+   "Bypassing as Sophisticated Avoidance": "h2",
+   "The Illusion of the Unruffled Image": "h2",
+   "Meeting What Is": "h2",
+   "Accepting the Triggered Self": "h2",
+   "Dissolving the Labels of Life": "h2",
+   "Simplifying the Intellectual Mind": "h2",
+   "Welcoming the Suffering": "h2"
+  },
+  "/podcast/the-5-most-unsettling-doubts-on-the-spiritual-path/": {
+   "Facing Deep Doubts on the Path": "h2",
+   "Doubt 1: “Have I Wasted My Life?”": "h2",
+   "The Analogy of the Cocoon": "h2",
+   "Doubt 2: Are Spiritual Experiences Real or Created by the Mind?": "h2",
+   "Doubt 3: What If There Is No Meaning or Purpose?": "h2",
+   "Doubt 4: Financial Comparison and Social Conditioning": "h2",
+   "Doubt 5: “Why Do I Still Feel Like This?”": "h2",
+   "Clearing the Ground for Transformation": "h2"
+  },
+  "/podcast/the-courage-of-being-aware-in-a-broken-world/": {
+   "The Courage of the Seeker": "h2",
+   "A World Designed to Distract": "h2",
+   "The Discomfort of Awareness": "h2",
+   "Honoring Your Journey": "h2",
+   "Swimming Against the Current": "h2",
+   "The Weight of Seeing Clearly": "h2",
+   "Sensitivity and Awakening": "h2",
+   "The Path You Chose": "h2",
+   "Recognition Never Arrives": "h2",
+   "The Small Acts of Courage": "h2",
+   "The Reward": "h2"
+  },
+  "/podcast/the-desire-to-be-desireless/": {
+   "The Question of Desire and Its Negation": "h2",
+   "The Second Layer: Wanting to Be Desireless": "h2",
+   "How the Mind Multiplies Conflict": "h2",
+   "The Pursuit of Becoming and the Sleep Analogy": "h2",
+   "The Ego and Dualistic Desire": "h2",
+   "The Mathematical Paradox of Desire": "h2",
+   "The Five Levels of Desire": "h2",
+   "The “Neither-Nor” Approach to Desire": "h2",
+   "Resolving Inner Conflict": "h2"
+  },
+  "/podcast/the-spiritual-gift-of-being-misunderstood/": {
+   "Introduction": "h2",
+   "The Desire to Be Understood": "h2",
+   "Image Management and Identity": "h2",
+   "The Presence Beyond Validation": "h2"
+  },
+  "/podcast/the-trap-of-spiritual-experiences/": {
+   "The Trap of Spiritual Experience": "h2",
+   "Searching for Truth vs. Searching for Experience": "h2",
+   "A Practical Test: Letting Go of the Past and Future": "h2",
+   "The Commercialization of Spiritual States": "h2",
+   "Shifting Focus from the Experience to the Experiencer": "h2",
+   "The Sage of Varanasi and the Movie Theatre": "h2",
+   "The Reality Underneath All States": "h2",
+   "Applying the Lesson to Your Life": "h2"
+  },
+  "/podcast/three-times-the-buddha-walked-away-hardest-lessons-in-compassion/": {
+   "Compassion Guided by Wisdom": "h2",
+   "The First Story: Upaka": "h2",
+   "The Second Story: Devadatta": "h2",
+   "The Third Story: Expelling Monks from the Sangha": "h2"
+  },
+  "/podcast/which-one-will-you-choose-filing-your-tax-returns-or-a-calm-spiritual-retreat/": {
+   "The Question": "h2",
+   "Why Doesn’t It Stick?": "h2",
+   "The Sacred and the Mundane": "h2",
+   "Understanding Avoidance": "h2",
+   "Choice Belongs to the Mind": "h2",
+   "A Story from Rishikesh": "h2",
+   "When the Remedy Becomes the Trap": "h2"
+  },
+  "/podcast/your-relationship-is-your-zen-teacher-podcast-35/": {
+   "Relationships as the Ultimate Teacher": "h2",
+   "The Mirror vs. The Cage": "h2",
+   "The Need for Clarity and Action": "h2",
+   "Testing Stillness in the Real Game": "h2",
+   "Beyond Mere Acceptance": "h2",
+   "Responding vs. Reacting": "h2",
+   "Discerning Lessons from Cages": "h2",
+   "Relationships as Spiritual Ground": "h2",
+   "The Middle Path": "h2"
+  },
+  "/rajiv-agarwal/my-journey/": {
+   "Persecution and Suffering": "h2",
+   "A new dawn": "h2",
+   "Experiencing ecstasy and profound stillness": "h2",
+   "Inner Spiritual Awakening": "h2",
+   "Chasing Enlightenment": "h2",
+   "Shift in consciousness and perception": "h2",
+   "Integration": "h2"
+  },
+  "/teachers/enlightened-master-bohkar-rimpoche/": {
+   "Incredible Experience of Emptiness": "h2"
+  },
+  "/the-dark-night-of-the-soul-and-the-path-to-awakening/": {
+   "Dark Night as a Teacher": "h2",
+   "How to Overcome the Dark Night of the Soul": "h2",
+   "Common Spiritual Traps that Make It Harder": "h2",
+   "How to Walk Through It": "h2",
+   "Ancient Traditions Saw It Too": "h2"
+  },
+  "/what-is-satsang/": {
+   "Understanding Satsang": "h2",
+   "The Benefits of Satsang": "h2",
+   "Personal Transformation": "h2",
+   "Satsang Meditation": "h2",
+   "Incorporating Satsang into Daily Life": "h2",
+   "What is satsang?": "h3",
+   "What happens in satsang?": "h3",
+   "What does satsang mean?": "h3",
+   "What is satsang called in English?": "h3",
+   "What is satsang in Hinduism?": "h3",
+   "What is satsang meditation?": "h3",
+   "What is satsang yoga?": "h3",
+   "Why is satsang important?": "h3",
+   "Are online satsangs useful?": "h3",
+   "How to do satsang at home?": "h3",
+   "How to Find a Satsang near me": "h3"
+  }
+ },
+ "insertHeadings": {
+  "/why-is-there-conflict-in-relationships/": [
+   [
+    "As human beings it is impossible",
+    "Why Relationships Turn Into Conflict"
+   ],
+   [
+    "We have a relationship with someone when",
+    "The Self-Centred Core of Relationships"
+   ],
+   [
+    "Now can I enter into a relationship",
+    "A Relationship Without Demands"
+   ],
+   [
+    "Take some moments to reflect",
+    "Reflect on Your Own Relationships"
+   ]
+  ],
+  "/teachers/sarvanandji-blissful-enlightened-master-guru/": [
+   [
+    "He stayed in a small two-storied",
+    "First Meeting With Sarvanandji"
+   ],
+   [
+    "He ate his food in an elongated",
+    "Daily Life With Sarvanandji and Dattaram"
+   ],
+   [
+    "I always had a fascination of wearing a dhoti",
+    "Learning to Wear a Dhoti"
+   ],
+   [
+    "Sarvanandji’s favorite catchphrase",
+    "“All Is Good”: His Last Days"
+   ],
+   [
+    "Exactly eight days after his death",
+    "The Dream After His Death"
+   ]
+  ],
+  "/teachers/spiritual-awakening-experiences-dineshananad/": [
+   [
+    "In 2002, I was living in Uttarkashi",
+    "Meeting Dineshanand in the Himalayas"
+   ],
+   [
+    "After what seemed like an eternity",
+    "The Guru Is Not a Body"
+   ],
+   [
+    "While staying in Uttarkashi, I visited him",
+    "A Month in His Presence"
+   ],
+   [
+    "One memorable morning, Dineshanand",
+    "The Pakora Party"
+   ],
+   [
+    "After a month of bliss and stillness",
+    "Searching in the Himalayas"
+   ],
+   [
+    "A couple of months after I came back to Mumbai",
+    "His Last Days and Final Teaching"
+   ]
+  ],
+  "/nisargadatta-maharaj/mai-interview-transcript/": [
+   [
+    "Rajiv: When did you meet him",
+    "Coming to India and Meeting Maharaj"
+   ],
+   [
+    "Mai: So, the day after I just decide",
+    "Maharaj, Bhagawan and Arunachala"
+   ],
+   [
+    "Rajiv: He used to get angry at all",
+    "Fire and Joy in Maharaj’s Room"
+   ],
+   [
+    "Rajiv: You got angry with him anytime",
+    "When Maharaj Sent People Away"
+   ],
+   [
+    "Manpreet: Did he ever ask you to come in the morning",
+    "Serving Maharaj"
+   ],
+   [
+    "Rajiv: I think lastly he wasn’t able to walk",
+    "Maharaj’s Last Days"
+   ]
+  ],
+  "/meditation-techniques/deep-breathing-awareness/": [
+   [
+    "1.Calming Breath Exercise",
+    "Breathing Exercises for Calm and Awareness"
+   ]
+  ]
+ },
+ "dropHeadings": {
+  "/advaita-vendanta-philosopy/": [
+   "Advaita Vedanta Philosophy"
+  ],
+  "/advaita-vendanta-philosopy/dvaita-vedanta/": [
+   "Advaita Vedanta vs. Dvaita Vedanta: Understanding the Differences"
+  ],
+  "/ramana-maharshi/death-last-words/": [
+   "Ramana Maharshi’s Death& Last Words"
+  ],
+  "/ramana-maharshi/teachings/": [
+   "Life and Teachings of Ramana Maharshi"
+  ],
+  "/teachers/experiences-on-the-path-ajja/": [
+   "Experiences On The Path- Living With The Wise Ones - Ajja"
+  ],
+  "/the-advaita-and-buddhist-traps-of-binary-thinking/": [
+   "The Advaita and Buddhist Traps of Binary Thinking"
+  ]
+ },
+ "renameHeadings": {
+  "/j-krishnamurti/quotes/": [
+   [
+    "J. Krishnamurti Quotes on Life",
+    2,
+    "More J. Krishnamurti Quotes on Life"
+   ]
+  ]
+ },
+ "replaceHtml": {
+  "/teachers/experiences-on-the-path-ajja/": [
+   [
+    "<p><b><u><br>First Meeting<br></u></b><br>I emailed",
+    "<h2>First Meeting</h2><p>I emailed"
+   ],
+   [
+    "<p><b><u>First Glimpses Of Awareness</u></b></p>",
+    "<h2>First Glimpses Of Awareness</h2>"
+   ],
+   [
+    "<p><u><b><br>The Offer<br></b></u><br>That night",
+    "<h2>The Offer</h2><p>That night"
+   ],
+   [
+    "doing my meditation.<br><b><u><br>Last visit</u></b></p>",
+    "doing my meditation.</p><h2>Last Visit</h2>"
+   ]
+  ]
+ }
+}

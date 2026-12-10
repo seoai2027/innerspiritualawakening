@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/css-split.mjs",
+    "build": "astro build && node scripts/css-split.mjs && node scripts/agent-md.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
@@ -14,6 +14,8 @@
     "astro": "^7.4.13",
     "linkedom": "^0.18.15",
     "purgecss": "^9.1.0",
-    "purgecss-from-html": "^9.1.0"
+    "purgecss-from-html": "^9.1.0",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2"
   }
 }
