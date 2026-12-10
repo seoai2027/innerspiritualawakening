@@ -1,0 +1,16 @@
+{
+  "access_key": "bcf5fb7b-f0a5-47ef-8a50-d9295de1397b",
+  "endpoint": "https://api.web3forms.com/submit",
+  "from_name": "innerspiritualawakening.com website",
+  "success": "Thank you. Your message was sent.",
+  "error": "Your message was not sent. Please try again in a few minutes.",
+  "forms": {
+    "789168a": { "name": "Contact Us", "subject": "New message: Contact Us on innerspiritualawakening.com" },
+    "281daa2": { "name": "Contact", "subject": "New message: Contact on innerspiritualawakening.com" },
+    "c9c1cef": { "name": "J Krishnamurti meetup", "subject": "New message: J Krishnamurti meetup on innerspiritualawakening.com" },
+    "0c2f152": { "name": "Event: Being Spiritual in a Material World", "subject": "New registration: Being Spiritual in a Material World on innerspiritualawakening.com" },
+    "174732b0": { "name": "Event: Consciousness, Direct Path Awakening", "subject": "New registration: Consciousness Direct Path Awakening on innerspiritualawakening.com" },
+    "0c4784c": { "name": "Event: Ramana Maharshi, In Silence the Self Awakens", "subject": "New registration: Ramana Maharshi event on innerspiritualawakening.com" },
+    "58e1fea4": { "name": "Event: Zen, Empty Mind, Radiant Silence", "subject": "New registration: Zen Empty Mind event on innerspiritualawakening.com" }
+  }
+}
