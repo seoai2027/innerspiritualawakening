@@ -94,6 +94,8 @@ export function fixPageBody(route: string, body: string): string {
   body = captions(body);
   body = emptyLinks(body);
   body = deadLinks(body);
+  // WordPress hCard classes in the comment list: no style or search engine uses them
+  body = body.replaceAll(' class="comment-author vcard"', ' class="comment-author"').replaceAll('<b class="fn">', '<b>');
   return alts(body);
 }
 export const fixParts = (html: string): string => alts(applyRenames(html));

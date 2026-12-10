@@ -124,7 +124,8 @@ export function buildGraph(route: string, jsonld: string | null | undefined, hea
     nodes.push(n);
   }
 
-  nodes.push(websiteNode(), S.person);
+  // full Person only on the profile page, where the text shows the facts; other pages carry the short node
+  nodes.push(websiteNode(), route === S.profilePage ? S.person : (S as any).personShort);
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes });
 }
 
