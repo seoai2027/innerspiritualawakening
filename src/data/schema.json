@@ -888,7 +888,7 @@
     ]
    }
   },
-  "/teachers/enlightened-master-bohkar-rimpoche/": {
+  "/enlightened-master-bohkar-rimpoche/": {
    "about": {
     "@type": "Person",
     "name": "Bokar Tulku Rinpoche",
@@ -897,7 +897,7 @@
     ]
    }
   },
-  "/teachers/experiences-on-the-path-ajja/": {
+  "/experiences-on-the-path-ajja/": {
    "about": {
     "@type": "Person",
     "name": "Ajja"
@@ -908,7 +908,7 @@
     "sameAs": "https://www.wikidata.org/wiki/Q423541"
    }
   },
-  "/teachers/sarvanandji-blissful-enlightened-master-guru/": {
+  "/sarvanandji-blissful-enlightened-master-guru/": {
    "about": {
     "@type": "Person",
     "name": "Sarvanandji"

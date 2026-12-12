@@ -1,4 +1,14 @@
 # _redirects: static rules first, then dynamic rules (Cloudflare Pages: max 2,000 static, 100 dynamic)
+/teachers/sarvanandji-blissful-enlightened-master-guru/ /sarvanandji-blissful-enlightened-master-guru/ 301
+/teachers/sarvanandji-blissful-enlightened-master-guru /sarvanandji-blissful-enlightened-master-guru/ 301
+/teachers/enlightened-master-bohkar-rimpoche/ /enlightened-master-bohkar-rimpoche/ 301
+/teachers/enlightened-master-bohkar-rimpoche /enlightened-master-bohkar-rimpoche/ 301
+/teachers/experiences-on-the-path-ajja/ /experiences-on-the-path-ajja/ 301
+/teachers/experiences-on-the-path-ajja /experiences-on-the-path-ajja/ 301
+/teachers/spiritual-awakening-experiences-dineshananad/ /spiritual-awakening-experiences-dineshananad/ 301
+/teachers/spiritual-awakening-experiences-dineshananad /spiritual-awakening-experiences-dineshananad/ 301
+/teachers/ramana-maharshi/ /ramana-maharshi/ 301
+/teachers/ramana-maharshi /ramana-maharshi/ 301
 /teachers/swami-bhagawan-nityananda-baba/miracles-healing/ /swami-bhagawan-nityananda-baba/miracles-healing/ 301
 /teachers/swami-bhagawan-nityananda-baba/miracles-healing /swami-bhagawan-nityananda-baba/miracles-healing/ 301
 /teachers/swami-bhagawan-nityananda-baba/ganeshpuri/ /swami-bhagawan-nityananda-baba/ganeshpuri/ 301
@@ -91,14 +101,8 @@
 /rajiv-agarwal /rajiv-agarwal/my-journey/ 301
 /meditation-techniques/ /guided-meditations/ 301
 /meditation-techniques /guided-meditations/ 301
-/enlightened-master-bohkar-rimpoche/ /teachers/enlightened-master-bohkar-rimpoche/ 301
-/enlightened-master-bohkar-rimpoche /teachers/enlightened-master-bohkar-rimpoche/ 301
 /happiness/how-to-be-happy-in-life/ /how-to-be-happy-in-life/ 301
 /happiness/how-to-be-happy-in-life /how-to-be-happy-in-life/ 301
-/spiritual-awakening-experiences-dineshananad/ /teachers/spiritual-awakening-experiences-dineshananad/ 301
-/spiritual-awakening-experiences-dineshananad /teachers/spiritual-awakening-experiences-dineshananad/ 301
-/experiences-on-the-path-ajja/ /teachers/experiences-on-the-path-ajja/ 301
-/experiences-on-the-path-ajja /teachers/experiences-on-the-path-ajja/ 301
 /advaita-vendanta-philosopy/adi-shankaracharya/ /advaita-vendanta-philosopy/adi-shankaracharya-2/ 301
 /advaita-vendanta-philosopy/adi-shankaracharya /advaita-vendanta-philosopy/adi-shankaracharya-2/ 301
 /home/ / 301

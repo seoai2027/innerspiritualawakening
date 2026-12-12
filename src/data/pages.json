@@ -11151,13 +11151,13 @@
   "noBody": true
  },
  {
-  "route": "/teachers/enlightened-master-bohkar-rimpoche/",
+  "route": "/enlightened-master-bohkar-rimpoche/",
   "kind": "page",
   "file": "teachers__enlightened-master-bohkar-rimpoche.html",
   "title": "Expereinces With Bokhar Rimpoche, An Enlightenened Master - Rajiv Agarwal",
   "description": "During my long spiritual journey, I came in contact with Bokhar Rimpoche. His powerful presence transformed my mind and I had some incredible spiritual experiences in his presence.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/",
+  "canonical": "https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/",
   "og": {
    "type": "article",
    "title": "Expereinces With Bokhar Rimpoche, An Enlightenened Master - Rajiv Agarwal",
@@ -11167,7 +11167,7 @@
    "image:height": "350",
    "image:type": "image/webp",
    "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/",
+   "url": "https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/",
    "locale": "en_AU"
   },
   "twitter": {
@@ -11182,7 +11182,7 @@
    "published_time": null,
    "modified_time": "2026-02-10T13:22:18+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/\", \"url\": \"https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/\", \"name\": \"Expereinces With Bokhar Rimpoche, An Enlightenened Master - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2019/09/bokar-rimpoche.webp\", \"datePublished\": \"2019-09-06T04:57:08+00:00\", \"dateModified\": \"2026-02-10T13:22:18+00:00\", \"description\": \"During my long spiritual journey, I came in contact with Bokhar Rimpoche. His powerful presence transformed my mind and I had some incredible spiritual experiences in his presence.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/teachers/enlightened-master-bohkar-rimpoche/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2019/09/bokar-rimpoche.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2019/09/bokar-rimpoche.webp\", \"width\": 345, \"height\": 350, \"caption\": \"bokar rinpoche\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/\", \"url\": \"https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/\", \"name\": \"Expereinces With Bokhar Rimpoche, An Enlightenened Master - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2019/09/bokar-rimpoche.webp\", \"datePublished\": \"2019-09-06T04:57:08+00:00\", \"dateModified\": \"2026-02-10T13:22:18+00:00\", \"description\": \"During my long spiritual journey, I came in contact with Bokhar Rimpoche. His powerful presence transformed my mind and I had some incredible spiritual experiences in his presence.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/enlightened-master-bohkar-rimpoche/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2019/09/bokar-rimpoche.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2019/09/bokar-rimpoche.webp\", \"width\": 345, \"height\": 350, \"caption\": \"bokar rinpoche\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page page-id-1835 kit-2098",
   "wpId": "1835",
   "cssGroup": "teacher",
@@ -11212,19 +11212,19 @@
   }
  },
  {
-  "route": "/teachers/experiences-on-the-path-ajja/",
+  "route": "/experiences-on-the-path-ajja/",
   "kind": "page",
   "file": "teachers__experiences-on-the-path-ajja.html",
   "title": "Spiritual Expereinces On The path to Awakening | Inner Spiritaul Awakening",
   "description": "Rajiv Agarwal on Ajja, the South Indian farmer whose inquiry into who was experiencing his pain led to a profound awakening, and life with the wise ones.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/teachers/experiences-on-the-path-ajja/",
+  "canonical": "https://innerspiritualawakening.com/experiences-on-the-path-ajja/",
   "og": {
    "type": "article",
    "title": "Spiritual Expereinces On The path to Awakening | Inner Spiritaul Awakening",
    "description": null,
    "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/teachers/experiences-on-the-path-ajja/",
+   "url": "https://innerspiritualawakening.com/experiences-on-the-path-ajja/",
    "locale": "en_AU"
   },
   "twitter": {
@@ -11250,13 +11250,13 @@
   }
  },
  {
-  "route": "/teachers/sarvanandji-blissful-enlightened-master-guru/",
+  "route": "/sarvanandji-blissful-enlightened-master-guru/",
   "kind": "page",
   "file": "teachers__sarvanandji-blissful-enlightened-master-guru.html",
   "title": "Sarvanandji- The Blissful Enlightened Master - Rajiv Agarwal",
   "description": "In 2006, I was in Badrinath, a small spiritual town in the far reaches of the Himalayas, when I first heard about Swami Sarvanandji – a spiritually…",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/",
+  "canonical": "https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/",
   "og": {
    "type": "article",
    "title": "Sarvanandji- The Blissful Enlightened Master - Rajiv Agarwal",
@@ -11266,7 +11266,7 @@
    "image:height": "489",
    "image:type": "image/webp",
    "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/",
+   "url": "https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/",
    "locale": "en_AU"
   },
   "twitter": {
@@ -11281,7 +11281,7 @@
    "published_time": null,
    "modified_time": "2026-02-16T05:08:15+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/\", \"url\": \"https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/\", \"name\": \"Sarvanandji- The Blissful Enlightened Master - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2017/04/rajiv-agarwal-dineshanadji.webp\", \"datePublished\": \"2020-12-11T05:43:14+00:00\", \"dateModified\": \"2026-02-16T05:08:15+00:00\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/teachers/sarvanandji-blissful-enlightened-master-guru/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2017/04/rajiv-agarwal-dineshanadji.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2017/04/rajiv-agarwal-dineshanadji.webp\", \"width\": 600, \"height\": 489, \"caption\": \"\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/\", \"url\": \"https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/\", \"name\": \"Sarvanandji- The Blissful Enlightened Master - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2017/04/rajiv-agarwal-dineshanadji.webp\", \"datePublished\": \"2020-12-11T05:43:14+00:00\", \"dateModified\": \"2026-02-16T05:08:15+00:00\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/sarvanandji-blissful-enlightened-master-guru/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2017/04/rajiv-agarwal-dineshanadji.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2017/04/rajiv-agarwal-dineshanadji.webp\", \"width\": 600, \"height\": 489, \"caption\": \"\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098",
   "wpId": "2238",
   "cssGroup": "teacher",
@@ -11311,13 +11311,13 @@
   }
  },
  {
-  "route": "/teachers/spiritual-awakening-experiences-dineshananad/",
+  "route": "/spiritual-awakening-experiences-dineshananad/",
   "kind": "page",
   "file": "teachers__spiritual-awakening-experiences-dineshananad.html",
   "title": "My Spiritual Awakening Experiences with Himalayn sages | Rajiv Agarwal",
   "description": "In my long spiritual journey, I was fortunate to spend time with some incredible Himalayn sages, who were hideen from public eye. One such sage was Dineshanand..",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/",
+  "canonical": "https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/",
   "og": {
    "type": "article",
    "title": "My Spiritual Awakening Experiences with Himalayn sages | Rajiv Agarwal",
@@ -11327,7 +11327,7 @@
    "image:height": "440",
    "image:type": "image/webp",
    "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/",
+   "url": "https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/",
    "locale": "en_AU"
   },
   "twitter": {
@@ -11342,7 +11342,7 @@
    "published_time": null,
    "modified_time": "2026-02-08T05:39:22+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/\", \"url\": \"https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/\", \"name\": \"My Spiritual Awakening Experiences with Himalayn sages | Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2019/07/dineshanadji-2.webp\", \"datePublished\": \"2019-07-25T00:19:21+00:00\", \"dateModified\": \"2026-02-08T05:39:22+00:00\", \"description\": \"In my long spiritual journey, I was fortunate to spend time with some incredible Himalayn sages, who were hideen from public eye. One such sage was Dineshanand..\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/teachers/spiritual-awakening-experiences-dineshananad/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2019/07/dineshanadji-2.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2019/07/dineshanadji-2.webp\", \"width\": 600, \"height\": 440, \"caption\": \"dineshanadji Gangotri Malla\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/\", \"url\": \"https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/\", \"name\": \"My Spiritual Awakening Experiences with Himalayn sages | Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2019/07/dineshanadji-2.webp\", \"datePublished\": \"2019-07-25T00:19:21+00:00\", \"dateModified\": \"2026-02-08T05:39:22+00:00\", \"description\": \"In my long spiritual journey, I was fortunate to spend time with some incredible Himalayn sages, who were hideen from public eye. One such sage was Dineshanand..\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-awakening-experiences-dineshananad/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2019/07/dineshanadji-2.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2019/07/dineshanadji-2.webp\", \"width\": 600, \"height\": 440, \"caption\": \"dineshanadji Gangotri Malla\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098",
   "wpId": "1496",
   "cssGroup": "teacher",
