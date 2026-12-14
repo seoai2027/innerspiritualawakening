@@ -10330,3 +10330,18 @@ html :where(img[class*="wp-image-"]) {
 picture {
   display: contents;
 }
+
+/* events page hero (14 Dec 2026), same as the Photo Gallery hero (page 271) */
+.el-1254 .element.element-837d192 {
+  --display: flex; --flex-direction: column; --container-widget-width: 100%; --container-widget-height: initial;
+  --container-widget-flex-grow: 0; --container-widget-align-self: initial; --flex-wrap-mobile: wrap;
+  --padding-top: 80px; --padding-bottom: 80px; --padding-left: 0px; --padding-right: 0px;
+}
+.el-1254 .element.element-837d192:not(.motion-effects-element-type-background) {
+  background-color: #fff0;
+  background-image: linear-gradient(99deg,var(--e-global-color-primary) 0%,var(--e-global-color-secondary) 100%);
+}
+.el-1254 .element.element-88cac8e, .el-1254 .element.element-9634e4b { text-align: center; padding: 0; }
+.el-1254 .element.element-88cac8e .heading-title { color: var(--e-global-color-text); font-family: sans-serif; font-size: 65px; font-weight: 400; }
+.el-1254 .element.element-9634e4b .heading-title { color: var(--e-global-color-text); font-family: sans-serif; font-size: 20px; font-weight: 300; }
+@media (width <= 767px) { .el-1254 .element.element-88cac8e .heading-title { font-size: 40px; } }
