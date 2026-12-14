@@ -9,14 +9,20 @@ import site from '../data/site.json';
 import { renderTemplate, newPageSlots, newPageBody, fill, setNewPosts, templateHasComments } from '../lib/parts';
 import { COLLECTIONS, entryRoute, entryGraph, type Coll } from '../lib/templates';
 import { buildGraph, fixHead, fixBody } from '../lib/schema';
+import { podcastEpisodes, listBody, listHead, totalPages } from '../lib/podcast-list';
 
 const html = import.meta.glob('../content/pages/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
 export async function getStaticPaths() {
   const out: any[] = [];
-  for (const p of pages) {
+  // podcast archive: list pages from data, 12 episodes a page (src/lib/podcast-list.ts)
+  const total = totalPages((await podcastEpisodes()).length);
+  for (const p of pages as any[]) {
     if (p.kind === '404') continue;
-    out.push({ params: { slug: p.route === '/' ? undefined : p.route.replace(/^\/|\/$/g, '') }, props: { page: p } });
+    out.push({ params: { slug: p.route === '/' ? undefined : p.route.replace(/^\/|\/$/g, '') }, props: { page: p, list: p.podcastList ? 1 : 0 } });
+    if (p.podcastList) {
+      for (let n = 2; n <= total; n++) out.push({ params: { slug: `podcast/page/${n}` }, props: { page: listHead(p, n, total), list: n } });
+    }
   }
   for (const coll of Object.keys(COLLECTIONS) as Coll[]) {
     for (const e of await getCollection(coll, ({ data }: any) => !data.draft)) {
@@ -35,10 +41,19 @@ g.__newPosts ??= getCollection('posts', ({ data }: any) => !data.draft).then((li
 })));
 setNewPosts(await g.__newPosts);
 
-const { page, coll, entry } = Astro.props as any;
+// pages that get no comments box (utility, listing and thin pages)
+const NO_COMMENTS = new Set(['/', '/blog/', '/contact/', '/contact-us/', '/terms-conditions/', '/privacy-policy/',
+  '/podcast/', '/teachers/', '/portfolio/', '/videos/', '/spiritual-healing-energy-request/']);
+const COMMENTS_BLOCK = '<section class="section top-section element section-boxed"><div class="container column-gap-default"><div class="column col-100 top-column element"><div class="widget-wrap element-populated"><div class="element widget widget-post-comments"><section id="comments" class="comments-area">@@COMMENTS@@</section></div></div></div></div></section>';
+const { page, coll, entry, list } = Astro.props as any;
 let head: any; let body: string;
 if (page) {
-  const content = html[`../content/pages/${page.file}`];
+  let content = list ? listBody(await podcastEpisodes(), list) : html[`../content/pages/${page.file}`];
+  // comments box on every page that has none, except utility, listing and paginated pages (14 Dec 2026)
+  if (!content.includes('@@COMMENTS@@') && !(page.template && templateHasComments(page.template))
+      && !page.noBody && !NO_COMMENTS.has(page.route) && !/\/page\/\d+\/$/.test(page.route)) {
+    content += COMMENTS_BLOCK;
+  }
   body = page.template
     ? renderTemplate(page.template, { frameClass: page.frameClass, slots: page.slots, body: content, noBody: page.noBody })
     : content;

@@ -26,5 +26,5 @@ export const collections = {
   posts: defineCollection({ loader: loader('posts'), schema: z.object({ ...base, image, imageAlt: z.string().min(5), excerpt: z.string().optional() }) }),
   teachers: defineCollection({ loader: loader('teachers'), schema: z.object({ ...base, parent, image: image.optional(), imageAlt: z.string().optional() }) }),
   meditations: defineCollection({ loader: loader('meditations'), schema: z.object({ ...base, parent, image: image.optional(), imageAlt: z.string().optional() }) }),
-  podcasts: defineCollection({ loader: loader('podcasts'), schema: z.object({ ...base, image: image.optional(), imageAlt: z.string().optional() }) }),
+  podcasts: defineCollection({ loader: loader('podcasts'), schema: z.object({ ...base, episode: z.number({ error: 'episode: the podcast number, for example 38' }).int().positive(), image: image.optional(), imageAlt: z.string().optional() }) }),
 };

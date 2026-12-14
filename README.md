@@ -53,6 +53,7 @@ npm run dev
 - Put the image in `public\images\` as a WebP file and write its path in `image:` (for example `/images/posts/my-image.webp`).
 - `description` must be 140 to 155 characters. The build stops with a clear error if a field is missing or wrong.
 - `draft: true` keeps the page out of the build.
+- A new podcast episode needs `episode:` (its number). The newest number shows first on `/podcast/`, 12 episodes a page; list pages are added by the build. The build stops if a number is missing or used twice. Old episodes keep their numbers in `src/data/pages.json` (`episode`, `cardTitle`).
 - A new blog post appears on the blog page, in the footer post cards, in `/rss.xml` and in the sitemap automatically.
 
 ## Add a comment

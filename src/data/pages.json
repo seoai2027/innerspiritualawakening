@@ -6242,9 +6242,9 @@
  {
   "route": "/podcast/",
   "kind": "page",
-  "file": "podcast.html",
+  "file": null,
   "title": "Podcasts Archive - Rajiv Agarwal",
-  "description": "The Direct Path To Spiritual Awakening The Desire to Be Desireless – Podcast 37 My Obsession with Enlightenment: Journey through Bliss, God & Gurus …",
+  "description": "Listen to the Awaken to the Infinite podcast with Rajiv Agarwal: talks on non-duality, Advaita Vedanta, Zen and spiritual awakening, newest first.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/podcast/",
   "og": {
@@ -6280,7 +6280,8 @@
   "lastmod": "2026-10-01T17:00:16+00:00",
   "date": null,
   "noindex": false,
-  "h1": "The Desire to Be Desireless – Podcast 37"
+  "h1": "Podcasts",
+  "podcastList": true
  },
  {
   "route": "/podcast/4-dangerous-traps-on-the-spiritual-path/",
@@ -6334,7 +6335,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">4 Dangerous Traps On The Spiritual Path – Podcast 19</h1>\t\t\t\t"
-  }
+  },
+  "episode": 19,
+  "cardTitle": "4 Dangerous Traps On The Spiritual Path – Podcast 19"
  },
  {
   "route": "/podcast/advaita-and-the-collapse-of-all-concepts/",
@@ -6393,7 +6396,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Advaita and the Collapse of All Concepts – Podcast 18</h1>\t\t\t\t"
-  }
+  },
+  "episode": 18,
+  "cardTitle": "Advaita and the Collapse of All Concepts – Podcast 18"
  },
  {
   "route": "/podcast/ai-induced-fear-anxiety-uncertainty-how-spirituality-can-help/",
@@ -6452,7 +6457,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">AI-induced fear, anxiety &amp; uncertainty – How Spirituality can help  – Podcast 16</h1>\t\t\t\t"
-  }
+  },
+  "episode": 16,
+  "cardTitle": "AI-induced fear, anxiety & uncertainty – How Spirituality can help  – Podcast 16"
  },
  {
   "route": "/podcast/arjuna-wanted-peace-krishna-gave-him-war-philosophy-of-the-gita/",
@@ -6506,7 +6513,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Arjuna wanted peace but Krishna gave him a war: Understanding the Philosophy of the Gita – Podcast 34</h1>\t\t\t\t"
-  }
+  },
+  "episode": 34,
+  "cardTitle": "Arjuna wanted peace but Krishna gave him a war: Understanding the Philosophy of the Gita – Podcast 34"
  },
  {
   "route": "/podcast/beyond-anxiety-depression/",
@@ -6560,7 +6569,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Beyond Anxiety &amp; Depression – Podcast 5</h1>\t\t\t\t"
-  }
+  },
+  "episode": 5,
+  "cardTitle": "Beyond Anxiety & Depression – Podcast 5"
  },
  {
   "route": "/podcast/beyond-quantum-physics/",
@@ -6614,7 +6625,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Beyond Quantum Physics – Podcast 20</h1>\t\t\t\t"
-  }
+  },
+  "episode": 20,
+  "cardTitle": "Beyond Quantum Physics – Podcast 20"
  },
  {
   "route": "/podcast/courage-to-let-go/",
@@ -6668,7 +6681,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Courage To Let Go – Podcast 9</h1>\t\t\t\t"
-  }
+  },
+  "episode": 9,
+  "cardTitle": "Courage To Let Go – Podcast 9"
  },
  {
   "route": "/podcast/form-is-emptiness-emptiness-is-form/",
@@ -6722,7 +6737,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Form is Emptiness. Emptiness is Form – Podcast 17</h1>\t\t\t\t"
-  }
+  },
+  "episode": 17,
+  "cardTitle": "Form is Emptiness. Emptiness is Form – Podcast 17"
  },
  {
   "route": "/podcast/from-curiosity-to-obsession-my-nisargadatta-years/",
@@ -6776,7 +6793,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">From Curiosity to Obsession: My Nisargadatta Years – Podcast 32</h1>\t\t\t\t"
-  }
+  },
+  "episode": 32,
+  "cardTitle": "From Curiosity to Obsession: My Nisargadatta Years – Podcast 32"
  },
  {
   "route": "/podcast/give-this-moment-a-chance/",
@@ -6824,7 +6843,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Give This Moment a Chance – Podcast 3</h1>\t\t\t\t"
-  }
+  },
+  "episode": 3,
+  "cardTitle": "Give This Moment a Chance – Podcast 3"
  },
  {
   "route": "/podcast/guru-hopping-why-the-next-teacher-will-not-enlighten-you/",
@@ -6878,7 +6899,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Guru Hopping: Why the Next Teacher Will Not Enlighten You – Podcast 31</h1>\t\t\t\t"
-  }
+  },
+  "episode": 31,
+  "cardTitle": "Guru Hopping: Why the Next Teacher Will Not Enlighten You – Podcast 31"
  },
  {
   "route": "/podcast/is-everything-destined-or-do-we-have-free-will/",
@@ -6937,7 +6960,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Is Everything Destined or do we have Free Will – Podcast 21</h1>\t\t\t\t"
-  }
+  },
+  "episode": 21,
+  "cardTitle": "Is Everything Destined or do we have Free Will – Podcast 21"
  },
  {
   "route": "/podcast/learning-to-seeing-past-spiritual-words/",
@@ -6991,7 +7016,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Learning to Seeing Past Spiritual Words – Podcast 28</h1>\t\t\t\t"
-  }
+  },
+  "episode": 28,
+  "cardTitle": "Learning to Seeing Past Spiritual Words – Podcast 28"
  },
  {
   "route": "/podcast/living-with-uncertainty-spiritual/",
@@ -7045,7 +7072,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Living With Uncertainty- A Spiritual Perspective – Podcast 6</h1>\t\t\t\t"
-  }
+  },
+  "episode": 6,
+  "cardTitle": "Living With Uncertainty- A Spiritual Perspective – Podcast 6"
  },
  {
   "route": "/podcast/love-without-motive/",
@@ -7099,7 +7128,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Love Without Motive – Podcast 4</h1>\t\t\t\t"
-  }
+  },
+  "episode": 4,
+  "cardTitle": "Love Without Motive – Podcast 4"
  },
  {
   "route": "/podcast/my-obsession-with-enlightenment-journey-through-bliss-god-gurus/",
@@ -7153,265 +7184,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">My Obsession with Enlightenment: Journey through Bliss, God &amp; Gurus – Podcast 36</h1>\t\t\t\t"
-  }
- },
- {
-  "route": "/podcast/page/2/",
-  "kind": "page",
-  "file": "podcast__page__2.html",
-  "title": "Podcasts Archive - Page 2 of 4 - Rajiv Agarwal",
-  "description": "The Direct Path To Spiritual Awakening Guru Hopping: Why the Next Teacher Will Not Enlighten You – Podcast 31 Pre-Verbal Awareness Part 2: Catching the…",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/podcast/page/2/",
-  "og": {
-   "type": "website",
-   "title": "Podcasts Archive - Page 2 of 4 - Rajiv Agarwal",
-   "description": null,
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/podcast/page/2/",
-   "locale": "en_AU"
   },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": null,
-   "data1": null,
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": null,
-   "published_time": null,
-   "modified_time": null
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"CollectionPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/\", \"url\": \"https://innerspiritualawakening.com/podcast/page/2/\", \"name\": \"Podcasts Archive - Page 2 of 4 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "archive kit-2098",
-  "wpId": null,
-  "cssGroup": "/podcast/page/2/",
-  "preloadImages": [],
-  "preloadFonts": [],
-  "lastmod": "2026-10-01T17:00:16+00:00",
-  "date": null,
-  "noindex": false,
-  "h1": "Guru Hopping: Why the Next Teacher Will Not Enlighten You – Podcast 31"
- },
- {
-  "route": "/podcast/page/3/",
-  "kind": "page",
-  "file": "podcast__page__3.html",
-  "title": "Podcasts Archive - Page 3 of 4 - Rajiv Agarwal",
-  "description": "The Direct Path To Spiritual Awakening The Trap of Spiritual Experiences – Podcast 25 Which one will you choose – Filing your tax returns or a Calm…",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/podcast/page/3/",
-  "og": {
-   "type": "website",
-   "title": "Podcasts Archive - Page 3 of 4 - Rajiv Agarwal",
-   "description": null,
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/podcast/page/3/",
-   "locale": "en_AU"
-  },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": null,
-   "data1": null,
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": null,
-   "published_time": null,
-   "modified_time": null
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"CollectionPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/\", \"url\": \"https://innerspiritualawakening.com/podcast/page/3/\", \"name\": \"Podcasts Archive - Page 3 of 4 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "archive kit-2098",
-  "wpId": null,
-  "cssGroup": "/podcast/page/3/",
-  "preloadImages": [],
-  "preloadFonts": [],
-  "lastmod": "2026-10-01T17:00:16+00:00",
-  "date": null,
-  "noindex": false,
-  "h1": "The Trap of Spiritual Experiences – Podcast 25"
- },
- {
-  "route": "/podcast/page/4/",
-  "kind": "page",
-  "file": "podcast__page__4.html",
-  "title": "Podcasts Archive - Page 4 of 4 - Rajiv Agarwal",
-  "description": "The Direct Path To Spiritual Awakening 4 Dangerous Traps On The Spiritual Path – Podcast 19 Advaita and the Collapse of All Concepts – Podcast 18",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/podcast/page/4/",
-  "og": {
-   "type": "website",
-   "title": "Podcasts Archive - Page 4 of 4 - Rajiv Agarwal",
-   "description": null,
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/podcast/page/4/",
-   "locale": "en_AU"
-  },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": null,
-   "data1": null,
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": null,
-   "published_time": null,
-   "modified_time": null
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"CollectionPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/\", \"url\": \"https://innerspiritualawakening.com/podcast/page/4/\", \"name\": \"Podcasts Archive - Page 4 of 4 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "archive kit-2098",
-  "wpId": null,
-  "cssGroup": "/podcast/page/4/",
-  "preloadImages": [],
-  "preloadFonts": [],
-  "lastmod": "2026-10-01T17:00:16+00:00",
-  "date": null,
-  "noindex": false,
-  "h1": "4 Dangerous Traps On The Spiritual Path – Podcast 19"
- },
- {
-  "route": "/podcast/page/5/",
-  "kind": "page",
-  "file": "podcast__page__5.html",
-  "title": "Podcasts Archive - Rajiv Agarwal",
-  "description": "The Direct Path To Spiritual Awakening Ten Thousand Sorrows, One Heart: Spiritual Response to a World on Fire – Podcast 13 Your Past Is Not Your…",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/podcast/page/5/",
-  "og": {
-   "type": "website",
-   "title": "Podcasts Archive - Rajiv Agarwal",
-   "description": null,
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/podcast/page/5/",
-   "locale": "en_AU"
-  },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": null,
-   "data1": null,
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": null,
-   "published_time": null,
-   "modified_time": null
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"CollectionPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/\", \"url\": \"https://innerspiritualawakening.com/podcast/page/5/\", \"name\": \"Podcasts Archive - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "archive kit-2098",
-  "wpId": null,
-  "cssGroup": "/podcast/page/5/",
-  "preloadImages": [],
-  "preloadFonts": [],
-  "lastmod": "2026-10-01T17:00:16+00:00",
-  "date": null,
-  "noindex": false,
-  "h1": "Ten Thousand Sorrows, One Heart: Spiritual Response to a World on Fire – Podcast 13"
- },
- {
-  "route": "/podcast/page/6/",
-  "kind": "page",
-  "file": "podcast__page__6.html",
-  "title": "Podcasts Archive - Rajiv Agarwal",
-  "description": "The Direct Path To Spiritual Awakening Give This Moment a Chance – Podcast 3 Love Without Motive – Podcast 4 Psychedelics- Mistaking the Trip for Truth…",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/podcast/page/6/",
-  "og": {
-   "type": "website",
-   "title": "Podcasts Archive - Rajiv Agarwal",
-   "description": null,
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/podcast/page/6/",
-   "locale": "en_AU"
-  },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": null,
-   "data1": null,
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": null,
-   "published_time": null,
-   "modified_time": null
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"CollectionPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/\", \"url\": \"https://innerspiritualawakening.com/podcast/page/6/\", \"name\": \"Podcasts Archive - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "archive kit-2098",
-  "wpId": null,
-  "cssGroup": "/podcast/page/6/",
-  "preloadImages": [],
-  "preloadFonts": [],
-  "lastmod": "2026-10-01T17:00:16+00:00",
-  "date": null,
-  "noindex": false,
-  "h1": "Give This Moment a Chance – Podcast 3"
- },
- {
-  "route": "/podcast/page/7/",
-  "kind": "page",
-  "file": "podcast__page__7.html",
-  "title": "Podcasts Archive - Rajiv Agarwal",
-  "description": "Podcasts on the direct path to spiritual awakening by Rajiv Agarwal, page 7 of the archive, with the first episode: What is Right Action, Podcast 1.",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/podcast/page/7/",
-  "og": {
-   "type": "website",
-   "title": "Podcasts Archive - Rajiv Agarwal",
-   "description": null,
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/podcast/page/7/",
-   "locale": "en_AU"
-  },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": null,
-   "data1": null,
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": null,
-   "published_time": null,
-   "modified_time": null
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"CollectionPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/\", \"url\": \"https://innerspiritualawakening.com/podcast/page/7/\", \"name\": \"Podcasts Archive - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "archive kit-2098",
-  "wpId": null,
-  "cssGroup": "/podcast/page/7/",
-  "preloadImages": [],
-  "preloadFonts": [],
-  "lastmod": "2026-10-01T17:00:16+00:00",
-  "date": null,
-  "noindex": false,
-  "h1": "What is Right Action – Podcast 1"
+  "episode": 36,
+  "cardTitle": "My Obsession with Enlightenment: Journey through Bliss, God & Gurus – Podcast 36"
  },
  {
   "route": "/podcast/power-of-silence/",
@@ -7465,7 +7240,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The Power Of Silence – Podcast 7</h1>\t\t\t\t"
-  }
+  },
+  "episode": 7,
+  "cardTitle": "The Power Of Silence – Podcast 7"
  },
  {
   "route": "/podcast/pre-verbal-awareness-catching-the-mind-before-it-speaks-podcast-29/",
@@ -7519,7 +7296,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Pre-Verbal Awareness: Catching the Mind Before It Speaks – Podcast 29</h1>\t\t\t\t"
-  }
+  },
+  "episode": 29,
+  "cardTitle": "Pre-Verbal Awareness: Catching the Mind Before It Speaks – Podcast 29"
  },
  {
   "route": "/podcast/pre-verbal-awareness-part-2-catching-the-mind-before-it-speaks/",
@@ -7573,7 +7352,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Pre-Verbal Awareness Part 2: Catching the Mind Before It Speaks – Podcast 30</h1>\t\t\t\t"
-  }
+  },
+  "episode": 30,
+  "cardTitle": "Pre-Verbal Awareness Part 2: Catching the Mind Before It Speaks – Podcast 30"
  },
  {
   "route": "/podcast/psychedelics-mistaking-the-trip-for-truth/",
@@ -7621,7 +7402,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Psychedelics- Mistaking the Trip for Truth – Podcast 8</h1>\t\t\t\t"
-  }
+  },
+  "episode": 8,
+  "cardTitle": "Psychedelics- Mistaking the Trip for Truth – Podcast 8"
  },
  {
   "route": "/podcast/reading-about-water-while-dying-of-thirst/",
@@ -7675,7 +7458,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Reading About Water While Dying of Thirst – Podcast 11</h1>\t\t\t\t"
-  }
+  },
+  "episode": 11,
+  "cardTitle": "Reading About Water While Dying of Thirst – Podcast 11"
  },
  {
   "route": "/podcast/spiritual-bypassing-awakening-cant-fix-what-you-refuse-to-see/",
@@ -7729,7 +7514,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Spiritual Bypassing-Awakening Can’t Fix What You Refuse to See – Podcast 27</h1>\t\t\t\t"
-  }
+  },
+  "episode": 27,
+  "cardTitle": "Spiritual Bypassing-Awakening Can’t Fix What You Refuse to See – Podcast 27"
  },
  {
   "route": "/podcast/ten-thousand-sorrows-one-heart-spiritual-response-to-a-world-on-fire/",
@@ -7783,7 +7570,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Ten Thousand Sorrows, One Heart: Spiritual Response to a World on Fire – Podcast 13</h1>\t\t\t\t"
-  }
+  },
+  "episode": 13,
+  "cardTitle": "Ten Thousand Sorrows, One Heart: Spiritual Response to a World on Fire – Podcast 13"
  },
  {
   "route": "/podcast/the-5-most-unsettling-doubts-on-the-spiritual-path/",
@@ -7837,7 +7626,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The 5 Most Unsettling Doubts on the Spiritual Path – Podcast 33</h1>\t\t\t\t"
-  }
+  },
+  "episode": 33,
+  "cardTitle": "The 5 Most Unsettling Doubts on the Spiritual Path – Podcast 33"
  },
  {
   "route": "/podcast/the-age-of-excess/",
@@ -7891,7 +7682,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The Age Of Excess -Podcast 2</h1>\t\t\t\t"
-  }
+  },
+  "episode": 2,
+  "cardTitle": "The Age Of Excess -Podcast 2"
  },
  {
   "route": "/podcast/the-courage-of-being-aware-in-a-broken-world/",
@@ -7945,7 +7738,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The Courage of Being Aware in a Broken World – Podcast 22</h1>\t\t\t\t"
-  }
+  },
+  "episode": 22,
+  "cardTitle": "The Courage of Being Aware in a Broken World – Podcast 22"
  },
  {
   "route": "/podcast/the-desire-to-be-desireless/",
@@ -7999,7 +7794,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The Desire to Be Desireless – Podcast 37</h1>\t\t\t\t"
-  }
+  },
+  "episode": 37,
+  "cardTitle": "The Desire to Be Desireless – Podcast 37"
  },
  {
   "route": "/podcast/the-hidden-wound-of-shame-and-guilt-on-the-spiritual-path/",
@@ -8053,7 +7850,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The Hidden Wound of Shame and Guilt on the Spiritual Path – Podcast 14</h1>\t\t\t\t"
-  }
+  },
+  "episode": 14,
+  "cardTitle": "The Hidden Wound of Shame and Guilt on the Spiritual Path – Podcast 14"
  },
  {
   "route": "/podcast/the-me-prison-how-society-creates-a-false-identity-how-to-break-free/",
@@ -8112,7 +7911,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The ‘Me’ Prison, How Society creates a False Identity &amp; How to Break Free – Podcast 15</h1>\t\t\t\t"
-  }
+  },
+  "episode": 15,
+  "cardTitle": "The ‘Me’ Prison, How Society creates a False Identity & How to Break Free – Podcast 15"
  },
  {
   "route": "/podcast/the-spiritual-gift-of-being-misunderstood/",
@@ -8166,7 +7967,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The Spiritual Gift of Being Misunderstood – Podcast 23</h1>\t\t\t\t"
-  }
+  },
+  "episode": 23,
+  "cardTitle": "The Spiritual Gift of Being Misunderstood – Podcast 23"
  },
  {
   "route": "/podcast/the-trap-of-spiritual-experiences/",
@@ -8220,7 +8023,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">The Trap of Spiritual Experiences – Podcast 25</h1>\t\t\t\t"
-  }
+  },
+  "episode": 25,
+  "cardTitle": "The Trap of Spiritual Experiences – Podcast 25"
  },
  {
   "route": "/podcast/three-times-the-buddha-walked-away-hardest-lessons-in-compassion/",
@@ -8274,7 +8079,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Three Times the Buddha Walked Away – Hardest Lessons in Compassion – Podcast 26</h1>\t\t\t\t"
-  }
+  },
+  "episode": 26,
+  "cardTitle": "Three Times the Buddha Walked Away – Hardest Lessons in Compassion – Podcast 26"
  },
  {
   "route": "/podcast/what-is-right-action/",
@@ -8328,7 +8135,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">What is Right Action – Podcast 1</h1>\t\t\t\t"
-  }
+  },
+  "episode": 1,
+  "cardTitle": "What is Right Action – Podcast 1"
  },
  {
   "route": "/podcast/what-the-himalayan-sages-finally-taught-me/",
@@ -8382,7 +8191,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">What The Himalayan Sages Finally Taught Me – Podcast 10</h1>\t\t\t\t"
-  }
+  },
+  "episode": 10,
+  "cardTitle": "What The Himalayan Sages Finally Taught Me – Podcast 10"
  },
  {
   "route": "/podcast/which-one-will-you-choose-filing-your-tax-returns-or-a-calm-spiritual-retreat/",
@@ -8441,7 +8252,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Which one will you choose – Filing your tax returns or a Calm Spiritual Retreat? – Podcast 24</h1>\t\t\t\t"
-  }
+  },
+  "episode": 24,
+  "cardTitle": "Which one will you choose – Filing your tax returns or a Calm Spiritual Retreat? – Podcast 24"
  },
  {
   "route": "/podcast/your-past-is-not-your-identity/",
@@ -8495,7 +8308,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Your Past Is Not Your Identity – Podcast 12</h1>\t\t\t\t"
-  }
+  },
+  "episode": 12,
+  "cardTitle": "Your Past Is Not Your Identity – Podcast 12"
  },
  {
   "route": "/podcast/your-relationship-is-your-zen-teacher-podcast-35/",
@@ -8549,7 +8364,9 @@
   "frameClass": "el el-5001",
   "slots": {
    "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Your Relationship Is Your Zen Teacher – Podcast 35</h1>\t\t\t\t"
-  }
+  },
+  "episode": 35,
+  "cardTitle": "Your Relationship Is Your Zen Teacher – Podcast 35"
  },
  {
   "route": "/portfolio/",

@@ -29,6 +29,22 @@ export default defineConfig({
   compressHTML: false,
   output: 'static',
   integrations: [
+    // podcast archive: old list page numbers (WordPress had up to /podcast/page/7/) that the build no longer makes
+    // get a 301 to the last list page, added to dist/_redirects (14 Dec 2026)
+    {
+      name: 'podcast-old-pages',
+      hooks: {
+        'astro:build:done': ({ dir }) => {
+          const d = new URL('.', dir).pathname.replace(/^\/([A-Za-z]:)/, '$1');
+          const has = (n) => fs.existsSync(`${d}podcast/page/${n}/index.html`);
+          let last = 1; while (has(last + 1)) last++;
+          const to = last === 1 ? '/podcast/' : `/podcast/page/${last}/`;
+          const rules = [];
+          for (let n = last + 1; n <= 7; n++) rules.push(`/podcast/page/${n}/ ${to} 301`, `/podcast/page/${n} ${to} 301`);
+          if (rules.length) fs.appendFileSync(`${d}_redirects`, `\n${rules.join('\n')}\n`);
+        },
+      },
+    },
     sitemap({
       filter: (page) => !hidden.has(page) && !page.includes('/404'),
       serialize(item) {
