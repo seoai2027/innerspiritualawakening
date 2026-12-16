@@ -97,7 +97,7 @@
   "creditText": "Rajiv Agarwal",
   "copyrightNotice": "© Rajiv Agarwal. All rights reserved.",
   "license": "https://innerspiritualawakening.com/terms-conditions/#copyright",
-  "acquireLicensePage": "https://innerspiritualawakening.com/contact-us/",
+  "acquireLicensePage": "https://innerspiritualawakening.com/contact/",
   "images": [],
   "_note": "Image licensing removed on 10 Dec 2026 (John). The list is empty, so no licence data is written."
  },
@@ -308,187 +308,298 @@
   "/podcast/the-desire-to-be-desireless/": {
    "name": "The Desire to Be Desireless – Podcast 37",
    "datePublished": "2026-10-01",
-   "spotify": "https://open.spotify.com/episode/6EzVNtig1alCytUeXcOnvO"
+   "spotify": "https://open.spotify.com/episode/6EzVNtig1alCytUeXcOnvO",
+   "description": "Explore the paradox of desire, the desire to be desireless, and the “neither-nor” approach to observing desires without suppression, resistance, or indulgence.",
+   "episodeNumber": 37,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/my-obsession-with-enlightenment-journey-through-bliss-god-gurus/": {
    "name": "My Obsession with Enlightenment: Journey through Bliss, God & Gurus – Podcast 36",
    "datePublished": "2026-09-26",
-   "spotify": "https://open.spotify.com/episode/096pVgqlePqK4iKkETfNkL"
+   "spotify": "https://open.spotify.com/episode/096pVgqlePqK4iKkETfNkL",
+   "description": "Explore a spiritual journey from devotion to God and gurus to questioning enlightenment, letting go of beliefs, and discovering the power of simply being.",
+   "episodeNumber": 36,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/your-relationship-is-your-zen-teacher-podcast-35/": {
    "name": "Your Relationship Is Your Zen Teacher – Podcast 35",
    "datePublished": "2026-09-17",
-   "spotify": "https://open.spotify.com/episode/62dqe0t0aitmuDovLXtZK1"
+   "spotify": "https://open.spotify.com/episode/62dqe0t0aitmuDovLXtZK1",
+   "description": "Explore how relationships can become mirrors or cages, teaching awareness, clarity, boundaries, and spiritual growth through everyday conflict and connection.",
+   "episodeNumber": 35,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/arjuna-wanted-peace-krishna-gave-him-war-philosophy-of-the-gita/": {
    "name": "Arjuna wanted peace but Krishna gave him a war: Understanding the Philosophy of the Gita – Podcast 34",
    "datePublished": "2026-09-09",
-   "spotify": "https://open.spotify.com/episode/0lXvtrEv5nzZHMDfJhHcEI"
+   "spotify": "https://open.spotify.com/episode/0lXvtrEv5nzZHMDfJhHcEI",
+   "description": "Explore Krishna’s powerful message in the Gita: when to choose peace, when to stand firm, and how wisdom and compassion can guide us through life’s battles.",
+   "episodeNumber": 34,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/the-5-most-unsettling-doubts-on-the-spiritual-path/": {
    "name": "The 5 Most Unsettling Doubts on the Spiritual Path – Podcast 33",
    "datePublished": "2026-08-31",
-   "spotify": "https://open.spotify.com/episode/3ZfTjvQX5wEwV1WLP8cBbe"
+   "spotify": "https://open.spotify.com/episode/3ZfTjvQX5wEwV1WLP8cBbe",
+   "description": "Explore five unsettling doubts on the spiritual path, from questioning progress and purpose to financial comparison, emotions, identity, and transformation.",
+   "episodeNumber": 33,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/from-curiosity-to-obsession-my-nisargadatta-years/": {
    "name": "From Curiosity to Obsession: My Nisargadatta Years – Podcast 32",
    "datePublished": "2026-08-31",
-   "spotify": "https://open.spotify.com/episode/2FL0YWlsLjV7fNtwHJPIII"
+   "spotify": "https://open.spotify.com/episode/2FL0YWlsLjV7fNtwHJPIII",
+   "description": "Explore Nisargadatta Maharaj’s teachings, from obsessive reading of I Am That to spiritual insights, rare stories, and the power of dismantling concepts.",
+   "episodeNumber": 32,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/guru-hopping-why-the-next-teacher-will-not-enlighten-you/": {
    "name": "Guru Hopping: Why the Next Teacher Will Not Enlighten You – Podcast 31",
    "datePublished": "2026-08-29",
-   "spotify": "https://open.spotify.com/episode/7zlIJiYpt7oPIlinYB2cFy"
+   "spotify": "https://open.spotify.com/episode/7zlIJiYpt7oPIlinYB2cFy",
+   "description": "Explore why we keep switching spiritual teachers, the illusion of the “next one,” and how stopping the cycle can lead to deeper inner work and truth.",
+   "episodeNumber": 31,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/pre-verbal-awareness-part-2-catching-the-mind-before-it-speaks/": {
    "name": "Pre-Verbal Awareness Part 2: Catching the Mind Before It Speaks – Podcast 30",
    "datePublished": "2026-08-15",
-   "spotify": "https://open.spotify.com/episode/5iiJ944QI3t3897YWSSbJp"
+   "spotify": "https://open.spotify.com/episode/5iiJ944QI3t3897YWSSbJp",
+   "description": "Explore pre-verbal awareness and learn how stepping beyond words and mental narratives can help you experience sensations directly, understand triggers, and break repetitive thought patterns.",
+   "episodeNumber": 30,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/pre-verbal-awareness-catching-the-mind-before-it-speaks-podcast-29/": {
    "name": "Pre-Verbal Awareness: Catching the Mind Before It Speaks – Podcast 29",
    "datePublished": "2026-08-04",
-   "spotify": "https://open.spotify.com/episode/0BCJLQdawgRD69cwHfNve8"
+   "spotify": "https://open.spotify.com/episode/0BCJLQdawgRD69cwHfNve8",
+   "description": "Discover pre-verbal awareness and learn how separating sensations from words can reduce anxiety, silence mental stories, and deepen presence.",
+   "episodeNumber": 29,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/learning-to-seeing-past-spiritual-words/": {
    "name": "Learning to Seeing Past Spiritual Words – Podcast 28",
    "datePublished": "2026-08-04",
-   "spotify": "https://open.spotify.com/episode/7DRodBYwVYk0tRfUYbWoHQ"
+   "spotify": "https://open.spotify.com/episode/7DRodBYwVYk0tRfUYbWoHQ",
+   "description": "Explore why spiritual words like awareness, consciousness, and emptiness can confuse seekers, and learn to experience truth beyond concepts and labels.",
+   "episodeNumber": 28,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/spiritual-bypassing-awakening-cant-fix-what-you-refuse-to-see/": {
    "name": "Spiritual Bypassing-Awakening Can’t Fix What You Refuse to See – Podcast 27",
    "datePublished": "2026-07-14",
-   "spotify": "https://open.spotify.com/episode/7zDl7R3FvOf0f0dECAzcRx"
+   "spotify": "https://open.spotify.com/episode/7zDl7R3FvOf0f0dECAzcRx",
+   "description": "Discover how spiritual bypassing prevents true healing. Learn why meditation, awareness, and spiritual practices can't replace facing unresolved emotions.",
+   "episodeNumber": 27,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/three-times-the-buddha-walked-away-hardest-lessons-in-compassion/": {
    "name": "Three Times the Buddha Walked Away – Hardest Lessons in Compassion – Podcast 26",
    "datePublished": "2026-07-08",
-   "spotify": "https://open.spotify.com/episode/6tkeaZdD0wz7t2LKQLVRk4"
+   "spotify": "https://open.spotify.com/episode/6tkeaZdD0wz7t2LKQLVRk4",
+   "description": "Discover three powerful stories from Buddha's life that reveal why true compassion requires wisdom, healthy boundaries, and the courage to walk away.",
+   "episodeNumber": 26,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/the-trap-of-spiritual-experiences/": {
    "name": "The Trap of Spiritual Experiences – Podcast 25",
    "datePublished": "2026-06-19",
-   "spotify": "https://open.spotify.com/episode/6puJdJTk5glu5R5u8txasQ"
+   "spotify": "https://open.spotify.com/episode/6puJdJTk5glu5R5u8txasQ",
+   "description": "Discover why chasing spiritual experiences can hinder growth. Learn to shift from seeking rare states to recognizing the awareness behind all experiences.",
+   "episodeNumber": 25,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/which-one-will-you-choose-filing-your-tax-returns-or-a-calm-spiritual-retreat/": {
    "name": "Which one will you choose – Filing your tax returns or a Calm Spiritual Retreat? – Podcast 24",
    "datePublished": "2026-06-19",
-   "spotify": "https://open.spotify.com/episode/4fwz38ANLOw1xgXSt1pWBX"
+   "spotify": "https://open.spotify.com/episode/4fwz38ANLOw1xgXSt1pWBX",
+   "description": "Explore why spiritual growth isn't limited to retreats. Learn how everyday tasks, even filing taxes, can become a path to peace and awareness.",
+   "episodeNumber": 24,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/the-spiritual-gift-of-being-misunderstood/": {
    "name": "The Spiritual Gift of Being Misunderstood – Podcast 23",
    "datePublished": "2026-06-08",
-   "spotify": "https://open.spotify.com/episode/2ewQjCZvbAAorlbfNERadW"
+   "spotify": "https://open.spotify.com/episode/2ewQjCZvbAAorlbfNERadW",
+   "description": "Discover the courage it takes to stay conscious in a distracted world and honor your spiritual journey toward awareness, clarity, and inner peace.",
+   "episodeNumber": 23,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/the-courage-of-being-aware-in-a-broken-world/": {
    "name": "The Courage of Being Aware in a Broken World – Podcast 22",
    "datePublished": "2026-06-08",
-   "spotify": "https://open.spotify.com/episode/19vlhIug1xCDVHRLULJvwn"
+   "spotify": "https://open.spotify.com/episode/19vlhIug1xCDVHRLULJvwn",
+   "description": "Discover the courage it takes to stay conscious in a distracted world and honor your spiritual journey toward awareness, clarity, and inner peace.",
+   "episodeNumber": 22,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/is-everything-destined-or-do-we-have-free-will/": {
    "name": "Is Everything Destined or do we have Free Will – Podcast 21",
    "datePublished": "2026-05-25",
-   "spotify": "https://open.spotify.com/episode/2XHJmrO5STQ9XRUbMQM4Kw"
+   "spotify": "https://open.spotify.com/episode/2XHJmrO5STQ9XRUbMQM4Kw",
+   "description": "Episode 21 explores free will vs destiny through quantum physics, neuroscience, Ramana Maharshi & Nisargadatta’s Advaita teachings.",
+   "episodeNumber": 21,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/beyond-quantum-physics/": {
    "name": "Beyond Quantum Physics – Podcast 20",
    "datePublished": "2026-05-25",
-   "spotify": "https://open.spotify.com/episode/4jP1jYHuxhr4cuJnM9fNwg"
+   "spotify": "https://open.spotify.com/episode/4jP1jYHuxhr4cuJnM9fNwg",
+   "description": "Explore quantum physics consciousness and Advaita through Nisargadatta Maharaj & Ramana Maharshi in this mind-expanding episode on reality and time itself.",
+   "episodeNumber": 20,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/4-dangerous-traps-on-the-spiritual-path/": {
    "name": "4 Dangerous Traps On The Spiritual Path – Podcast 19",
    "datePublished": "2026-05-20",
-   "spotify": "https://open.spotify.com/episode/7j3jVkHTt30pQ9Nm6k0Oai"
+   "spotify": "https://open.spotify.com/episode/7j3jVkHTt30pQ9Nm6k0Oai",
+   "description": "Discover the 4 hidden traps on the spiritual path in the age of AI and endless content. Explore how spiritual addiction, emotional repression, false labels, and the search for enlightenment can block true inner transformation.",
+   "episodeNumber": 19,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/advaita-and-the-collapse-of-all-concepts/": {
    "name": "Advaita and the Collapse of All Concepts – Podcast 18",
    "datePublished": "2026-05-04",
-   "spotify": "https://open.spotify.com/episode/5LIUrmJS05kuTv6sHRdT7V"
+   "spotify": "https://open.spotify.com/episode/5LIUrmJS05kuTv6sHRdT7V",
+   "description": "Advaita dismantles all concepts through negation, revealing the limits of language and pointing beyond mind to the timeless source of true awareness.",
+   "episodeNumber": 18,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/form-is-emptiness-emptiness-is-form/": {
    "name": "Form is Emptiness. Emptiness is Form – Podcast 17",
    "datePublished": "2026-04-14",
-   "spotify": "https://open.spotify.com/episode/2DahHiSLTzNaUEnvqaYrtU"
+   "spotify": "https://open.spotify.com/episode/2DahHiSLTzNaUEnvqaYrtU",
+   "description": "Explore \"Form is Emptiness, Emptiness is Form\", a deep dive into non-duality, dissolving divisions to reveal unity, balance, and true freedom within you!",
+   "episodeNumber": 17,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/ai-induced-fear-anxiety-uncertainty-how-spirituality-can-help/": {
    "name": "AI-induced fear, anxiety & uncertainty – How Spirituality can help – Podcast 16",
    "datePublished": "2026-03-18",
-   "spotify": "https://open.spotify.com/episode/3AQJz8WwOXeH8WKmcRXEbz"
+   "spotify": "https://open.spotify.com/episode/3AQJz8WwOXeH8WKmcRXEbz",
+   "description": "Struggling with AI anxiety and fear of job loss? Discover how spirituality helps you overcome uncertainty, identity crisis, and AI-induced stress.",
+   "episodeNumber": 16,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/the-me-prison-how-society-creates-a-false-identity-how-to-break-free/": {
    "name": "The ‘Me’ Prison, How Society creates a False Identity & How to Break Free – Podcast 15",
    "datePublished": "2026-03-12",
-   "spotify": "https://open.spotify.com/episode/6bcnbiUMjs7IAVcGWSMjDh"
+   "spotify": "https://open.spotify.com/episode/6bcnbiUMjs7IAVcGWSMjDh",
+   "description": "Discover how society shapes a false identity and traps you in the “Me” prison. Learn how awareness helps break conditioning and reveal your true self.",
+   "episodeNumber": 15,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/the-hidden-wound-of-shame-and-guilt-on-the-spiritual-path/": {
    "name": "The Hidden Wound of Shame and Guilt on the Spiritual Path – Podcast 14",
    "datePublished": "2026-03-11",
-   "spotify": "https://open.spotify.com/episode/6pC94BoPP88t92YawVYw7o"
+   "spotify": "https://open.spotify.com/episode/6pC94BoPP88t92YawVYw7o",
+   "description": "Explore the hidden shame and guilt many seekers carry on the spiritual path, the sacrifices behind awakening, and how awareness can transform these wounds.",
+   "episodeNumber": 14,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/ten-thousand-sorrows-one-heart-spiritual-response-to-a-world-on-fire/": {
    "name": "Ten Thousand Sorrows, One Heart: Spiritual Response to a World on Fire – Podcast 13",
    "datePublished": "2026-03-02",
-   "spotify": "https://open.spotify.com/episode/2mX2MBc6UiWTPa1AqlqSEO"
+   "spotify": "https://open.spotify.com/episode/2mX2MBc6UiWTPa1AqlqSEO",
+   "description": "Spiritual guidance for facing global grief, war, and anxiety, how to hold sorrow, transform outrage, and act with presence, compassion, and clarity.",
+   "episodeNumber": 13,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/your-past-is-not-your-identity/": {
    "name": "Your Past Is Not Your Identity – Podcast 12",
    "datePublished": "2026-02-25",
-   "spotify": "https://open.spotify.com/episode/3vKAc0bIGldTgKCRNimqSj"
+   "spotify": "https://open.spotify.com/episode/3vKAc0bIGldTgKCRNimqSj",
+   "description": "Are you your past mistakes, or the awareness that witnessed them? Explore guilt vs shame, identity, and freedom beyond labels and history.",
+   "episodeNumber": 12,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/reading-about-water-while-dying-of-thirst/": {
    "name": "Reading About Water While Dying of Thirst – Podcast 11",
    "datePublished": "2026-02-25",
-   "spotify": "https://open.spotify.com/episode/1tuTMOL2N6YfMqZH59TO0s"
+   "spotify": "https://open.spotify.com/episode/1tuTMOL2N6YfMqZH59TO0s",
+   "description": "Reading about meditation won’t end suffering. True change begins when you stop consuming wisdom and sit with discomfort, silence, and your own mind.",
+   "episodeNumber": 11,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/what-the-himalayan-sages-finally-taught-me/": {
    "name": "What The Himalayan Sages Finally Taught Me – Podcast 10",
    "datePublished": "2026-02-25",
-   "spotify": "https://open.spotify.com/episode/1oCroNWC9XoJ4BQnDf0ben"
+   "spotify": "https://open.spotify.com/episode/1oCroNWC9XoJ4BQnDf0ben",
+   "description": "A seeker’s 23-year journey reveals how the belief “I’m not enough” fuels suffering—and how dropping the search awakens wholeness in the present moment.",
+   "episodeNumber": 10,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/courage-to-let-go/": {
    "name": "Courage To Let Go – Podcast 9",
    "datePublished": "2026-02-25",
-   "spotify": "https://open.spotify.com/episode/19dos32nkz1dAcTC18jKYI"
+   "spotify": "https://open.spotify.com/episode/19dos32nkz1dAcTC18jKYI",
+   "description": "A reflection on Zen and Advaita: why true peace comes not from accumulation, but from courageously letting go of identity, fear, and control.",
+   "episodeNumber": 9,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/beyond-anxiety-depression/": {
    "name": "Beyond Anxiety & Depression – Podcast 5",
    "datePublished": "2025-09-17",
-   "spotify": "https://open.spotify.com/episode/6I2MAG4rx2rEoiZkgU25t8"
+   "spotify": "https://open.spotify.com/episode/6I2MAG4rx2rEoiZkgU25t8",
+   "description": "Discover a new way to face anxiety, stop escaping, start observing, even welcoming it with love. Learn how awareness transforms fear into freedom.",
+   "episodeNumber": 5,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/give-this-moment-a-chance/": {
    "name": "Give This Moment a Chance – Podcast 3",
    "datePublished": "2025-09-17",
-   "spotify": "https://open.spotify.com/episode/4Gw0VeC3X1IGpfIQ3QoHWT"
+   "spotify": "https://open.spotify.com/episode/4Gw0VeC3X1IGpfIQ3QoHWT",
+   "description": "Discover why it’s hard to embrace the present moment. Explore demands, conditioning, and ways to find stillness, awareness, and trust in life.",
+   "episodeNumber": 3,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/love-without-motive/": {
    "name": "Love Without Motive – Podcast 4",
    "datePublished": "2025-09-16",
-   "spotify": "https://open.spotify.com/episode/6C3tD95d6um0k92qYqqQLH"
+   "spotify": "https://open.spotify.com/episode/6C3tD95d6um0k92qYqqQLH",
+   "description": "Explore the true meaning of love beyond desire and expectation—discover unconditional love, acceptance, and compassion as a way of living.",
+   "episodeNumber": 4,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/psychedelics-mistaking-the-trip-for-truth/": {
    "name": "Psychedelics- Mistaking the Trip for Truth – Podcast 8",
    "datePublished": "2025-09-16",
-   "spotify": "https://open.spotify.com/episode/64EHyaCVN6aSolmxOZ0yGZ"
+   "spotify": "https://open.spotify.com/episode/64EHyaCVN6aSolmxOZ0yGZ",
+   "description": "This is a serious topic, because there’s a lot of misinformation and romantic notions of spirituality, mysticism, and awakening, which are associated…",
+   "episodeNumber": 8,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/living-with-uncertainty-spiritual/": {
    "name": "Living With Uncertainty- A Spiritual Perspective – Podcast 6",
    "datePublished": "2025-09-16",
-   "spotify": "https://open.spotify.com/episode/3PPkTG2Bh3TdXs4n7Vim5t"
+   "spotify": "https://open.spotify.com/episode/3PPkTG2Bh3TdXs4n7Vim5t",
+   "description": "Life is unpredictable, internally and externally. Learn how to embrace uncertainty, let go of control, and transform fear of tomorrow into freedom today.",
+   "episodeNumber": 6,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/power-of-silence/": {
    "name": "The Power Of Silence – Podcast 7",
    "datePublished": "2025-09-16",
-   "spotify": "https://open.spotify.com/episode/1YjnwEFEld8ajgIikfkXLg"
+   "spotify": "https://open.spotify.com/episode/1YjnwEFEld8ajgIikfkXLg",
+   "description": "Discover the power of silence and stillness through stories of sages and self-inquiry. Learn how inner quiet leads to awakening and spiritual growth.",
+   "episodeNumber": 7,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/the-age-of-excess/": {
    "name": "The Age Of Excess -Podcast 2",
    "datePublished": "2025-09-10",
-   "spotify": "https://open.spotify.com/episode/37TKgH7xveYVsC0Wj7ii3i"
+   "spotify": "https://open.spotify.com/episode/37TKgH7xveYVsC0Wj7ii3i",
+   "description": "Explore The Age of Excess, a reflective talk on media overload, instant gratification, desire, and realizing inner completeness for true happiness.",
+   "episodeNumber": 2,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   },
   "/podcast/what-is-right-action/": {
    "name": "What is Right Action – Podcast 1",
    "datePublished": "2025-09-03",
-   "spotify": "https://open.spotify.com/episode/17zIqWRYMe7oux25OIdzUL"
+   "spotify": "https://open.spotify.com/episode/17zIqWRYMe7oux25OIdzUL",
+   "description": "Life is full of situations which demand actions, but a seeker is always second guessing his or her actions. Should I accept and be compassionate or should I take action which might lead to confrontations",
+   "episodeNumber": 1,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
   }
  },
  "about": {
@@ -1129,7 +1240,7 @@
  },
  "copyrightSection": {
   "route": "/terms-conditions/",
-  "html": "<h2 id=\"copyright\">Copyright</h2><p>All text, audio, images and quote graphics on this site are © Rajiv Agarwal. All rights reserved. Do not copy, reproduce or republish them without written permission. To ask for permission, use the <a href=\"/contact-us/\">contact page</a>.</p>"
+  "html": "<h2 id=\"copyright\">Copyright</h2><p>All text, audio, images and quote graphics on this site are © Rajiv Agarwal. All rights reserved. Do not copy, reproduce or republish them without written permission. To ask for permission, use the <a href=\"/contact/\">contact page</a>.</p>"
  },
  "replace": [
   [

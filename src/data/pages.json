@@ -2187,62 +2187,6 @@
   }
  },
  {
-  "route": "/contact-us/",
-  "kind": "page",
-  "file": "contact-us.html",
-  "title": "Contact Us - Rajiv Agarwal",
-  "description": "If you are facing difficulties on the path or just want to share your journey, use the form below to send a message. I personally read and reply to all…",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/contact-us/",
-  "og": {
-   "type": "article",
-   "title": "Contact Us - Rajiv Agarwal",
-   "description": "Contact Us If you are facing difficulties on the path or just want to share your journey, use the form below to send a message. I personally read and reply to all the emails I receive.",
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/contact-us/",
-   "locale": "en_AU"
-  },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": "Est. reading time",
-   "data1": "1 minute",
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": "https://www.facebook.com/innerspiritualawakening/",
-   "published_time": null,
-   "modified_time": "2026-02-04T19:01:01+00:00"
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/contact-us/\", \"url\": \"https://innerspiritualawakening.com/contact-us/\", \"name\": \"Contact Us - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"datePublished\": \"2026-02-04T18:50:15+00:00\", \"dateModified\": \"2026-02-04T19:01:01+00:00\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/contact-us/\"]}]}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "page page-id-5010 kit-2098",
-  "wpId": "5010",
-  "cssGroup": "teacher",
-  "preloadImages": [
-   {
-    "href": "/images/2026/01/bckground.avif",
-    "type": "image/avif",
-    "media": "(min-width: 768px)"
-   }
-  ],
-  "preloadFonts": [],
-  "lastmod": "2026-02-04T19:01:01+00:00",
-  "date": "2026-02-04T18:50:15+00:00",
-  "noindex": false,
-  "h1": "Contact Us",
-  "template": "teacher",
-  "frameClass": "el el-4910 page",
-  "slots": {
-   "3262332": null,
-   "175636d": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/images/2025/10/rajiv-agarwal-1.avif 510w, /images/2025/10/rajiv-agarwal-1-297x300.avif 297w, /images/2025/10/rajiv-agarwal-1-150x150.avif 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\"><img width=\"510\" height=\"515\" src=\"/images/2025/10/rajiv-agarwal-1.webp\" class=\"attachment-large size-large\" alt=\"Rajiv Agarwal sitting in meditation\" srcset=\"/images/2025/10/rajiv-agarwal-1.webp 510w, /images/2025/10/rajiv-agarwal-1-297x300.webp 297w, /images/2025/10/rajiv-agarwal-1-150x150.webp 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\" loading=\"lazy\" decoding=\"async\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-   "b2dfeb1": null
-  }
- },
- {
   "route": "/contact/",
   "kind": "page",
   "file": "contact.html",
@@ -8369,63 +8313,6 @@
   "cardTitle": "Your Relationship Is Your Zen Teacher – Podcast 35"
  },
  {
-  "route": "/portfolio/",
-  "kind": "page",
-  "file": "portfolio.html",
-  "title": "Portfolio - Rajiv Agarwal",
-  "description": "Portfolio of Rajiv Agarwal, spiritual teacher, author and guide who shares practical insights on inner awakening. See his books and his workshops.",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-  "canonical": "https://innerspiritualawakening.com/portfolio/",
-  "og": {
-   "type": "article",
-   "title": "Portfolio - Rajiv Agarwal",
-   "description": "Portfolio of Rajiv Agarwal, spiritual teacher, author and guide who shares practical insights on inner awakening. See his books and his workshops.",
-   "image": null,
-   "image:width": null,
-   "image:height": null,
-   "image:type": null,
-   "site_name": "Rajiv Agarwal",
-   "url": "https://innerspiritualawakening.com/portfolio/",
-   "locale": "en_AU"
-  },
-  "twitter": {
-   "card": "summary_large_image",
-   "label1": null,
-   "data1": null,
-   "label2": null,
-   "data2": null
-  },
-  "article": {
-   "publisher": "https://www.facebook.com/innerspiritualawakening/",
-   "published_time": null,
-   "modified_time": "2026-03-12T04:37:37+00:00"
-  },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/portfolio/\", \"url\": \"https://innerspiritualawakening.com/portfolio/\", \"name\": \"Portfolio - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"datePublished\": \"2026-03-12T04:37:36+00:00\", \"dateModified\": \"2026-03-12T04:37:37+00:00\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/portfolio/\"]}]}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
-  "bodyClass": "page kit-2098",
-  "wpId": "5988",
-  "cssGroup": "teacher",
-  "preloadImages": [
-   {
-    "href": "/images/2026/01/bckground.avif",
-    "type": "image/avif",
-    "media": "(min-width: 768px)"
-   }
-  ],
-  "preloadFonts": [],
-  "lastmod": "2026-03-12T04:37:37+00:00",
-  "date": "2026-03-12T04:37:36+00:00",
-  "noindex": false,
-  "h1": "Portfolio",
-  "template": "teacher",
-  "frameClass": "el el-4910 page",
-  "slots": {
-   "3262332": "\n\t\t\t\t\t<h1 class=\"heading-title\">Portfolio</h1>\t\t\t\t",
-   "175636d": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/images/2025/10/rajiv-agarwal-1.avif 510w, /images/2025/10/rajiv-agarwal-1-297x300.avif 297w, /images/2025/10/rajiv-agarwal-1-150x150.avif 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\"><img width=\"510\" height=\"515\" src=\"/images/2025/10/rajiv-agarwal-1.webp\" class=\"attachment-large size-large\" alt=\"Rajiv Agarwal sitting in meditation\" srcset=\"/images/2025/10/rajiv-agarwal-1.webp 510w, /images/2025/10/rajiv-agarwal-1-297x300.webp 297w, /images/2025/10/rajiv-agarwal-1-150x150.webp 150w\" sizes=\"auto, (max-width: 767px) 267px, 267px\" loading=\"lazy\" decoding=\"async\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-   "b2dfeb1": null
-  },
-  "noBody": true
- },
- {
   "route": "/rajiv-agarwal/my-journey/",
   "kind": "page",
   "file": "rajiv-agarwal__my-journey.html",
@@ -9469,20 +9356,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/10/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__10.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 10 of 18 - Rajiv Agarwal",
+  "description": "Page 10 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/10/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 10 of 18 - Rajiv Agarwal",
+   "description": "Page 10 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9503,7 +9390,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 10 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 10 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/10/",
@@ -9512,20 +9399,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/11/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__11.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 11 of 18 - Rajiv Agarwal",
+  "description": "Page 11 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/11/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 11 of 18 - Rajiv Agarwal",
+   "description": "Page 11 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9546,7 +9433,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 11 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 11 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/11/",
@@ -9555,20 +9442,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/12/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__12.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 12 of 18 - Rajiv Agarwal",
+  "description": "Page 12 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/12/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 12 of 18 - Rajiv Agarwal",
+   "description": "Page 12 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9589,7 +9476,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 12 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 12 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/12/",
@@ -9598,20 +9485,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/13/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__13.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 13 of 18 - Rajiv Agarwal",
+  "description": "Page 13 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/13/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 13 of 18 - Rajiv Agarwal",
+   "description": "Page 13 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9632,7 +9519,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 13 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 13 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/13/",
@@ -9641,20 +9528,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/14/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__14.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 14 of 18 - Rajiv Agarwal",
+  "description": "Page 14 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/14/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 14 of 18 - Rajiv Agarwal",
+   "description": "Page 14 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9675,7 +9562,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 14 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 14 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/14/",
@@ -9684,20 +9571,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/15/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__15.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 15 of 18 - Rajiv Agarwal",
+  "description": "Page 15 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/15/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 15 of 18 - Rajiv Agarwal",
+   "description": "Page 15 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9718,7 +9605,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 15 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 15 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/15/",
@@ -9727,20 +9614,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/16/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__16.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 16 of 18 - Rajiv Agarwal",
+  "description": "Page 16 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/16/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 16 of 18 - Rajiv Agarwal",
+   "description": "Page 16 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9761,7 +9648,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 16 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 16 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/16/",
@@ -9770,20 +9657,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/17/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__17.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 17 of 18 - Rajiv Agarwal",
+  "description": "Page 17 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/17/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 17 of 18 - Rajiv Agarwal",
+   "description": "Page 17 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9804,7 +9691,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 17 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 17 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/17/",
@@ -9813,20 +9700,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/18/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__18.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 18 of 18 - Rajiv Agarwal",
+  "description": "Page 18 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/18/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 18 of 18 - Rajiv Agarwal",
+   "description": "Page 18 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9847,7 +9734,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 18 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 18 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/18/",
@@ -9856,20 +9743,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/2/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__2.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 2 of 18 - Rajiv Agarwal",
+  "description": "Page 2 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/2/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 2 of 18 - Rajiv Agarwal",
+   "description": "Page 2 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9890,7 +9777,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 2 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 2 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/2/",
@@ -9899,20 +9786,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/3/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__3.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 3 of 18 - Rajiv Agarwal",
+  "description": "Page 3 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/3/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 3 of 18 - Rajiv Agarwal",
+   "description": "Page 3 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9933,7 +9820,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 3 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 3 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/3/",
@@ -9942,20 +9829,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/4/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__4.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 4 of 18 - Rajiv Agarwal",
+  "description": "Page 4 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/4/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 4 of 18 - Rajiv Agarwal",
+   "description": "Page 4 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -9976,7 +9863,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 4 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 4 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/4/",
@@ -9985,20 +9872,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/5/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__5.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 5 of 18 - Rajiv Agarwal",
+  "description": "Page 5 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/5/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 5 of 18 - Rajiv Agarwal",
+   "description": "Page 5 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -10019,7 +9906,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 5 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 5 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/5/",
@@ -10028,20 +9915,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/6/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__6.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 6 of 18 - Rajiv Agarwal",
+  "description": "Page 6 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/6/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 6 of 18 - Rajiv Agarwal",
+   "description": "Page 6 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -10062,7 +9949,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 6 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 6 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/6/",
@@ -10071,20 +9958,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/7/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__7.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 7 of 18 - Rajiv Agarwal",
+  "description": "Page 7 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/7/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 7 of 18 - Rajiv Agarwal",
+   "description": "Page 7 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -10105,7 +9992,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 7 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 7 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/7/",
@@ -10114,20 +10001,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/8/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__8.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 8 of 18 - Rajiv Agarwal",
+  "description": "Page 8 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/8/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 8 of 18 - Rajiv Agarwal",
+   "description": "Page 8 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -10148,7 +10035,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 8 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 8 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/8/",
@@ -10157,20 +10044,20 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-quotes-poems/page/9/",
   "kind": "page",
   "file": "spiritual-quotes-poems__page__9.html",
-  "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-  "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+  "title": "Spiritual Awakening Quotes & Poems - Page 9 of 18 - Rajiv Agarwal",
+  "description": "Page 9 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://innerspiritualawakening.com/spiritual-quotes-poems/page/9/",
   "og": {
    "type": "article",
-   "title": "Spiritual Awakening Quotes & Poems - Rajiv Agarwal",
-   "description": "When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
+   "title": "Spiritual Awakening Quotes & Poems - Page 9 of 18 - Rajiv Agarwal",
+   "description": "Page 9 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.",
    "image": "https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp",
    "image:width": null,
    "image:height": null,
@@ -10191,7 +10078,7 @@
    "published_time": null,
    "modified_time": "2026-04-06T03:04:21+00:00"
   },
-  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"url\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/\", \"name\": \"Spiritual Awakening Quotes & Poems - Page 9 of 18 - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"primaryImageOfPage\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"image\": {\"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\"}, \"thumbnailUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"datePublished\": \"2019-02-24T23:25:38+00:00\", \"dateModified\": \"2026-04-06T03:04:21+00:00\", \"description\": \"Page 9 of 18: When you awaken to the truth within, you realize that there is just one moment. That moment is timeless because there is no other frame of reference for it.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/spiritual-quotes-poems/\"]}]}, {\"@type\": \"ImageObject\", \"inLanguage\": \"en-AU\", \"@id\": \"https://innerspiritualawakening.com/spiritual-quotes-poems/#primaryimage\", \"url\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"contentUrl\": \"https://innerspiritualawakening.com/images/2025/10/2-the-truth-contains-all-that-is-including-suffering-and-pain.webp\", \"width\": 1080, \"height\": 1350}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
   "bodyClass": "page kit-2098 page-271",
   "wpId": "271",
   "cssGroup": "/spiritual-quotes-poems/page/9/",
@@ -10200,7 +10087,7 @@
   "lastmod": "2026-04-06T03:04:21+00:00",
   "date": "2019-02-24T23:25:38+00:00",
   "noindex": false,
-  "h1": "Photo Gallery"
+  "h1": "Spiritual awakening quotes and poems"
  },
  {
   "route": "/spiritual-ups-downs/",

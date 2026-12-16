@@ -113,6 +113,10 @@ export function buildGraph(route: string, jsonld: string | null | undefined, hea
     const id = `${pageId}#episode`;
     const n: any = { '@type': 'PodcastEpisode', '@id': id, name: ep.name, url: pageId, partOfSeries: ref(ps['@id']), author: ref(PERSON_ID) };
     if (ep.datePublished) n.datePublished = ep.datePublished;
+    if (ep.description) n.description = ep.description;
+    if (ep.episodeNumber) n.episodeNumber = ep.episodeNumber;
+    if (ep.image) n.image = ep.image;
+    n.inLanguage = 'en';
     if (ep.spotify) n.associatedMedia = { '@type': 'MediaObject', url: ep.spotify };
     nodes.push(n, seriesNode(false));
     page.mainEntity = ref(id);

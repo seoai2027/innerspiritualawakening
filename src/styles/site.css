@@ -10382,3 +10382,8 @@ picture {
 #donate-button .donate-btn:hover,#donate-button .donate-btn:focus-visible{background:#f2ba36;color:#003087}
 #donate-button .donate-btn:focus-visible{outline:2px solid #003087;outline-offset:3px}
 #donate-button .donate-note{margin:10px 0 0;font-size:14px;opacity:.75}
+
+/* quote text under each quote image (spiritual-quotes-poems pages, 16 Dec 2026) */
+.wpr-grid-item .insa-quote { text-align: left; padding: 14px 2px 0; }
+.wpr-grid-item .insa-quote blockquote { margin: 0; padding: 0; border: 0; font-size: 1rem; line-height: 1.6; font-style: normal; }
+.wpr-grid-item .insa-quote-by { margin: 6px 0 0; font-size: .875rem; opacity: 1; color: #6b6b6b; }

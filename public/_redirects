@@ -1,4 +1,8 @@
 # _redirects: static rules first, then dynamic rules (Cloudflare Pages: max 2,000 static, 100 dynamic)
+/contact-us/ /contact/ 301
+/contact-us /contact/ 301
+/portfolio/ / 301
+/portfolio / 301
 /teachers/sarvanandji-blissful-enlightened-master-guru/ /sarvanandji-blissful-enlightened-master-guru/ 301
 /teachers/sarvanandji-blissful-enlightened-master-guru /sarvanandji-blissful-enlightened-master-guru/ 301
 /teachers/enlightened-master-bohkar-rimpoche/ /enlightened-master-bohkar-rimpoche/ 301
