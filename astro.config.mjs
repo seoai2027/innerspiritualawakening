@@ -2,6 +2,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import pages from './src/data/pages.json' with { type: 'json' };
 
 const SITE = 'https://innerspiritualawakening.com';
@@ -35,7 +37,7 @@ export default defineConfig({
       name: 'podcast-old-pages',
       hooks: {
         'astro:build:done': ({ dir }) => {
-          const d = new URL('.', dir).pathname.replace(/^\/([A-Za-z]:)/, '$1');
+          const d = fileURLToPath(new URL('.', dir)).replace(/[\\/]?$/, path.sep); // decodes %20 in 'Astro sites'
           const has = (n) => fs.existsSync(`${d}podcast/page/${n}/index.html`);
           let last = 1; while (has(last + 1)) last++;
           const to = last === 1 ? '/podcast/' : `/podcast/page/${last}/`;

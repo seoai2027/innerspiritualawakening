@@ -10374,3 +10374,11 @@ picture {
 .podcast-list .e-loop-item > .section, .podcast-list .e-loop-item > .section > .container { height: 100%; }
 .podcast-list .e-loop-item .element-b1ee3cb { align-items: stretch; }
 .podcast-list .e-loop-item .element-b1ee3cb > .widget-wrap { height: 100%; }
+
+/* Donations page: PayPal button (16 Dec 2026) */
+#donate-button{text-align:center;margin:0 0 30px}
+#donate-button .donate-lead{margin:0 0 12px}
+#donate-button .donate-btn{display:inline-block;padding:14px 44px;border-radius:999px;background:#ffc439;color:#003087;font-weight:700;font-size:18px;line-height:1.2;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.15);transition:background .15s}
+#donate-button .donate-btn:hover,#donate-button .donate-btn:focus-visible{background:#f2ba36;color:#003087}
+#donate-button .donate-btn:focus-visible{outline:2px solid #003087;outline-offset:3px}
+#donate-button .donate-note{margin:10px 0 0;font-size:14px;opacity:.75}
