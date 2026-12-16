@@ -37,16 +37,16 @@ export function listHead(base: any, n: number, total: number): any {
   return {
     ...base, route: pageUrl(n), title, canonical: url,
     description: `Awaken to the Infinite podcast with Rajiv Agarwal, page ${n} of ${total}: earlier episodes on non-duality, Advaita Vedanta, Zen and spiritual awakening.`,
-    og: { ...base.og, title, url }, jsonld: JSON.stringify(jl), lastmod: null,
+    og: { ...base.og, title, url, description: `Awaken to the Infinite podcast with Rajiv Agarwal, page ${n} of ${total}: earlier episodes on non-duality, Advaita Vedanta, Zen and spiritual awakening.` }, jsonld: JSON.stringify(jl), lastmod: null,
   };
 }
 
-const IMG = '/images/thumbs/2-rkfq9jtmsc71a23sbcnpb342r0w4gw8gc341sxcouo';
+const IMG = '/images/thumbs/awaken-to-the-infinite-podcast-cover';
 function card(e: Ep, first: boolean): string {
   const load = first ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
   return `<div class="el el-4311 e-loop-item">
 <section class="section top-section element section-boxed"><div class="container column-gap-default"><div class="column col-100 top-column element element-b1ee3cb"><div class="widget-wrap element-populated">
-<div class="element element-a0d5155 widget widget-image"><a href="${esc(e.route)}"><picture><source type="image/avif" srcset="${IMG}.avif 200w"><img src="${IMG}.webp" title="2" alt="2" ${load} width="200" height="200" decoding="async"></picture></a></div>
+<div class="element element-a0d5155 widget widget-image"><a href="${esc(e.route)}"><picture><source type="image/avif" srcset="${IMG}.avif 200w"><img src="${IMG}.webp" title="2" alt="Awaken to the Infinite podcast cover with Rajiv Agarwal meditating in a green valley" ${load} width="200" height="200" decoding="async"></picture></a></div>
 <div class="element element-1e1fc4f widget page-title widget-heading"><h2 class="heading-title"><a href="${esc(e.route)}">${esc(e.title)}</a></h2></div>
 </div></div></div></section>
 </div>`;

@@ -87,7 +87,7 @@ export function comments(route: string, postId: string | null): string {
     if (ch.length) cls.push('parent');
     const reply = depth < 5 ? `<div class="reply"><a rel="nofollow" class="comment-reply-link" href="#comment-${c.id}" data-commentid="${c.id}" data-postid="${postId}" data-belowelement="div-comment-${c.id}" data-respondelement="respond" data-replyto="Reply to ${esc(c.author)}" aria-label="Reply to ${esc(c.author)}">Reply</a></div>` : '';
     const inner = ch.map((k) => one(k, depth + 1)).join('\n');
-    return `<li id="comment-${c.id}" class="${cls.join(' ')}">\n<article id="div-comment-${c.id}" class="comment-body">\n<footer class="comment-meta">\n<div class="comment-author vcard">\n<b class="fn">${authorHtml(c)}</b> <span class="says">says:</span>\t\t\t\t\t</div>\n\n<div class="comment-metadata">\n<a href="${route}#comment-${c.id}"><time datetime="${isoLocal(c)}">${wpDate(c.date)}</time></a>\t\t\t\t\t</div>\n\n</footer>\n\n<div class="comment-content">\n${c.html}\n</div>\n\n${reply}\t\t\t</article>\n`
+    return `<li id="comment-${c.id}" class="${cls.join(' ')}">\n<article id="div-comment-${c.id}" class="comment-body">\n<footer class="comment-meta">\n<div class="comment-author">\n<b>${authorHtml(c)}</b> <span class="says">says:</span>\t\t\t\t\t</div>\n\n<div class="comment-metadata">\n<a href="${route}#comment-${c.id}"><time datetime="${isoLocal(c)}">${wpDate(c.date)}</time></a>\t\t\t\t\t</div>\n\n</footer>\n\n<div class="comment-content">\n${c.html}\n</div>\n\n${reply}\t\t\t</article>\n`
       + (ch.length ? `<ol class="children">\n${inner}\n</ol>\n` : '') + '</li>';
   };
   const top = kids.get(0) || [];

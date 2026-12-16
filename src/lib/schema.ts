@@ -3,14 +3,21 @@
 // copyright section, Apple links without a country). The migration pipeline does not write this file or schema.json,
 // so a pipeline rebuild keeps them. Plan: "INSA schema plan: final".
 import S from '../data/schema.json';
-import { fixPageBody, fixParts, applyRenames, altFor, description } from './fixes';
+import { altFor } from './fixes';
 
 const SITE = S.site.url.replace(/\/$/, '');
 const PERSON_ID = S.person['@id'];
 const WEBSITE_ID = `${SITE}/#website`;
 const ref = (id: string) => ({ '@id': id });
 const abs = (u: string) => (u.startsWith('http') ? u : SITE + u);
-const licence = new Set<string>(S.licence.images.map(applyRenames));
+const licence = new Set<string>(S.licence.images);
+// pages written by Rajiv: Article node (articles.routes) and byline (those routes, chapters, podcast episodes)
+const ARTICLES = new Set<string>((S as any).articles.routes);
+const hasByline = (route: string) => ARTICLES.has(route) || route in (S.chapters as any) || route in (S.episodes as any);
+const h1Text = (body: string): string | undefined => {
+  const m = body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/);
+  return m ? m[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim() : undefined;
+};
 
 // every old Yoast person or organisation id becomes the one Person
 const OLD_ID = /#\/schema\/person\/[0-9a-f]+$|#organization$/;
@@ -42,7 +49,7 @@ function licenceFields() {
 export function buildGraph(route: string, jsonld: string | null | undefined, head: any, body: string): string {
   const pageId = SITE + route;
   let nodes: any[] = [];
-  if (jsonld) { const j = JSON.parse(route === '/' ? jsonld : applyRenames(jsonld)); nodes = j['@graph'] || [j]; }
+  if (jsonld) { const j = JSON.parse(jsonld); nodes = j['@graph'] || [j]; }
   nodes = walk(nodes);
   // the site-wide nodes are written once below; the WordPress search action and breadcrumbs are gone
   nodes = nodes.filter((n) => !isType(n, 'WebSite') && !isType(n, 'Person') && !isType(n, 'Organization') && !isType(n, 'BreadcrumbList'));
@@ -67,6 +74,16 @@ export function buildGraph(route: string, jsonld: string | null | undefined, hea
 
   // posts: author and publisher are the Person
   for (const n of nodes) if (isType(n, 'Article') || isType(n, 'BlogPosting')) { n.author = ref(PERSON_ID); n.publisher = ref(PERSON_ID); }
+
+  // Rajiv's teacher, scripture and topic pages: Article (author and publisher the Person)
+  if (ARTICLES.has(route) && !nodes.some((n) => isType(n, 'Article') || isType(n, 'BlogPosting'))) {
+    const art: any = { '@type': 'Article', '@id': `${pageId}#article`, headline: h1Text(body) || page.name, mainEntityOfPage: ref(pageId),
+      author: ref(PERSON_ID), publisher: ref(PERSON_ID), inLanguage: S.site.inLanguage };
+    if (page.datePublished) art.datePublished = page.datePublished;
+    if (page.dateModified) art.dateModified = page.dateModified;
+    if (page.primaryImageOfPage) art.image = page.primaryImageOfPage;
+    nodes.push(art);
+  }
 
   // profile page
   if (route === S.profilePage) { page['@type'] = ['WebPage', 'ProfilePage']; page.mainEntity = ref(PERSON_ID); }
@@ -129,42 +146,17 @@ export function buildGraph(route: string, jsonld: string | null | undefined, hea
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes });
 }
 
-// head tags: worldwide locale; the post author line in the Twitter card
-// a heading typo also sits in the meta description and og tags taken from the page text (with - or –)
-function fixText(route: string, s: any): any {
-  const h = (S.h1Fixes as any)[route];
-  if (!h || typeof s !== 'string') return s;
-  return s.replaceAll(h[0], h[1]).replaceAll(h[0].replace(' - ', ' – '), h[1].replace(' - ', ' – '));
-}
+// head tags: worldwide locale (all other head fixes are written into src/data/pages.json, 16 Dec 2026)
 export function fixHead(route: string, head: any): any {
-  const og = { ...(head.og || {}), locale: S.site.ogLocale };
-  for (const k of ['title', 'description']) og[k] = fixText(route, og[k]);
-  head = { ...head, title: fixText(route, head.title), description: fixText(route, head.description) };
-  const d = description(route);
-  if (d) { head.description = d; og.description = d; }
-  if (route !== '/' && og.image) og.image = applyRenames(og.image);
-  // pages with a meta description but no og:description (old site gave them a text excerpt): use the meta description
-  if (route !== '/' && !og.description && head.description) og.description = head.description;
-  let twitter = head.twitter;
-  if (twitter && twitter.label1 === 'Written by') twitter = { ...twitter, data1: S.person.name };
-  return { ...head, og, twitter };
+  return { ...head, og: { ...(head.og || {}), locale: S.site.ogLocale } };
 }
 
-// page HTML: Apple links without a country, chapter heading typos, post byline, copyright section
+// page HTML: post byline. The content fixes (Apple links, heading typos, copyright section, image names,
+// alt text, srcset, headings, captions) are written into the page files, 16 Dec 2026.
 export function fixBody(route: string, template: string | null | undefined, body: string): string {
-  for (const [from, to] of S.replace) body = body.replaceAll(from, to);
-  const h = (S.h1Fixes as any)[route];
-  if (h) body = fixText(route, body);
-  if (template === S.byline.template) body = body.replace('</h1>', '</h1>' + S.byline.html);
-  if (route === S.copyrightSection.route) {
-    const i = body.lastIndexOf('</p>');
-    if (i >= 0) body = body.slice(0, i + 4) + S.copyrightSection.html + body.slice(i + 4);
-  }
-  return fixPageBody(route, body);
+  if (template === S.byline.template || hasByline(route)) body = body.replace('</h1>', '</h1>' + S.byline.html);
+  return body;
 }
 
-// shared parts (header, footer) carry links too
-export const fixLinks = (html: string, route = ''): string => {
-  const h = S.replace.reduce((s: string, [from, to]: string[]) => s.replaceAll(from, to), html);
-  return route === '/' ? h : fixParts(h);
-};
+// shared parts (header, footer): fixes written into src/components/header.html and footer.html, 16 Dec 2026
+export const fixLinks = (html: string, _route = ''): string => html;
