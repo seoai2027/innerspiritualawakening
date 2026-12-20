@@ -41,9 +41,9 @@ g.__newPosts ??= getCollection('posts', ({ data }: any) => !data.draft).then((li
 })));
 setNewPosts(await g.__newPosts);
 
-// pages that get no comments box (utility, listing and thin pages)
+// pages that get no comments box (utility, listing and thin pages). Healing page comments on from 20 Dec 2026
 const NO_COMMENTS = new Set(['/', '/blog/', '/contact/', '/contact-us/', '/terms-conditions/', '/privacy-policy/',
-  '/podcast/', '/teachers/', '/portfolio/', '/videos/', '/spiritual-healing-energy-request/']);
+  '/podcast/', '/teachers/', '/portfolio/', '/videos/']);
 const COMMENTS_BLOCK = '<section class="section top-section element section-boxed"><div class="container column-gap-default"><div class="column col-100 top-column element"><div class="widget-wrap element-populated"><div class="element widget widget-post-comments"><section id="comments" class="comments-area">@@COMMENTS@@</section></div></div></div></div></section>';
 const { page, coll, entry, list } = Astro.props as any;
 let head: any; let body: string;

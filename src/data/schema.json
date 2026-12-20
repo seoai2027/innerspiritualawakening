@@ -1234,6 +1234,12 @@
    "/zen-buddhism/zen-vs-advaita/"
   ]
  },
+ "faq": {
+  "_note": "FAQPage from the page HTML: H2 \"Frequently Asked Questions\", then H3 questions (number prefix removed) and the P answers under each. 20 Dec 2026.",
+  "routes": [
+   "/spiritual-healing-energy-request/"
+  ]
+ },
  "byline": {
   "template": "blog",
   "html": "<p class=\"post-byline\" style=\"margin:10px 0 0\">By <a href=\"/rajiv-agarwal/my-journey/\">Rajiv Agarwal</a></p>"

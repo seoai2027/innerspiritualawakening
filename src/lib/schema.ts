@@ -14,6 +14,22 @@ const licence = new Set<string>(S.licence.images);
 // pages written by Rajiv: Article node (articles.routes) and byline (those routes, chapters, podcast episodes)
 const ARTICLES = new Set<string>((S as any).articles.routes);
 const hasByline = (route: string) => ARTICLES.has(route) || route in (S.chapters as any) || route in (S.episodes as any);
+// FAQPage (20 Dec 2026): questions and answers read from the page HTML, so the schema always matches the text
+const FAQ = new Set<string>(((S as any).faq?.routes) || []);
+const plain = (h: string) => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+function faqItems(body: string): any[] {
+  const i = body.search(/<h2\b[^>]*>\s*Frequently Asked Questions\s*<\/h2>/i);
+  if (i < 0) return [];
+  const out: any[] = [];
+  for (const part of body.slice(i).split(/<h3\b[^>]*>/).slice(1)) {
+    const [q, rest] = part.split(/<\/h3>/);
+    const stop = rest.search(/<h2\b|<\/div>/);
+    const answer = [...(stop < 0 ? rest : rest.slice(0, stop)).matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => plain(m[1])).filter(Boolean).join(' ');
+    const name = plain(q).replace(/^\d+\.\s*/, '');
+    if (name && answer) out.push({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: answer } });
+  }
+  return out;
+}
 const h1Text = (body: string): string | undefined => {
   const m = body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/);
   return m ? m[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim() : undefined;
@@ -83,6 +99,12 @@ export function buildGraph(route: string, jsonld: string | null | undefined, hea
     if (page.dateModified) art.dateModified = page.dateModified;
     if (page.primaryImageOfPage) art.image = page.primaryImageOfPage;
     nodes.push(art);
+  }
+
+  // FAQ pages: the WebPage is also a FAQPage, its questions are the mainEntity
+  if (FAQ.has(route)) {
+    const qs = faqItems(body);
+    if (qs.length) { page['@type'] = [].concat(page['@type'] || 'WebPage').filter((t: string) => t !== 'FAQPage').concat('FAQPage'); page.mainEntity = qs; }
   }
 
   // profile page
