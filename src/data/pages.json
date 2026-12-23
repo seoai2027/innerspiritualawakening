@@ -6221,7 +6221,7 @@
   "cssGroup": "/podcast/",
   "preloadImages": [],
   "preloadFonts": [],
-  "lastmod": "2026-10-01T17:00:16+00:00",
+  "lastmod": "2026-12-23T04:20:00+00:00",
   "date": null,
   "noindex": false,
   "h1": "Podcasts",
@@ -7685,6 +7685,174 @@
   },
   "episode": 22,
   "cardTitle": "The Courage of Being Aware in a Broken World – Podcast 22"
+ },
+ {
+  "route": "/podcast/dont-become-a-buddha/",
+  "kind": "page",
+  "file": "podcast__dont-become-a-buddha.html",
+  "title": "Don’t Become a Buddha - Rajiv Agarwal",
+  "description": "Chasing enlightenment creates a gap between what is and what should be. Explore the monk and the tea, and what happens when you stop becoming.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://innerspiritualawakening.com/podcast/dont-become-a-buddha/",
+  "og": {
+   "type": "article",
+   "title": "Don’t Become a Buddha - Rajiv Agarwal",
+   "description": "Chasing enlightenment creates a gap between what is and what should be. Explore the monk and the tea, and what happens when you stop becoming.",
+   "image": null,
+   "image:width": null,
+   "image:height": null,
+   "image:type": null,
+   "site_name": "Rajiv Agarwal",
+   "url": "https://innerspiritualawakening.com/podcast/dont-become-a-buddha/",
+   "locale": "en_AU"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "label1": "Est. reading time",
+   "data1": "8 minutes",
+   "label2": null,
+   "data2": null
+  },
+  "article": {
+   "publisher": "https://www.facebook.com/innerspiritualawakening/",
+   "published_time": null,
+   "modified_time": "2026-12-23T04:20:00+00:00"
+  },
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/dont-become-a-buddha/\", \"url\": \"https://innerspiritualawakening.com/podcast/dont-become-a-buddha/\", \"name\": \"Don’t Become a Buddha - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"datePublished\": \"2026-12-23T04:20:00+00:00\", \"dateModified\": \"2026-12-23T04:20:00+00:00\", \"description\": \"Chasing enlightenment creates a gap between what is and what should be. Explore the monk and the tea, and what happens when you stop becoming.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/podcast/dont-become-a-buddha/\"]}]}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "bodyClass": "single postid-6631 kit-2098",
+  "wpId": null,
+  "cssGroup": "podcast",
+  "preloadImages": [
+   {
+    "href": "/images/2026/01/bckground.avif",
+    "type": "image/avif",
+    "media": "(min-width: 768px)"
+   }
+  ],
+  "preloadFonts": [],
+  "lastmod": "2026-12-23T04:20:00+00:00",
+  "date": "2026-12-23T04:20:00+00:00",
+  "noindex": false,
+  "h1": "Don’t Become a Buddha – Podcast 40",
+  "template": "podcast",
+  "frameClass": "el el-5001",
+  "slots": {
+   "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Don’t Become a Buddha – Podcast 40</h1>\t\t\t\t"
+  },
+  "episode": 40,
+  "cardTitle": "Don’t Become a Buddha – Podcast 40"
+ },
+ {
+  "route": "/podcast/where-silence-meets-the-infinite/",
+  "kind": "page",
+  "file": "podcast__where-silence-meets-the-infinite.html",
+  "title": "Where Silence Meets the Infinite - Rajiv Agarwal",
+  "description": "Explore silence as the background of all sound, thought and creativity, the limits of language, and why some spiritual questions need no answer.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://innerspiritualawakening.com/podcast/where-silence-meets-the-infinite/",
+  "og": {
+   "type": "article",
+   "title": "Where Silence Meets the Infinite - Rajiv Agarwal",
+   "description": "Explore silence as the background of all sound, thought and creativity, the limits of language, and why some spiritual questions need no answer.",
+   "image": null,
+   "image:width": null,
+   "image:height": null,
+   "image:type": null,
+   "site_name": "Rajiv Agarwal",
+   "url": "https://innerspiritualawakening.com/podcast/where-silence-meets-the-infinite/",
+   "locale": "en_AU"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "label1": "Est. reading time",
+   "data1": "6 minutes",
+   "label2": null,
+   "data2": null
+  },
+  "article": {
+   "publisher": "https://www.facebook.com/innerspiritualawakening/",
+   "published_time": null,
+   "modified_time": "2026-12-23T04:10:00+00:00"
+  },
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/where-silence-meets-the-infinite/\", \"url\": \"https://innerspiritualawakening.com/podcast/where-silence-meets-the-infinite/\", \"name\": \"Where Silence Meets the Infinite - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"datePublished\": \"2026-12-23T04:10:00+00:00\", \"dateModified\": \"2026-12-23T04:10:00+00:00\", \"description\": \"Explore silence as the background of all sound, thought and creativity, the limits of language, and why some spiritual questions need no answer.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/podcast/where-silence-meets-the-infinite/\"]}]}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "bodyClass": "single postid-6631 kit-2098",
+  "wpId": null,
+  "cssGroup": "podcast",
+  "preloadImages": [
+   {
+    "href": "/images/2026/01/bckground.avif",
+    "type": "image/avif",
+    "media": "(min-width: 768px)"
+   }
+  ],
+  "preloadFonts": [],
+  "lastmod": "2026-12-23T04:10:00+00:00",
+  "date": "2026-12-23T04:10:00+00:00",
+  "noindex": false,
+  "h1": "Where Silence Meets the Infinite – Podcast 39",
+  "template": "podcast",
+  "frameClass": "el el-5001",
+  "slots": {
+   "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Where Silence Meets the Infinite – Podcast 39</h1>\t\t\t\t"
+  },
+  "episode": 39,
+  "cardTitle": "Where Silence Meets the Infinite – Podcast 39"
+ },
+ {
+  "route": "/podcast/breaking-free-from-the-prison-of-memory/",
+  "kind": "page",
+  "file": "podcast__breaking-free-from-the-prison-of-memory.html",
+  "title": "Breaking Free from the Prison of Memory - Rajiv Agarwal",
+  "description": "Memory is not fixed; it changes each time you recall it. Explore how clinging to the past creates suffering, and how attention can set you free.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://innerspiritualawakening.com/podcast/breaking-free-from-the-prison-of-memory/",
+  "og": {
+   "type": "article",
+   "title": "Breaking Free from the Prison of Memory - Rajiv Agarwal",
+   "description": "Memory is not fixed; it changes each time you recall it. Explore how clinging to the past creates suffering, and how attention can set you free.",
+   "image": null,
+   "image:width": null,
+   "image:height": null,
+   "image:type": null,
+   "site_name": "Rajiv Agarwal",
+   "url": "https://innerspiritualawakening.com/podcast/breaking-free-from-the-prison-of-memory/",
+   "locale": "en_AU"
+  },
+  "twitter": {
+   "card": "summary_large_image",
+   "label1": "Est. reading time",
+   "data1": "12 minutes",
+   "label2": null,
+   "data2": null
+  },
+  "article": {
+   "publisher": "https://www.facebook.com/innerspiritualawakening/",
+   "published_time": null,
+   "modified_time": "2026-12-23T04:00:00+00:00"
+  },
+  "jsonld": "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://innerspiritualawakening.com/podcast/breaking-free-from-the-prison-of-memory/\", \"url\": \"https://innerspiritualawakening.com/podcast/breaking-free-from-the-prison-of-memory/\", \"name\": \"Breaking Free from the Prison of Memory - Rajiv Agarwal\", \"isPartOf\": {\"@id\": \"https://innerspiritualawakening.com/#website\"}, \"datePublished\": \"2026-12-23T04:00:00+00:00\", \"dateModified\": \"2026-12-23T04:00:00+00:00\", \"description\": \"Memory is not fixed; it changes each time you recall it. Explore how clinging to the past creates suffering, and how attention can set you free.\", \"inLanguage\": \"en-AU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://innerspiritualawakening.com/podcast/breaking-free-from-the-prison-of-memory/\"]}]}, {\"@type\": \"WebSite\", \"@id\": \"https://innerspiritualawakening.com/#website\", \"url\": \"https://innerspiritualawakening.com/\", \"name\": \"Rajiv Agarwal\", \"description\": \"My WordPress Blog\", \"publisher\": {\"@id\": \"https://innerspiritualawakening.com/#person\"}, \"inLanguage\": \"en-AU\"}, {\"@type\": \"Person\", \"@id\": \"https://innerspiritualawakening.com/#person\", \"name\": \"Rajiv Agarwal\", \"url\": \"https://innerspiritualawakening.com/\"}]}",
+  "bodyClass": "single postid-6631 kit-2098",
+  "wpId": null,
+  "cssGroup": "podcast",
+  "preloadImages": [
+   {
+    "href": "/images/2026/01/bckground.avif",
+    "type": "image/avif",
+    "media": "(min-width: 768px)"
+   }
+  ],
+  "preloadFonts": [],
+  "lastmod": "2026-12-23T04:00:00+00:00",
+  "date": "2026-12-23T04:00:00+00:00",
+  "noindex": false,
+  "h1": "Breaking Free from the Prison of Memory – Podcast 38",
+  "template": "podcast",
+  "frameClass": "el el-5001",
+  "slots": {
+   "70deda1": "\n\t\t\t\t\t<h1 class=\"heading-title\">Breaking Free from the Prison of Memory – Podcast 38</h1>\t\t\t\t"
+  },
+  "episode": 38,
+  "cardTitle": "Breaking Free from the Prison of Memory – Podcast 38"
  },
  {
   "route": "/podcast/the-desire-to-be-desireless/",

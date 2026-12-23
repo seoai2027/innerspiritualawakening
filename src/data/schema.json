@@ -305,6 +305,30 @@
   "webFeed": null
  },
  "episodes": {
+  "/podcast/dont-become-a-buddha/": {
+   "name": "Don’t Become a Buddha – Podcast 40",
+   "datePublished": "2026-12-11",
+   "spotify": "https://open.spotify.com/episode/7GmyDpU5a5Tr1jcfZb6gSv",
+   "description": "Chasing enlightenment creates a gap between what is and what should be. Explore the monk and the tea, and what happens when you stop becoming.",
+   "episodeNumber": 40,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
+  },
+  "/podcast/where-silence-meets-the-infinite/": {
+   "name": "Where Silence Meets the Infinite – Podcast 39",
+   "datePublished": "2026-12-07",
+   "spotify": "https://open.spotify.com/episode/5yS4wpixnJRK8us9HbOWBy",
+   "description": "Explore silence as the background of all sound, thought and creativity, the limits of language, and why some spiritual questions need no answer.",
+   "episodeNumber": 39,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
+  },
+  "/podcast/breaking-free-from-the-prison-of-memory/": {
+   "name": "Breaking Free from the Prison of Memory – Podcast 38",
+   "datePublished": "2026-12-07",
+   "spotify": "https://open.spotify.com/episode/003L5gfvWtmO8SKs9fGcrh",
+   "description": "Memory is not fixed; it changes each time you recall it. Explore how clinging to the past creates suffering, and how attention can set you free.",
+   "episodeNumber": 38,
+   "image": "https://innerspiritualawakening.com/images/thumbs/awaken-to-the-infinite-podcast-cover.webp"
+  },
   "/podcast/the-desire-to-be-desireless/": {
    "name": "The Desire to Be Desireless – Podcast 37",
    "datePublished": "2026-10-01",
