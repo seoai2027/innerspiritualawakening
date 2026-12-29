@@ -10224,7 +10224,7 @@ html :where(img[class*="wp-image-"]) {
   font-size: 13px;
   font-weight: 400;
 }
-.hd-menu ul a:hover, .hd-menu ul li.open > a, .hd-menu ul .is-cur > a {
+.hd-menu ul a:hover, .hd-menu ul li.open > a {
   background: #fdac9a;
 }
 .hd-social {
@@ -10309,7 +10309,7 @@ html :where(img[class*="wp-image-"]) {
     font-size: 11px;
   }.hd-menu ul .caret svg {
     transform: none;
-  }.hd-menu a:hover, .hd-menu li.open > a, .hd-menu .is-cur > a {
+  }.hd-menu a:hover, .hd-menu li.open > a {
     background: #fdac9a;
   }}
 @media (width <= 767px) {.hd-in {
@@ -10387,3 +10387,6 @@ picture {
 .wpr-grid-item .insa-quote { text-align: left; padding: 14px 2px 0; }
 .wpr-grid-item .insa-quote blockquote { margin: 0; padding: 0; border: 0; font-size: 1rem; line-height: 1.6; font-style: normal; }
 .wpr-grid-item .insa-quote-by { margin: 6px 0 0; font-size: .875rem; opacity: 1; color: #6b6b6b; }
+
+/* /videos/: video preview 800px wide (820 less 10px padding each side), 29 Dec 2026 */
+.el-1456 { width: 820px; max-width: 100%; }
